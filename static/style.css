@@ -1,5 +1,18 @@
 * {box-sizing: border-box;}
 
+h1, .subtitle{
+  max-width: 960px;
+  margin: 0 auto 10px auto;
+  padding: 0 12px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+h1{
+  font-family:'Times New Roman', Times, serif;
+  font-weight: 500;
+}
+
 .container{
   max-width: 960px;
   margin: 0 auto;
@@ -11,15 +24,43 @@
   border: 1px solid #fff;
   border-radius: 16px;   /* 圓角 */
   padding: 16px;         /* 框線「內」留白 */
-  margin: 16px;          /* 框線「外」留白 */
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  flex-direction: column;
+  flex: 1;
+}
+
+.field{
+  flex-direction: row;
+  margin: 0 auto;
+  gap: 8px;
+}
+
+.item-list{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .item-card{
   background-color: #fff;
   border-radius: 4px;
   padding: 8px 12px;
-  margin: 8px 0;
   border-left: 6px solid greenyellow;
+  flex: 1 1 140px;
+}
+
+.recipes{
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 768px){
+  .recipes{
+    flex-direction: row;
+  }
 }
 
 .recipe-card{
@@ -53,10 +94,7 @@
   content:"（需購買）";
 }
 
-h1{
-  font-family:'Times New Roman', Times, serif;
-  font-weight: 500;
-}
+
 
 label{
   font-weight: 700;
