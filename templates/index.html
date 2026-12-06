@@ -10,114 +10,112 @@
 
 <body>
 
-    <h1>FreshFridge</h1>
-    <p class="subtitle">冰箱食材新鮮度辨識與食譜推薦系統</p>
-
     <main class="container">
 
-    <!--上傳區-->
-    <div class="card" id="photo_upload">
+        <h1>FreshFridge</h1>
+        <p class="subtitle">冰箱食材新鮮度辨識與食譜推薦系統</p>
 
-        <div class="field">
-            <label for="upload">選擇上傳方式&nbsp;</label>
-            <select id="upload" name="">
-                <option value="album">從相簿上傳</option>
-                <option value="file">從檔案選擇上傳</option>
-                <option value="camera">拍照上傳</option>
-            </select>
-        </div>
+        <!--上傳區-->
+        <div class="card" id="photo_upload">
 
-        <div class="field">
-            <label for="type">請選擇料理樣式&nbsp;</label>
-            <select id="type">
-                <option value="chinese">中式料理</option>
-                <option value="western">西式料理</option>
-            </select>
-        </div>
+            <div class="field">
+                <label for="upload">選擇上傳方式</label>
+                <select id="upload">
+                    <option value="album">從相簿上傳</option>
+                    <option value="file">從檔案選擇上傳</option>
+                    <option value="camera">拍照上傳</option>
+                </select>
+            </div>
 
-        <div class="field">
+            <div class="field">
+                <label for="type">請選擇料理樣式</label>
+                <select id="type">
+                    <option value="chinese">中式料理</option>
+                    <option value="western">西式料理</option>
+                </select>
+            </div>
+
             <button>開始分析</button>
+
         </div>
 
-    </div>
+        <!--辨識結果-->
+        <div class="card" id="result">
 
-    <!--辨識結果-->
-    <div class="card" id="result">
+            <h2>辨識結果</h2>
 
-        <h2>辨識結果</h2>
+            <div class="item-list">
+                <div class="item-card fresh">
+                    <h3>食材名稱一</h3>
+                    <p>新鮮</p>
+                </div>
+                <div class="item-card semi">
+                    <h3>食材名稱二</h3>
+                    <p>快壞掉（優先使用）</p>
+                </div>
+                <div class="item-card rotten">
+                    <h3>食材名稱三</h3>
+                    <p>腐爛，請丟棄</p>
+                </div>
+                <div class="item-card unknown">
+                    <h3>食材名稱四</h3>
+                    <p>未知</p>
+                </div>
+            </div>
 
-        <div class="item-list">
-            <div class="item-card fresh">
-                <h3>食材名稱一</h3>
-                <p>新鮮</p>
-            </div>
-            <div class="item-card semi">
-                <h3>食材名稱二</h3>
-                <p>快壞掉（優先使用）</p>
-            </div>
-            <div class="item-card rotten">
-                <h3>食材名稱三</h3>
-                <p>腐爛，請丟棄</p>
-            </div>
-            <div class="item-card unknown">
-                <h3>食材名稱四</h3>
-                <p>未知</p>
-            </div>
         </div>
 
-    </div>
+        <!-- 食譜區 -->
+        <div class="recipes">
 
-    <!-- 食譜區 -->
-    <div class="recipes">
+            <!--中式食譜-->
+            <div class="card" id="chinese_recipe">
+                <h2>中式食譜</h2>
+                <div class="recipe-card">
+                    <h3>菜名一</h3>
+                    <ul>
+                        <li>食材一</li>
+                        <li>食材二</li>
+                        <li class="missing">食材三</li>
+                        <!--這樣寫需購買感覺就寫死了，應該要在有class="missing"的地方自動加上，但我不會-->
+                    </ul>
+                </div>
 
-        <!--中式食譜-->
-        <div class="card" id="chinese_recipe">
-            <h2>中式食譜</h2>
-            <div class="recipe-card">
-                <h3>菜名一</h3>
-                <ul>
-                    <li>食材一</li>
-                    <li>食材二</li>
-                    <li class="missing">食材三（需購買）</li>
-                    <!--這樣寫需購買感覺就寫死了，應該要在有class="missing"的地方自動加上，但我不會-->
-                </ul>
+                <div class="recipe-card">
+                    <h3>菜名二</h3>
+                    <ul>
+                        <li>食材一</li>
+                        <li>食材二</li>
+                        <li class="missing">食材三</li>
+                        <!--這樣寫需購買感覺就寫死了，應該要在有class="missing"的地方自動加上，但我不會-->
+                    </ul>
+                </div>
             </div>
 
-            <div class="recipe-card">
-                <h3>菜名二</h3>
-                <ul>
-                    <li>食材一</li>
-                    <li>食材二</li>
-                    <li class="missing">食材三（需購買）</li>
-                    <!--這樣寫需購買感覺就寫死了，應該要在有class="missing"的地方自動加上，但我不會-->
-                </ul>
+            <!--西式食譜-->
+            <div class="card" id="western_recipe">
+                <h2>西式食譜</h2>
+                <div class="recipe-card">
+                    <h3>first kind</h3>
+                    <ul>
+                        <li>食材一</li>
+                        <li>食材二</li>
+                        <li class="missing">食材三（需購買）</li>
+                        <!--這樣寫需購買感覺就寫死了，應該要在有class="missing"的地方自動加上，但我不會-->
+                    </ul>
+                </div>
+
+                <div class="recipe-card">
+                    <h3>second kind</h3>
+                    <ul>
+                        <li>食材一</li>
+                        <li>食材二</li>
+                        <li class="missing">食材三（需購買）</li>
+                        <!--這樣寫需購買感覺就寫死了，應該要在有class="missing"的地方自動加上，但我不會-->
+                    </ul>
+                </div>
             </div>
         </div>
-
-        <!--西式食譜-->
-        <div class="card" id="western_recipe">
-            <h2>西式食譜</h2>
-            <div class="recipe-card">
-                <h3>first kind</h3>
-                <ul>
-                    <li>食材一</li>
-                    <li>食材二</li>
-                    <li class="missing">食材三（需購買）</li>
-                    <!--這樣寫需購買感覺就寫死了，應該要在有class="missing"的地方自動加上，但我不會-->
-                </ul>
-            </div>
-
-            <div class="recipe-card">
-                <h3>second kind</h3>
-                <ul>
-                    <li>食材一</li>
-                    <li>食材二</li>
-                    <li class="missing">食材三（需購買）</li>
-                    <!--這樣寫需購買感覺就寫死了，應該要在有class="missing"的地方自動加上，但我不會-->
-                </ul>
-            </div>
-        </div>
-    </div>
 
 </main>
 
