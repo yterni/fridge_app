@@ -1,15 +1,23 @@
 * {box-sizing: border-box;}
 
-h1, .subtitle{
-  text-align: center;
+.page-header {
+  padding-top: 16px;
+  text-align: center;          /* 寫在父層，兩行一起置中 */
 }
 
-h1{
-  font-family:'Times New Roman', Times, serif;
+.page-header h1 {
+  margin: 0 0 4px;             /* 只留下方 4px */
+  font-family: 'Times New Roman', Times, serif;
   font-weight: 500;
 }
 
+.page-header .subtitle {
+  margin: 0;
+}
+
 .container{
+  display:flex;
+  flex-direction: column;
   max-width: 960px;
   margin: 0 auto;
   padding: 0 12px;
@@ -21,24 +29,26 @@ h1{
   border: 1px solid #fff;
   border-radius: 16px;   /* 圓角 */
   padding: 16px;         /* 框線「內」留白 */
-  margin: 16px;
+  /* margin: 16px;          框線「外」留白 */
   display: flex;
   gap: 12px;
   flex-direction: column;
+  /* flex-wrap: wrap; */ /*直排時不需換行*/
+  /* flex: 1; */ /*只在食譜並排要用*/
 }
 
 
 .field{
   display: flex;
   flex-direction: row;
-  margin: 0 auto;
   gap: 8px;
-  align-items: center;
+  align-items: center;       /* 上下置中 */
+  justify-content: center;   /* 左右置中 */
 }
 
 button{
   font-size: small;
-  padding: 4px;
+  padding: 4px 16px;
 }
 
 .item-list{
@@ -66,12 +76,18 @@ button{
   gap: 16px; /* 兩個食譜容器之間的間距 */
 }
 
-
+.recipe-list{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 12px;
+}
 
 .recipe-card{
   background-color: #fff;
   border-radius: 8px 8px;
   padding: 8px;
+  flex: 1 1 280px;
 }
 
 .fresh{
@@ -106,10 +122,7 @@ select{
   font-size: small;
 }
 
-@media (min-width: 786px){
-  .recipes{
-    flex-direction: row;
-  }
+@media (min-width: 768px){
   .recipes .card{
     flex: 1;
   }

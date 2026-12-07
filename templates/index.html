@@ -12,8 +12,10 @@
 
     <main class="container">
 
-        <h1>FreshFridge</h1>
-        <p class="subtitle">冰箱食材新鮮度辨識與食譜推薦系統</p>
+        <header class="page-header">
+            <h1>FreshFridge</h1>
+            <p class="subtitle">冰箱食材新鮮度辨識與食譜推薦系統</p>
+        </header>
 
         <!--上傳區-->
         <div class="card" id="photo_upload">
@@ -34,8 +36,10 @@
                     <option value="western">西式料理</option>
                 </select>
             </div>
-
-            <button>開始分析</button>
+            
+            <div class="field">
+                <button>開始分析</button>
+            </div>
 
         </div>
 
@@ -71,50 +75,61 @@
             <!--中式食譜-->
             <div class="card" id="chinese_recipe">
                 <h2>中式食譜</h2>
-                <div class="recipe-card">
-                    <h3>菜名一</h3>
-                    <ul>
-                        <li>食材一</li>
-                        <li>食材二</li>
-                        <li class="missing">食材三</li>
-                        <!--這樣寫需購買感覺就寫死了，應該要在有class="missing"的地方自動加上，但我不會-->
-                    </ul>
-                </div>
+                <div class="recipe-list">
+                    <div class="recipe-card">
+                        <h3>菜名一</h3>
+                        <ul>
+                            <li>食材一</li>
+                            <li>食材二</li>
+                            <li class="missing">食材三</li>
+                        </ul>
+                    </div>
 
-                <div class="recipe-card">
-                    <h3>菜名二</h3>
-                    <ul>
-                        <li>食材一</li>
-                        <li>食材二</li>
-                        <li class="missing">食材三</li>
-                        <!--這樣寫需購買感覺就寫死了，應該要在有class="missing"的地方自動加上，但我不會-->
-                    </ul>
+                    <div class="recipe-card">
+                        <h3>菜名二</h3>
+                        <ul>
+                            <li>食材一</li>
+                            <li>食材二</li>
+                            <li class="missing">食材三</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
 
             <!--西式食譜-->
             <div class="card" id="western_recipe">
                 <h2>西式食譜</h2>
-                <div class="recipe-card">
-                    <h3>first kind</h3>
-                    <ul>
-                        <li>食材一</li>
-                        <li>食材二</li>
-                        <li class="missing">食材三</li>
-                        <!--這樣寫需購買感覺就寫死了，應該要在有class="missing"的地方自動加上，但我不會-->
-                    </ul>
-                </div>
+                <div class="recipe-list">
+                    <div class="recipe-card">
+                        <h3>first kind</h3>
+                        <ul>
+                            <li>食材一</li>
+                            <li>食材二</li>
+                            <li class="missing">食材三</li>
+                        </ul>
+                    </div>
 
-                <div class="recipe-card">
-                    <h3>second kind</h3>
-                    <ul>
-                        <li>食材一</li>
-                        <li>食材二</li>
-                        <li class="missing">食材三</li>
-                        <!--這樣寫需購買感覺就寫死了，應該要在有class="missing"的地方自動加上，但我不會-->
-                    </ul>
+                    <div class="recipe-card">
+                        <h3>second kind</h3>
+                        <ul>
+                            <li>食材一</li>
+                            <li>食材二</li>
+                            <li class="missing">食材三</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
+
+            <div class="card">
+                <p>找不到配對率夠高的中式食譜</p>
+                <button>看看西式推薦</button>
+            </div>
+
+            <div class="card">
+                <p>找不到配對率夠高的西式食譜</p>
+                <button>看看中式推薦</button>
+            </div>
+
         </div>
 
 </main>
