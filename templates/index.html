@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../static/style.css">
+    <script src="../static/main.js" defer></script>
     <title>FreshFridge</title>
 </head>
 
@@ -20,13 +21,11 @@
         <!--上傳區-->
         <div class="card" id="photo_upload">
 
+            <img id="preview" alt="照片預覽" hidden>
+
             <div class="field">
-                <label for="upload">選擇上傳方式</label>
-                <select id="upload">
-                    <option value="album">從相簿上傳</option>
-                    <option value="file">從檔案選擇上傳</option>
-                    <option value="camera">拍照上傳</option>
-                </select>
+                <label for="photo">選擇照片</label>
+                <input type="file" id="photo" accept="image/*">
             </div>
 
             <div class="field">
@@ -38,7 +37,7 @@
             </div>
             
             <div class="field">
-                <button>開始分析</button>
+                <button id="start_btn">開始分析</button>
             </div>
 
         </div>

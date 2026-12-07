@@ -37,13 +37,19 @@
   /* flex: 1; */ /*只在食譜並排要用*/
 }
 
-
 .field{
   display: flex;
   flex-direction: row;
   gap: 8px;
   align-items: center;       /* 上下置中 */
   justify-content: center;   /* 左右置中 */
+}
+
+#preview{
+  max-width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  align-self: auto;
 }
 
 button{
