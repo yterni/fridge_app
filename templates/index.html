@@ -21,11 +21,14 @@
         <!--上傳區-->
         <div class="card" id="photo_upload">
 
-            <img id="preview" alt="照片預覽" hidden>
-
+            
             <div class="field">
                 <label for="photo">選擇照片</label>
-                <input type="file" id="photo" accept="image/*">
+                <input type="file" id="photo" accept="image/*" multiple>
+            </div>
+
+            <div class="preview-list">
+                <img class="preview" alt="照片預覽" hidden>
             </div>
 
             <div class="field">
@@ -43,7 +46,7 @@
         </div>
 
         <!--辨識結果-->
-        <div class="card" id="result">
+        <div class="card" id="result" hidden>
 
             <h2>辨識結果</h2>
 
@@ -52,7 +55,7 @@
                     <h3>食材名稱一</h3>
                     <p>新鮮</p>
                 </div>
-                <div class="item-card semi">
+                <div class="item-card semi_fresh">
                     <h3>食材名稱二</h3>
                     <p>快壞掉（優先使用）</p>
                 </div>
