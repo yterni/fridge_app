@@ -10,7 +10,7 @@ const fakeData = {
 };
 
 const photoInput = document.querySelector('#photo');
-const previewList = document.querySelector(".preview_list");
+const previewList = document.querySelector(".preview-list");
 // const preview = document.querySelector('.preview');
 // photoInput.addEventListener('change', function(){
 //     const files = photoInput.files; //放在事件函式裡面，這樣選擇的時候才會存進去，不然本來放外面使用者根本還沒選
@@ -21,14 +21,17 @@ const previewList = document.querySelector(".preview_list");
 //         preview.hidden = false;
 //     }
 // });
-photoInput.addEventListener('change', function () {
-  previewList.innerHTML = "";           // 先清空舊預覽
+photoInput.addEventListener('change', function(){
+    const files = photoInput.files; //放在事件函式裡面，這樣選擇的時候才會存進去，不然本來放外面使用者根本還沒選
+    previewList.innerHTML = ""; //先清空
 
-  for (const file of photoInput.files) {
-    const img = document.createElemnt("img");
-    img.src = URL.createObjectURL(file);
-    previewList.appendChild(img);
-  }
+    for (let i = 0; i < files.length; i++){
+        console.log(files[i].name);
+        const url = URL.createObjectURL(files[i]);
+        const img = document.createElement("img");
+        img.src = url;
+        previewList.appendChild(img);
+    }
 });
 
 const btn = document.querySelector('#start_btn');
@@ -57,7 +60,7 @@ function renderItems(items) {
       card.textContent = item.name + "（不判斷）";
     } else {
       card.classList.add(classMap[item.freshness]);
-      card.textContent = `${item.name} ${labelMap[item.freshness]}`;   // 例如 "tomato 快爛"
+      card.textContent = `${item.name} ${classMap[item.freshness]}`;   // 例如 "tomato 快爛"
     }
 
     itemList.appendChild(card);
