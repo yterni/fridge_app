@@ -1,12 +1,21 @@
 console.log('JS 連上了');
 const fakeData = {
   items: [
-    { name: "tomato", freshness: "semi_fresh", missing: true },
-    { name: "milk", freshness: null, missing: true },
-    { name: "beef", freshness: null, missing: false },
-    { name: "spanich", freshness: "fresh", missing: false },
-    { name: "banana", freshness: "rotten", missing: false }
-  ]
+    { name: "tomato", freshness: "semi_fresh" },
+    { name: "milk", freshness: null },
+    { name: "beef", freshness: null },
+    { name: "spinach", freshness: "fresh" },
+    { name: "banana", freshness: "rotten" }
+  ],
+  recipes: {
+    chinese: [
+      { name: "番茄炒蛋", score: 3, match: 0.67, have: ["tomato", "egg"], missing: ["scallion"] },
+      { name: "炒菠菜", score: 1, match: 0.5, have: ["spinach"], missing: ["garlic"] }
+    ],
+    western: [
+      { name: "Tomato Omelette", score: 3, match: 0.75, have: ["tomato", "egg"], missing: ["butter"] }
+    ]
+  }
 };
 
 const photoInput = document.querySelector('#photo');
@@ -48,33 +57,13 @@ function renderItems(items) {
   }
 }
 
-const btn = document.querySelector('#start_btn');
-const typeSelect = document.querySelector('#type');
-const result = document.querySelector('#result');
-btn.addEventListener('click', function(){
-    if(photoInput.files.length === 0){
-        alert('請先選擇照片');
-    }
-    else{
-        console.log(photoInput.files[0].name);
-        console.log(typeSelect.value); //寫type會印出整個<select>，要記得寫.value
-        renderItems(fakeData.items);
-        result.hidden = false;
-
-        if(typeSelect === chinese){
-          renderRecipes(fakeData.items, chinese);
-        }else{
-          renderRecipes(fakeData.items, western);
-        }
-    }
-});
 
 const recipeList = document.querySelector(".recipe-list");
 const chinseRecipe = document.querySelector('#chinese_recipe');
 const westernRecipe = document.querySelector('#western_recipe');
 function renderRecipes(list, container){
 
-    if(container === chinese){
+    if(container === "Srambled eggs"){
       chinseRecipe.innerHTML="";
       const type = document.createElement("h2");
       type.textContent = "中式食譜";
@@ -83,7 +72,7 @@ function renderRecipes(list, container){
       document.body.appendChild(chinseRecipe)
     }
 
-    if(container === western){
+    if(container === "Omelette"){
       westernRecipe.innerHTML="";
       const type = document.createElement("h2");
       type.textContent = "西式食譜";
@@ -97,7 +86,7 @@ function renderRecipes(list, container){
     const recipeCard = document.createElement("div");
 
     const title = document.createElement("h3");
-    title.textContent = "菜名一";
+    title.textContent = (container);
     recipeCard.appendChild(title);
 
     const matchRate = document.createElement("p");
@@ -105,15 +94,36 @@ function renderRecipes(list, container){
     matchRate.textContent = (`配對率 ${Math.round(rate * 100)}%`);
 
     const foodList = document.createElement("ul");
-    for (const item of items){
+    for (const item of list){
       const li = document.createElement("li");
       if(item.missing === true){
         li.classList.add("missing");
       }
-      li.textContent = item;
+      li.textContent = item.name;
       foodList.appendChild(li);
     }
     recipeCard.appendChild(foodList);
 
     document.body.appendChild(recipeCard);
 }
+
+const btn = document.querySelector('#start_btn');
+const typeSelect = document.querySelector('#type');
+const result = document.querySelector('#result');
+btn.addEventListener('click', function(){
+    if(photoInput.files.length === 0){
+        alert('請先選擇照片');
+    }
+    else{
+        console.log(photoInput.files[0].name);
+        console.log(typeSelect.value); //寫type會印出整個<select>，要記得寫.value
+        renderItems(fakeData.items);
+        result.hidden = false;
+
+        if(typeSelect === "chinese"){
+          renderRecipes(fakeData.items, fakeRecipes.chinese);
+        }else if(typeSelect === "western"){
+          renderRecipes(fakeData.items, fakeRecipes.western);
+        }
+    }
+});
