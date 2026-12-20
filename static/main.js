@@ -84,7 +84,7 @@ function renderRecipes(list, container) {
 
   for (const r of list) {
     const card = document.createElement("div");
-    card.classList.add("recipe-card");  //not recipe-list!!!
+    card.classList.add("recipe-card");  //not recipe-list!!!要建置的是recipe-card
 
     const title = document.createElement("h3");
     title.textContent = r.name;
