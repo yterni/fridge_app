@@ -21,11 +21,14 @@
         <!--上傳區-->
         <div class="card" id="photo_upload">
 
-            <img id="preview" alt="照片預覽" hidden>
-
+            
             <div class="field">
                 <label for="photo">選擇照片</label>
-                <input type="file" id="photo" accept="image/*">
+                <input type="file" id="photo" accept="image/*" multiple>
+            </div>
+
+            <div class="preview-list">
+                <!-- 這裡現在由js產生，所以留空就好 -->
             </div>
 
             <div class="field">
@@ -43,27 +46,12 @@
         </div>
 
         <!--辨識結果-->
-        <div class="card" id="result">
+        <div class="card" id="result" hidden>
 
             <h2>辨識結果</h2>
 
             <div class="item-list">
-                <div class="item-card fresh">
-                    <h3>食材名稱一</h3>
-                    <p>新鮮</p>
-                </div>
-                <div class="item-card semi">
-                    <h3>食材名稱二</h3>
-                    <p>快壞掉（優先使用）</p>
-                </div>
-                <div class="item-card rotten">
-                    <h3>食材名稱三</h3>
-                    <p>腐爛，請丟棄</p>
-                </div>
-                <div class="item-card unknown">
-                    <h3>食材名稱四</h3>
-                    <p>未知</p>
-                </div>
+                <!-- 把寫死的卡片拿掉 -->
             </div>
 
         </div>
@@ -72,63 +60,35 @@
         <div class="recipes">
 
             <!--中式食譜-->
-            <div class="card" id="chinese_recipe">
+            <div class="card" id="chinese_recipe" hidden>
                 <h2>中式食譜</h2>
                 <div class="recipe-list">
-                    <div class="recipe-card">
-                        <h3>菜名一</h3>
-                        <ul>
-                            <li>食材一</li>
-                            <li>食材二</li>
-                            <li class="missing">食材三</li>
-                        </ul>
-                    </div>
-
-                    <div class="recipe-card">
-                        <h3>菜名二</h3>
-                        <ul>
-                            <li>食材一</li>
-                            <li>食材二</li>
-                            <li class="missing">食材三</li>
-                        </ul>
-                    </div>
+                    <!-- 寫死的都拿掉 -->
                 </div>
             </div>
 
             <!--西式食譜-->
-            <div class="card" id="western_recipe">
+            <div class="card" id="western_recipe" hidden>
                 <h2>西式食譜</h2>
                 <div class="recipe-list">
-                    <div class="recipe-card">
-                        <h3>first kind</h3>
-                        <ul>
-                            <li>食材一</li>
-                            <li>食材二</li>
-                            <li class="missing">食材三</li>
-                        </ul>
-                    </div>
-
-                    <div class="recipe-card">
-                        <h3>second kind</h3>
-                        <ul>
-                            <li>食材一</li>
-                            <li>食材二</li>
-                            <li class="missing">食材三</li>
-                        </ul>
-                    </div>
+                    <!-- 寫死的都拿掉 -->
                 </div>
             </div>
 
-            <div class="card">
+            <div class="card" id="no_chinese" hidden>
                 <p>找不到配對率夠高的中式食譜</p>
                 <button>看看西式推薦</button>
             </div>
 
-            <div class="card">
+            <div class="card" id="no_western" hidden>
                 <p>找不到配對率夠高的西式食譜</p>
                 <button>看看中式推薦</button>
             </div>
 
+            <div class="card" id="no_recipe" hidden>
+                <p>找不到合適食譜</p>
+            </div>
+            
         </div>
 
 </main>

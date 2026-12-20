@@ -1,5 +1,9 @@
 * {box-sizing: border-box;}
 
+[hidden] {
+  display: none !important;
+}
+
 .page-header {
   padding-top: 16px;
   text-align: center;          /* 寫在父層，兩行一起置中 */
@@ -45,11 +49,18 @@
   justify-content: center;   /* 左右置中 */
 }
 
-#preview{
+.preview-list{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.preview-list img{
   max-width: 100%;
   max-height: 300px;
   object-fit: contain;
-  align-self: auto;
+  align-self: center; /* auto的話是預設，寫了等於沒寫，center才會在flex column左右置中 */
 }
 
 button{
