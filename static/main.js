@@ -9,11 +9,11 @@ const fakeData = {
   ],
   recipes: {
     chinese: [
-      // { name: "番茄炒蛋", score: 3, match: 0.67, have: ["tomato", "egg"], missing: ["scallion"] },
-      // { name: "炒菠菜", score: 1, match: 0.5, have: ["spinach"], missing: ["garlic"] }
+      { name: "番茄炒蛋", score: 3, match: 0.67, have: ["tomato", "egg"], missing: ["scallion"] },
+      { name: "炒菠菜", score: 1, match: 0.5, have: ["spinach"], missing: ["garlic"] }
     ],
     western: [
-      // { name: "Tomato Omelette", score: 3, match: 0.75, have: ["tomato", "egg"], missing: ["butter"] }
+      { name: "Tomato Omelette", score: 3, match: 0.75, have: ["tomato", "egg"], missing: ["butter"] }
     ]
   }
 };
@@ -84,7 +84,7 @@ function renderRecipes(list, container) {
 
   for (const r of list) {
     const card = document.createElement("div");
-    card.classList.add("recipe-list");
+    card.classList.add("recipe-card");  //not recipe-list!!!
 
     const title = document.createElement("h3");
     title.textContent = r.name;
