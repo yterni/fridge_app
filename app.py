@@ -19,7 +19,7 @@ FAKE_RESULT = {
 
 @app.route("/") # 首頁的網址
 def home():
-    return render_template("/index.html") # 不用寫/templates，Flask會自己加templates/
+    return render_template("index.html") # 不用寫/templates，Flask會自己加templates/
 
 @app.route("/api/analyze", methods=["POST"]) # 前端送照片
 def analyze():

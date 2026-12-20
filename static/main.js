@@ -1,22 +1,6 @@
 console.log('JS 連上了');
-const fakeData = {
-  items: [
-    { name: "tomato", freshness: "semi_fresh" },
-    { name: "milk", freshness: null },
-    { name: "beef", freshness: null },
-    { name: "spinach", freshness: "fresh" },
-    { name: "banana", freshness: "rotten" }
-  ],
-  recipes: {
-    chinese: [
-      { name: "番茄炒蛋", score: 3, match: 0.67, have: ["tomato", "egg"], missing: ["scallion"] },
-      { name: "炒菠菜", score: 1, match: 0.5, have: ["spinach"], missing: ["garlic"] }
-    ],
-    western: [
-      { name: "Tomato Omelette", score: 3, match: 0.75, have: ["tomato", "egg"], missing: ["butter"] }
-    ]
-  }
-};
+
+let fakeData = null;
 
 // 元素放最上面
 const photoInput = document.querySelector("#photo");
@@ -141,21 +125,71 @@ function showRecipes(type) {
   }
 }
 
-btn.addEventListener("click", function(){
-    if(photoInput.files.length === 0){
-        alert('請先選擇照片');
-    }
-    else{
-        console.log(photoInput.files[0].name);
-        console.log(typeSelect.value); //寫type會印出整個<select>，要記得寫.value
-        renderItems(fakeData.items);
-        result.hidden = false;
+// btn.addEventListener("click", function(){
+//     if(photoInput.files.length === 0){
+//         alert('請先選擇照片');
+//     }
+//     else{
+//         console.log(photoInput.files[0].name);
+//         console.log(typeSelect.value); //寫type會印出整個<select>，要記得寫.value
+//         renderItems(fakeData.items);
+//         result.hidden = false;
 
-        // 都先產生好，顯示要的，這樣要換就更改hidden就好
-        renderRecipes(fakeData.recipes.chinese, chineseList);
-        renderRecipes(fakeData.recipes.western, westernList);
-        showRecipes(typeSelect.value);
+//         // 都先產生好，顯示要的，這樣要換就更改hidden就好
+//         renderRecipes(fakeData.recipes.chinese, chineseList);
+//         renderRecipes(fakeData.recipes.western, westernList);
+//         showRecipes(typeSelect.value);
+//     }
+// });
+
+
+
+btn.addEventListener("click", async function () {
+  // 每次都會更動，所以不能放外面
+  const files = photoInput.files;
+  const type = typeSelect.value;
+
+  if (files.length === 0) {
+    alert("請先選擇照片");
+    return;                                   // 不往下跑
+  }
+
+  const formData = new FormData();
+  for (const file of files) {
+    formData.append("photos", file);
+  }
+  formData.append("type", type);
+
+  btn.disabled = true;  // 在分析的時候不能重複按
+  btn.textContent = "分析中…";
+
+  try {
+    const res = await fetch("/api/analyze", {
+      method: "POST",
+      body: formData, //要寄出的箱子
+    });
+
+    if (!res.ok) {
+      throw new Error("伺服器錯誤 " + res.status);
     }
+
+    fakeData = await res.json(); // JSON to js
+
+    renderItems(fakeData.items);
+    result.hidden = false;
+
+    // 都先產生好，顯示要的，這樣要換就更改hidden就好
+    renderRecipes(fakeData.recipes.chinese, chineseList);
+    renderRecipes(fakeData.recipes.western, westernList);
+    showRecipes(typeSelect.value);
+
+  } catch (err) {
+    console.log(err);
+    alert("分析失敗，請再試一次");
+  } finally {
+    btn.disabled = false; // 成功或失敗都要恢復按鈕
+    btn.textContent = "開始分析";
+  }
 });
 
 toWesternBtn.addEventListener("click", function () {
