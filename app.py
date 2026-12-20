@@ -1,6 +1,7 @@
 from flask import Flask, render_template, jsonify, request
 
 app = Flask(__name__) # 讓Flask知道app.py在哪個資料夾裡
+# 和這行一樣，只是沒寫就用預設 app = Flask(__name__, template_folder="templates", static_folder="static")
 
 FAKE_RESULT = {
     "items": [
@@ -19,6 +20,18 @@ FAKE_RESULT = {
 @app.route("/") # 首頁的網址
 def home():
     return render_template("/index.html") # 不用寫/templates，Flask會自己加templates/
+
+@app.route("/api/analyze", methods=["POST"]) # 前端送照片
+def analyze():
+    photos = request.files.getlist("photos") # 照片的名字
+    cuisine = request.form.get("type") # 料理偏好
+
+    print("收到", len(photos), "張，偏好：", cuisine)
+
+    if len(photos) == 0: # 沒照片
+        return jsonify({"error": "沒有收到照片"}), 400
+
+    return jsonify(FAKE_RESULT) # 假資料
 
 if __name__ == "__main__":
     app.run(port=5001, debug=True)
