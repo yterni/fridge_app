@@ -9,18 +9,44 @@ const fakeData = {
   ],
   recipes: {
     chinese: [
-      { name: "番茄炒蛋", score: 3, match: 0.67, have: ["tomato", "egg"], missing: ["scallion"] },
-      { name: "炒菠菜", score: 1, match: 0.5, have: ["spinach"], missing: ["garlic"] }
+      // { name: "番茄炒蛋", score: 3, match: 0.67, have: ["tomato", "egg"], missing: ["scallion"] },
+      // { name: "炒菠菜", score: 1, match: 0.5, have: ["spinach"], missing: ["garlic"] }
     ],
     western: [
-      { name: "Tomato Omelette", score: 3, match: 0.75, have: ["tomato", "egg"], missing: ["butter"] }
+      // { name: "Tomato Omelette", score: 3, match: 0.75, have: ["tomato", "egg"], missing: ["butter"] }
     ]
   }
 };
 
-const photoInput = document.querySelector('#photo');
+// 元素放最上面
+const photoInput = document.querySelector("#photo");
 const previewList = document.querySelector(".preview-list");
-photoInput.addEventListener('change', function(){
+
+const itemList = document.querySelector(".item-list");
+const labelMap = { fresh: "新鮮", semi_fresh: "快爛", rotten: "爛掉" };
+const classMap = { fresh: "fresh", semi_fresh: "semi_fresh", rotten: "rotten" };
+
+const btn = document.querySelector("#start_btn");
+const typeSelect = document.querySelector("#type");
+const result = document.querySelector("#result");
+
+const chineseRecipe = document.querySelector("#chinese_recipe");
+const westernRecipe = document.querySelector("#western_recipe");
+const chineseList = document.querySelector("#chinese_recipe .recipe-list");
+const westernList = document.querySelector("#western_recipe .recipe-list");
+
+const noChinese = document.querySelector("#no_chinese");
+const noWestern = document.querySelector("#no_western");
+const noRecipe = document.querySelector("#no_recipe");
+
+const toWesternBtn = document.querySelector("#no_chinese button");
+const toChineseBtn = document.querySelector("#no_western button");
+
+// "chinese" / "western" 拿到對應的元素
+const sections = { chinese: chineseRecipe, western: westernRecipe };
+const hints = { chinese: noChinese, western: noWestern };
+
+photoInput.addEventListener("change", function(){
     const files = photoInput.files; //放在事件函式裡面，這樣選擇的時候才會存進去，不然本來放外面使用者根本還沒選
     previewList.innerHTML = ""; //先清空
 
@@ -34,10 +60,6 @@ photoInput.addEventListener('change', function(){
     //每次重新刷新一張img（不是同一張），因為每次的img都是新元素
 });
 
-
-const itemList = document.querySelector(".item-list");
-const labelMap = { fresh: "新鮮", semi_fresh: "快爛", rotten: "爛掉" };
-const classMap = { fresh: "fresh", semi_fresh: "semi_fresh", rotten: "rotten" };
 function renderItems(items) {
   itemList.innerHTML = "";
 
@@ -57,60 +79,69 @@ function renderItems(items) {
   }
 }
 
+function renderRecipes(list, container) {
+  container.innerHTML = ""; //清空的是recipe-list，所以h2不會被清掉
 
-const recipeList = document.querySelector(".recipe-list");
-const chinseRecipe = document.querySelector('#chinese_recipe');
-const westernRecipe = document.querySelector('#western_recipe');
-function renderRecipes(list, container){
-
-    if(container === "Srambled eggs"){
-      chinseRecipe.innerHTML="";
-      const type = document.createElement("h2");
-      type.textContent = "中式食譜";
-      chinseRecipe.appendChild(type);
-      chinseRecipe.hidden = false;
-      document.body.appendChild(chinseRecipe)
-    }
-
-    if(container === "Omelette"){
-      westernRecipe.innerHTML="";
-      const type = document.createElement("h2");
-      type.textContent = "西式食譜";
-      westernRecipe.appendChild(type);
-      westernRecipe.hidden = false;
-      document.body.appendChild(westernRecipe)
-    }
-
-    recipeList.innerHTML="";
-
-    const recipeCard = document.createElement("div");
+  for (const r of list) {
+    const card = document.createElement("div");
+    card.classList.add("recipe-list");
 
     const title = document.createElement("h3");
-    title.textContent = (container);
-    recipeCard.appendChild(title);
+    title.textContent = r.name;
+    card.appendChild(title);
 
-    const matchRate = document.createElement("p");
-    const rate = 0.6;
-    matchRate.textContent = (`配對率 ${Math.round(rate * 100)}%`);
+    const rate = document.createElement("p");
+    rate.textContent = `配對率 ${Math.round(r.match * 100)}%`;
+    card.appendChild(rate);
 
-    const foodList = document.createElement("ul");
-    for (const item of list){
+    const ul = document.createElement("ul");
+
+    for (const food of r.have) {
       const li = document.createElement("li");
-      if(item.missing === true){
-        li.classList.add("missing");
-      }
-      li.textContent = item.name;
-      foodList.appendChild(li);
+      li.textContent = food;
+      ul.appendChild(li);
     }
-    recipeCard.appendChild(foodList);
 
-    document.body.appendChild(recipeCard);
+    for (const food of r.missing) {
+      const li = document.createElement("li");
+      li.textContent = food;
+      li.classList.add("missing");
+      ul.appendChild(li);
+    }
+
+    card.appendChild(ul);
+    container.appendChild(card);
+  }
 }
 
-const btn = document.querySelector('#start_btn');
-const typeSelect = document.querySelector('#type');
-const result = document.querySelector('#result');
-btn.addEventListener('click', function(){
+function hideAllRecipes() {
+  chineseRecipe.hidden = true;
+  westernRecipe.hidden = true;
+  noChinese.hidden = true;
+  noWestern.hidden = true;
+  noRecipe.hidden = true;
+}
+
+function showRecipes(type) {
+  hideAllRecipes();
+
+  let other;
+  if (type === "chinese") {
+    other = "western";
+  } else {
+    other = "chinese";
+  }
+
+  if (fakeData.recipes[type].length > 0) {
+    sections[type].hidden = false;          // 選的有食譜
+  } else if (fakeData.recipes[other].length > 0) {
+    hints[type].hidden = false;             // 選的沒有，另一種有
+  } else {
+    noRecipe.hidden = false;                // 兩種都沒有
+  }
+}
+
+btn.addEventListener("click", function(){
     if(photoInput.files.length === 0){
         alert('請先選擇照片');
     }
@@ -120,10 +151,19 @@ btn.addEventListener('click', function(){
         renderItems(fakeData.items);
         result.hidden = false;
 
-        if(typeSelect === "chinese"){
-          renderRecipes(fakeData.items, fakeRecipes.chinese);
-        }else if(typeSelect === "western"){
-          renderRecipes(fakeData.items, fakeRecipes.western);
-        }
+        // 都先產生好，顯示要的，這樣要換就更改hidden就好
+        renderRecipes(fakeData.recipes.chinese, chineseList);
+        renderRecipes(fakeData.recipes.western, westernList);
+        showRecipes(typeSelect.value);
     }
+});
+
+toWesternBtn.addEventListener("click", function () {
+  westernRecipe.hidden = false;
+  noChinese.hidden = true;
+});
+
+toChineseBtn.addEventListener("click", function () {
+  chineseRecipe.hidden = false;
+  noWestern.hidden = true;
 });
