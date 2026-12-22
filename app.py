@@ -72,9 +72,15 @@ def analyze():
         filename = uuid.uuid4().hex + ".jpg"
         path = os.path.join(UPLOAD_DIR, filename)
         photo.save(path)
+        try:
+            results = detect(path)
+        finally:
+            os.remove(path)
+
+        print(photo.filename, "-> 偵測到", len(results), "個")
 
         # 偵測，判斷新鮮度
-        for r in detect(path):
+        for r in results:
             label = r["label"]
             freshness = get_freshness(label, r["crop"])
             print(label, round(r["confidence"], 2), freshness)
