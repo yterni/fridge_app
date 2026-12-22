@@ -1,7 +1,10 @@
 import os
 import uuid
+import cv2
+from PIL import Image
 from flask import Flask, render_template, jsonify, request
 from detect import detect
+from fake_models import classify, recommend   # 暫時用假資料
 
 app = Flask(__name__) # 讓Flask知道app.py在哪個資料夾裡
 # 和這行一樣，只是沒寫就用預設 app = Flask(__name__, template_folder="templates", static_folder="static")
@@ -9,49 +12,74 @@ app = Flask(__name__) # 讓Flask知道app.py在哪個資料夾裡
 UPLOAD_DIR = "uploads"
 os.makedirs(UPLOAD_DIR, exist_ok=True)
 
-FAKE_RESULT = {
-    "items": [
-        {"name": "tomato", "freshness": "semi_fresh"},
-        {"name": "milk", "freshness": None},
-    ],
-    "recipes": {
-        "chinese": [
-            {"name": "番茄炒蛋", "score": 3, "match": 0.67,
-             "have": ["tomato", "egg"], "missing": ["scallion"]}
-        ],
-        "western": [],
-    },
+# 不判斷新鮮度的食材
+NON_PRODUCE = {
+    "Chicken", "Pork", "Ham", "Bacon", "Buff Meat", "Minced Meat", "Sausage",
+    "Fish", "Egg", "Milk", "Cheese", "Paneer", "Tofu", "Bread"
 }
 
-@app.route("/") # 首頁的網址
+# 組員的格式改成前端的格式
+FRESHNESS_MAP = {"Fresh": "fresh", "Semi-Fresh": "semi_fresh", "Rotten": "rotten"}
+
+# 新鮮度的推薦權重
+WEIGHT_MAP = {"fresh": 1, "semi_fresh": 2, "rotten": 0}
+
+
+def get_freshness(label, crop):
+    # 回傳 fresh / semi_fresh / rotten，非蔬果回傳 None
+    if label in NON_PRODUCE:
+        return None
+    rgb = cv2.cvtColor(crop, cv2.COLOR_BGR2RGB)
+    image = Image.fromarray(rgb)
+    return FRESHNESS_MAP[classify(image)]
+
+
+@app.route("/")
 def home():
     return render_template("index.html") # 不用寫/templates，Flask會自己加templates/
 
+
 @app.route("/api/analyze", methods=["POST"]) # 前端送照片
 def analyze():
+    # 1. 接收前端資料
     photos = request.files.getlist("photos") # 照片的名字
     cuisine = request.form.get("type") # 料理偏好
-
     print("收到", len(photos), "張，偏好：", cuisine)
 
-    if len(photos) == 0: # 沒照片
+    if len(photos) == 0:
         return jsonify({"error": "沒有收到照片"}), 400
 
-    # 存檔->偵測
-    detections = []
+    items = []      # 給前端顯示的食材
+    weights = {}    # 給 recommend 的食材：{名稱: 權重}
+
     for photo in photos:
+        # 存檔
         filename = uuid.uuid4().hex + ".jpg"
         path = os.path.join(UPLOAD_DIR, filename)
         photo.save(path)
 
-        results = detect(path)
-        for r in results:
-            print(r["label"], round(r["confidence"], 2))
-            detections.append(r)
+        # 偵測，判斷新鮮度
+        for r in detect(path):
+            label = r["label"]
+            freshness = get_freshness(label, r["crop"])
+            print(label, round(r["confidence"], 2), freshness)
+            items.append({"name": label, "freshness": freshness})
 
-    print("總共偵測到", len(detections), "個")
+            # 新鮮度決定權重
+            if freshness == "rotten":
+                continue
+            weight = 1 if freshness is None else WEIGHT_MAP[freshness]
+            weights[label] = max(weight, weights.get(label, 0))
 
-    return jsonify(FAKE_RESULT) # 假資料
+    # 推薦食譜
+    ingredients = []
+    for label, weight in weights.items():
+        ingredients.append({"label": label, "weight": weight})
+    recipes = recommend(ingredients)
+
+    # 6. 回傳給前端
+    return jsonify({"items": items, "recipes": recipes})
+
 
 if __name__ == "__main__":
     app.run(port=5001, debug=True)
