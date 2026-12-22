@@ -151,22 +151,22 @@ btn.addEventListener("click", async function () {
 
   if (files.length === 0) {
     alert("請先選擇照片");
-    return;                                   // 不往下跑
+    return; //沒有選照片就不往下跑了，直接結束函式
   }
 
-  const formData = new FormData();
+  const formData = new FormData(); // 建空箱子裝檔案和文字
   for (const file of files) {
-    formData.append("photos", file);
+    formData.append("photos", file); // 對應Flask的getlist("photos")
   }
-  formData.append("type", type);
+  formData.append("type", type); // form.get("type")
 
   btn.disabled = true;  // 在分析的時候不能重複按
-  btn.textContent = "分析中…";
+  btn.textContent = "分析中⋯";
 
   try {
-    const res = await fetch("/api/analyze", {
+    const res = await fetch("/api/analyze", { // 送去分析，把結果存在res
       method: "POST",
-      body: formData, //要寄出的箱子
+      body: formData, //要送去的東西
     });
 
     if (!res.ok) {
@@ -175,13 +175,13 @@ btn.addEventListener("click", async function () {
 
     fakeData = await res.json(); // JSON to js
 
-    renderItems(fakeData.items);
+    renderItems(fakeData.items); // 產生recipe-card
     result.hidden = false;
 
     // 都先產生好，顯示要的，這樣要換就更改hidden就好
     renderRecipes(fakeData.recipes.chinese, chineseList);
     renderRecipes(fakeData.recipes.western, westernList);
-    showRecipes(typeSelect.value);
+    showRecipes(type);
 
   } catch (err) {
     console.log(err);

@@ -111,7 +111,7 @@ button{
   border-left-color: #2e7d32;
 }
 
-.semi{
+.semi_fresh{
   border-left-color: #ef6c00;
 }
 
@@ -142,5 +142,35 @@ select{
 @media (min-width: 768px){
   .recipes .card{
     flex: 1;
+  }
+}
+
+.field label{
+  white-space: nowrap;
+}
+
+@media (max-width: 600px){
+  .field{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    gap: 8px;
+  }
+
+  .filed input, .filed select, .filed button{
+    width: 80%;
+  }
+
+  .preview-list{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .preview-list img{
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;;
   }
 }
