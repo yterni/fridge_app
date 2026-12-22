@@ -12,10 +12,25 @@ app = Flask(__name__) # 讓Flask知道app.py在哪個資料夾裡
 UPLOAD_DIR = "uploads"
 os.makedirs(UPLOAD_DIR, exist_ok=True)
 
-# 不判斷新鮮度的食材
+# 不判斷新鮮度的食材（名稱要和 YOLO 類別完全一致）
 NON_PRODUCE = {
-    "Chicken", "Pork", "Ham", "Bacon", "Buff Meat", "Minced Meat", "Sausage",
-    "Fish", "Egg", "Milk", "Cheese", "Paneer", "Tofu", "Bread"
+    # 肉類、海鮮
+    "Bacon", "Beef", "Buff Meat", "Chicken", "Chicken Gizzards", "Crab Meat",
+    "Fish", "Ham", "Minced Meat", "Mutton", "Pork", "Sausage",
+    # 蛋、奶、豆製品
+    "Butter", "Cheese", "Egg", "Milk", "Paneer", "Tofu", "Nutrela -Soya Chunks-",
+    # 穀物、麵類
+    "Beaten Rice -Chiura-", "Rice -Chamal-", "Bread", "Chowmein Noodles",
+    "Cornflakec", "Thukpa Noodles", "Wheat", "noodle",
+    # 乾豆、堅果
+    "Black Lentils", "Black beans", "Chickpeas", "Green Lentils",
+    "Rahar ko Daal", "Red Beans", "Red Lentils", "Soyabean -Bhatmas-",
+    "Yellow Lentils", "Masyaura", "Wallnut",
+    # 調味料、其他
+    "Chili Powder", "Cinnamon", "Ketchup", "Olive Oil", "Salt",
+    "Soy Sauce", "Sugar", "mayonnaise", "Ice",
+    # 加工蔬菜
+    "Gundruk", "kimchi", "seaweed"
 }
 
 # 組員的格式改成前端的格式

@@ -60,19 +60,64 @@
   /* 左右置中 */
 }
 
-.preview-list {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
+/* 上傳區直排置中 */
+.field:has(.file-input) {
+  position: relative;
+  flex-direction: column;
   gap: 12px;
 }
 
+/* 隱藏本來的檔案選擇器 */
+.field .file-input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+/* 改成自己做的按鈕 */
+.upload-btn {
+  display: inline-block;
+  padding: 4px 16px;
+  background: #ececec;
+  border: 2px solid white;
+  border-radius: 8px;
+  font-family: system-ui;
+  /* 用系統字體 */
+  font-size: small;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+.upload-btn:active {
+  transform: scale(0.97);
+  /* 模擬按鈕 */
+}
+
+/* 已選幾張 */
+#file_count {
+  margin: 0;
+  font-size: 14px;
+  color: #444;
+}
+
+.preview-list {
+  display: flex;
+  flex-wrap: wrap;
+  /* 排不下就換行 */
+  justify-content: center;
+  /* 每一行都置中 */
+  gap: 12px;
+  margin: 16px 0;
+}
+
 .preview-list img {
-  max-width: 100%;
-  max-height: 300px;
-  object-fit: contain;
-  align-self: center;
-  /* auto的話是預設，寫了等於沒寫，center才會在flex column左右置中 */
+  width: 200px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
 }
 
 button {
@@ -153,36 +198,22 @@ select {
   font-size: small;
 }
 
-@media (min-width: 768px) {
-  .recipes .card {
-    flex: 1;
-  }
-}
-
 .field label {
   white-space: nowrap;
 }
 
 @media (max-width: 600px) {
   .field {
-    display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 8px;
   }
 
-  .filed input,
-  .filed select,
-  .filed button {
+  .field input,
+  .field select,
+  .field button {
     width: 80%;
   }
 
   .preview-list {
-    display: flex;
-    flex-wrap: wrap;
-    /* 排不下就換行 */
-    justify-content: center;
-    /* 每一行都置中 */
     gap: 10px;
     width: 100%;
   }
@@ -190,47 +221,5 @@ select {
   .preview-list img {
     width: calc(50% - 5px);
     /* 一排剛好放兩張 */
-    aspect-ratio: 1;
-    object-fit: cover;
-  }
-
-  /* 隱藏本來的檔案選擇器 */
-  .field .file-input {
-    position: absolute;
-    opacity: 0;
-    width: 1px;
-    height: 1px;
-    pointer-events: none;
-  }
-
-  /* 改成自己做的按鈕 */
-  .upload-btn {
-    display: inline-block;
-    padding: 4px 16px;
-    background: #ececec;
-    border: 2px solid white;
-    border-radius: 8px;
-    font-family: system-ui;
-    /* 用系統字體 */
-    font-size: small;
-    font-weight: normal;
-    cursor: pointer;
-  }
-
-  button {
-    font-size: small;
-    padding: 4px 16px;
-  }
-
-  .upload-btn:active {
-    transform: scale(0.97);
-    /* 模擬按鈕 */
-  }
-
-  /* 已選幾張 */
-  #file_count {
-    margin: 0;
-    font-size: 14px;
-    color: #444;
   }
 }
