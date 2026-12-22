@@ -1,7 +1,13 @@
+import os
+import uuid
 from flask import Flask, render_template, jsonify, request
+from detect import detect
 
 app = Flask(__name__) # 讓Flask知道app.py在哪個資料夾裡
 # 和這行一樣，只是沒寫就用預設 app = Flask(__name__, template_folder="templates", static_folder="static")
+
+UPLOAD_DIR = "uploads"
+os.makedirs(UPLOAD_DIR, exist_ok=True)
 
 FAKE_RESULT = {
     "items": [
@@ -30,6 +36,20 @@ def analyze():
 
     if len(photos) == 0: # 沒照片
         return jsonify({"error": "沒有收到照片"}), 400
+
+    # 存檔->偵測
+    detections = []
+    for photo in photos:
+        filename = uuid.uuid4().hex + ".jpg"
+        path = os.path.join(UPLOAD_DIR, filename)
+        photo.save(path)
+
+        results = detect(path)
+        for r in results:
+            print(r["label"], round(r["confidence"], 2))
+            detections.append(r)
+
+    print("總共偵測到", len(detections), "個")
 
     return jsonify(FAKE_RESULT) # 假資料
 
