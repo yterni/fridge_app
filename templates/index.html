@@ -24,9 +24,16 @@
         <div class="card" id="photo_upload">
 
             
-            <div class="field">
+            <!-- <div class="field">
                 <label for="photo">選擇照片</label>
                 <input type="file" id="photo" accept="image/*" multiple>
+            </div> -->
+
+            <div class="field">
+                <label for="photo">上傳照片</label>
+                <label for="photo" class="upload-btn">拍照或選擇照片</label>
+                <input type="file" id="photo" accept="image/*" multiple class="file-input">
+                <p id="file_count">未選取照片</p>
             </div>
 
             <div class="preview-list">

@@ -174,3 +174,41 @@ select{
     object-fit: cover;;
   }
 }
+
+/* 隱藏本來的檔案選擇器 */
+.field .file-input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+/* 改成自己做的按鈕 */
+.upload-btn {
+  display: inline-block;
+  padding: 4px 16px;
+  background: #ececec;
+  border: 2px solid white;
+  border-radius: 8px;
+  font-family: system-ui;   /* 用系統字體 */
+  font-size: small;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+button{
+  font-size: small;
+  padding: 4px 16px;
+}
+
+.upload-btn:active {
+  transform: scale(0.97); /* 模擬按鈕 */
+}
+
+/* 已選幾張 */
+#file_count {
+  margin: 0;
+  font-size: 14px;
+  color: #444;
+}

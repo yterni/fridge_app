@@ -5,6 +5,7 @@ let fakeData = null;
 // 元素放最上面
 const photoInput = document.querySelector("#photo");
 const previewList = document.querySelector(".preview-list");
+const fileCount = document.querySelector("#file_count");
 
 const itemList = document.querySelector(".item-list");
 const labelMap = { fresh: "新鮮", semi_fresh: "快爛", rotten: "爛掉" };
@@ -33,6 +34,9 @@ const hints = { chinese: noChinese, western: noWestern };
 photoInput.addEventListener("change", function(){
     const files = photoInput.files; //放在事件函式裡面，這樣選擇的時候才會存進去，不然本來放外面使用者根本還沒選
     previewList.innerHTML = ""; //先清空
+
+    // 顯示選了幾張
+    fileCount.textContent = files.length === 0 ? "未選取照片" : `已選 ${files.length} 張`;
 
     for (let i = 0; i < files.length; i++){
         console.log(files[i].name);
@@ -124,25 +128,6 @@ function showRecipes(type) {
     noRecipe.hidden = false;                // 兩種都沒有
   }
 }
-
-// btn.addEventListener("click", function(){
-//     if(photoInput.files.length === 0){
-//         alert('請先選擇照片');
-//     }
-//     else{
-//         console.log(photoInput.files[0].name);
-//         console.log(typeSelect.value); //寫type會印出整個<select>，要記得寫.value
-//         renderItems(fakeData.items);
-//         result.hidden = false;
-
-//         // 都先產生好，顯示要的，這樣要換就更改hidden就好
-//         renderRecipes(fakeData.recipes.chinese, chineseList);
-//         renderRecipes(fakeData.recipes.western, westernList);
-//         showRecipes(typeSelect.value);
-//     }
-// });
-
-
 
 btn.addEventListener("click", async function () {
   // 每次都會更動，所以不能放外面
