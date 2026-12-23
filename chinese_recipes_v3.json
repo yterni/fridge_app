@@ -2139,14 +2139,12 @@
     "ingredients_zh": [
       "杏鮑菇",
       "蒜頭",
-      "辣椒",
-      "白飯"
+      "辣椒"
     ],
     "ingredients_en": [
       "king oyster mushroom",
       "garlic",
-      "chili",
-      "rice"
+      "chili"
     ],
     "steps_zh": [
       "杏鮑菇撕條炸酥或乾煎。",
@@ -2162,12 +2160,14 @@
     "ingredients_zh": [
       "雞蛋",
       "蔥",
-      "蒜頭"
+      "蒜頭",
+      "白飯"
     ],
     "ingredients_en": [
       "egg",
       "green onion",
-      "garlic"
+      "garlic",
+      "rice"
     ],
     "legacy_id": "zh_083",
     "title_en": "Pan-Seared Egg Rice Bowl",
@@ -2465,12 +2465,14 @@
     "ingredients_zh": [
       "豬肉",
       "蒜頭",
-      "辣椒"
+      "辣椒",
+      "豆豉"
     ],
     "ingredients_en": [
       "pork",
       "garlic",
-      "chili"
+      "chili",
+      "fermented black beans"
     ],
     "legacy_id": "zh_103",
     "title_en": "Fermented Black Bean Steamed Pork Ribs",
@@ -2484,12 +2486,14 @@
     "ingredients_zh": [
       "豬肉",
       "蒜頭",
-      "辣椒"
+      "辣椒",
+      "梅干菜"
     ],
     "ingredients_en": [
       "pork",
       "garlic",
-      "chili"
+      "chili",
+      "preserved mustard greens"
     ],
     "legacy_id": "zh_105",
     "title_en": "Preserved Mustard",
