@@ -6,7 +6,7 @@ from flask import Flask, render_template, jsonify, request
 from detect import detect
 from labels_zh import to_zh
 from recipe_setup import load_recommender
-from fake_models import classify  # 暫時用假資料
+from classify import classify
 
 app = Flask(__name__) # 讓Flask知道app.py在哪個資料夾裡
 # 和這行一樣，只是沒寫就用預設 app = Flask(__name__, template_folder="templates", static_folder="static")
@@ -16,25 +16,10 @@ os.makedirs(UPLOAD_DIR, exist_ok=True)
 MATCH_THRESHOLD = 0.5
 recommender = load_recommender()
 
-# 不判斷新鮮度的食材（名稱要和 YOLO 類別完全一致）
-NON_PRODUCE = {
-    # 肉類、海鮮
-    "Bacon", "Beef", "Buff Meat", "Chicken", "Chicken Gizzards", "Crab Meat",
-    "Fish", "Ham", "Minced Meat", "Mutton", "Pork", "Sausage",
-    # 蛋、奶、豆製品
-    "Butter", "Cheese", "Egg", "Milk", "Paneer", "Tofu", "Nutrela -Soya Chunks-",
-    # 穀物、麵類
-    "Beaten Rice -Chiura-", "Rice -Chamal-", "Bread", "Chowmein Noodles",
-    "Cornflakec", "Thukpa Noodles", "Wheat", "noodle",
-    # 乾豆、堅果
-    "Black Lentils", "Black beans", "Chickpeas", "Green Lentils",
-    "Rahar ko Daal", "Red Beans", "Red Lentils", "Soyabean -Bhatmas-",
-    "Yellow Lentils", "Masyaura", "Wallnut",
-    # 調味料、其他
-    "Chili Powder", "Cinnamon", "Ketchup", "Olive Oil", "Salt",
-    "Soy Sauce", "Sugar", "mayonnaise", "Ice",
-    # 加工蔬菜
-    "Gundruk", "kimchi", "seaweed"
+# 模型學過、可以判斷新鮮度的蔬果（其他一律不判斷）
+FRESHNESS_LABELS = {
+    "Banana", "Bitter Gourd", "Cucumber", "Brinjal", "Green Brinjal",
+    "Orange", "Papaya", "Tomato", "Capsicum", "Strawberry", "Water Melon"
 }
 
 # 組員的格式改成前端的格式
@@ -46,7 +31,7 @@ WEIGHT_MAP = {"fresh": 1, "semi_fresh": 2, "rotten": 0}
 
 def get_freshness(label, crop):
     # 回傳 fresh / semi_fresh / rotten，非蔬果回傳 None
-    if label in NON_PRODUCE:
+    if label not in FRESHNESS_LABELS:
         return None
     rgb = cv2.cvtColor(crop, cv2.COLOR_BGR2RGB)
     image = Image.fromarray(rgb)

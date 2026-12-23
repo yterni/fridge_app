@@ -21,7 +21,8 @@
       "倒回滑蛋拌炒均勻，撒上蔥綠即可出鍋。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0001"
   },
   {
     "id": "zh_0002",
@@ -42,7 +43,8 @@
       "倒入蛋液與蔥花，中小火煎炒至蛋液凝固即可。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0002"
   },
   {
     "id": "zh_0003",
@@ -63,7 +65,8 @@
       "熱油鍋爆香蒜末，倒入蛋液兩面煎至金黃。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0003"
   },
   {
     "id": "zh_0004",
@@ -71,7 +74,7 @@
     "title_en": "Preserved Radish Omelette",
     "ingredients_zh": [
       "雞蛋",
-      "白蘿蔔",
+      "菜脯",
       "蔥",
       "蒜頭"
     ],
@@ -86,7 +89,8 @@
       "倒入混入蔥花的蛋液，中小火煎至兩面金黃蓬鬆。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0004"
   },
   {
     "id": "zh_0005",
@@ -105,7 +109,8 @@
       "中火蒸約 10 分鐘至凝固，出鍋淋少許醬油與蔥花。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0005"
   },
   {
     "id": "zh_0006",
@@ -126,7 +131,8 @@
       "熱油爆香蒜片，下紅蘿蔔與高麗菜大火快炒至脆嫩調味。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0006"
   },
   {
     "id": "zh_0007",
@@ -145,7 +151,8 @@
       "爆香蒜末後先炒菜梗，再下菜葉大火快炒調味。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0007"
   },
   {
     "id": "zh_0008",
@@ -166,7 +173,8 @@
       "大火熱油爆香蒜末與辣椒，下空心菜快速翻炒 30 秒起鍋。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0008"
   },
   {
     "id": "zh_0009",
@@ -187,7 +195,8 @@
       "爆香蒜末與紅蘿蔔片，加入花椰菜拌炒調味。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0009"
   },
   {
     "id": "zh_0010",
@@ -206,7 +215,8 @@
       "熱鍋爆香蒜末，放入菠菜大火快炒至軟化加鹽調味。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0010"
   },
   {
     "id": "zh_0011",
@@ -229,7 +239,8 @@
       "加入蒜末、辣椒、醬油與少許水燜煮收汁，撒上蔥花。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0011"
   },
   {
     "id": "zh_0012",
@@ -241,7 +252,7 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "cucumber",
+      "pickled cucumber",
       "garlic",
       "chili"
     ],
@@ -250,7 +261,8 @@
       "拌入蒜末、辣椒、香油與白醋冷藏入味。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0012"
   },
   {
     "id": "zh_0013",
@@ -258,13 +270,13 @@
     "title_en": "Bitter Melon with Salted Egg",
     "ingredients_zh": [
       "苦瓜",
-      "雞蛋",
+      "鹹蛋",
       "蒜頭",
       "蔥"
     ],
     "ingredients_en": [
       "bitter melon",
-      "egg",
+      "salted egg",
       "garlic",
       "green onion"
     ],
@@ -273,7 +285,8 @@
       "炒香蒜末與鹹蛋黃至起泡，加入苦瓜與蛋白拌炒均勻。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0013"
   },
   {
     "id": "zh_0014",
@@ -294,7 +307,8 @@
       "薑絲爆香後下絲瓜炒軟出水，倒回炒蛋拌勻調味。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0014"
   },
   {
     "id": "zh_0015",
@@ -317,7 +331,8 @@
       "爆香蒜末與乾辣椒，下馬鈴薯絲大火快炒，起鍋前淋白醋。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0015"
   },
   {
     "id": "zh_0016",
@@ -338,7 +353,8 @@
       "倒入蛋液與蔥花一起翻炒至熟即可。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0016"
   },
   {
     "id": "zh_0017",
@@ -361,7 +377,8 @@
       "炒香蒜末與洋蔥絲，倒回牛肉片與蔥段拌炒收汁。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0017"
   },
   {
     "id": "zh_0018",
@@ -382,7 +399,8 @@
       "將肉絲與蒜末倒回鍋中與青椒一同調味拌炒。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0018"
   },
   {
     "id": "zh_0019",
@@ -405,28 +423,30 @@
       "淋上蒜泥、醬油膏與少許香油調成的醬汁。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0019"
   },
   {
     "id": "zh_0020",
     "title_zh": "瓜仔肉燥",
     "title_en": "Minced Pork with Pickled Cucumber",
     "ingredients_zh": [
-      "豬肉",
-      "小黃瓜",
-      "蒜頭"
+      "豬絞肉",
+      "蒜頭",
+      "醬瓜"
     ],
     "ingredients_en": [
       "pork",
-      "cucumber",
-      "garlic"
+      "garlic",
+      "pickled cucumber"
     ],
     "steps_zh": [
       "豬絞肉炒至變白出油，加入蒜末炒香。",
       "放入切碎醬瓜與醬汁小火燉煮 15 分鐘。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0020"
   },
   {
     "id": "zh_0021",
@@ -451,7 +471,8 @@
       "加入醬油、米酒與糖燜煮收汁，起鍋前拌入九層塔與辣椒。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0021"
   },
   {
     "id": "zh_0022",
@@ -474,7 +495,8 @@
       "爆香乾辣椒、蒜末與蔥段，加入雞丁與糖醋醬汁快炒。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0022"
   },
   {
     "id": "zh_0023",
@@ -497,7 +519,8 @@
       "倒入醬油與高湯蓋過食材，中小火燉煮 20 分鐘至軟爛。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0023"
   },
   {
     "id": "zh_0024",
@@ -507,20 +530,23 @@
       "雞肉",
       "馬鈴薯",
       "紅蘿蔔",
-      "洋蔥"
+      "洋蔥",
+      "白飯"
     ],
     "ingredients_en": [
       "chicken",
       "potato",
       "carrot",
-      "onion"
+      "onion",
+      "rice"
     ],
     "steps_zh": [
       "洋蔥炒至焦糖化，加入雞肉塊、馬鈴薯與紅蘿蔔翻炒。",
       "加水煮滾後轉小火煮 15 分鐘，關火放入咖哩塊融化煮稠。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0024"
   },
   {
     "id": "zh_0025",
@@ -545,7 +571,8 @@
       "加水與豆腐小火燒煮入味，勾薄芡並撒上蔥花。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0025"
   },
   {
     "id": "zh_0026",
@@ -568,7 +595,8 @@
       "加入蒜末、紅蘿蔔片、醬油與水燒煮入味，撒蔥花起鍋。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0026"
   },
   {
     "id": "zh_0027",
@@ -576,12 +604,12 @@
     "title_en": "Century Egg with Tofu",
     "ingredients_zh": [
       "豆腐",
-      "雞蛋",
+      "皮蛋",
       "蔥"
     ],
     "ingredients_en": [
       "tofu",
-      "egg",
+      "century egg",
       "green onion"
     ],
     "steps_zh": [
@@ -589,7 +617,8 @@
       "淋上醬油膏並撒上蔥花即可。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0027"
   },
   {
     "id": "zh_0028",
@@ -614,14 +643,15 @@
       "淋上檸檬汁、蒜末、辣椒與魚露調成的醬汁。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0028"
   },
   {
     "id": "zh_0029",
     "title_zh": "蝦仁炒蛋",
     "title_en": "Shrimp Egg Stir-Fry",
     "ingredients_zh": [
-      "蝦子",
+      "蝦仁",
       "雞蛋",
       "蔥"
     ],
@@ -635,7 +665,8 @@
       "將蝦仁與蔥花混入蛋液，中小火滑炒至蛋液嫩熟。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0029"
   },
   {
     "id": "zh_0030",
@@ -656,7 +687,8 @@
       "大火蒸 5 分鐘，出鍋撒上蔥花。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0030"
   },
   {
     "id": "zh_0031",
@@ -679,7 +711,8 @@
       "倒入牛奶煮微滾，淋入蛋液形成蛋花並調味。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0031"
   },
   {
     "id": "zh_0032",
@@ -702,7 +735,8 @@
       "所有食材加水與薑片燉煮 35 分鐘，加鹽與蔥花調味。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0032"
   },
   {
     "id": "zh_0033",
@@ -725,7 +759,8 @@
       "淋入蛋液形成蛋花，加鹽與蔥花即可。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0033"
   },
   {
     "id": "zh_0034",
@@ -735,20 +770,23 @@
       "雞蛋",
       "蔥",
       "紅蘿蔔",
-      "洋蔥"
+      "洋蔥",
+      "白米"
     ],
     "ingredients_en": [
       "egg",
       "green onion",
       "carrot",
-      "onion"
+      "onion",
+      "rice"
     ],
     "steps_zh": [
       "冷飯與蛋液拌勻或先炒散蛋液，加入洋蔥末與紅蘿蔔末炒香。",
       "大火翻炒至米粒分明，起鍋前撒入大量蔥花與醬油嗆香。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0034"
   },
   {
     "id": "zh_0035",
@@ -767,7 +805,8 @@
       "與冰牛奶一同放入果汁機打勻即可飲用。"
     ],
     "source": "Custom_Chinese_Recipes_W1",
-    "tier": "curated_baseline"
+    "tier": "curated_baseline",
+    "legacy_id": "zh_0035"
   },
   {
     "id": "zh_0036",
@@ -790,7 +829,8 @@
       "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
     ],
     "source": "Expanded_Home_Recipes_v2",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0036"
   },
   {
     "id": "zh_0037",
@@ -811,7 +851,8 @@
       "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
     ],
     "source": "Expanded_Home_Recipes_v2",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0037"
   },
   {
     "id": "zh_0038",
@@ -834,16 +875,18 @@
       "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
     ],
     "source": "Expanded_Home_Recipes_v2",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0038"
   },
   {
     "id": "zh_0039",
     "title_zh": "滑蛋蝦仁蓋飯",
     "title_en": "Shrimp Egg Rice Bowl",
     "ingredients_zh": [
-      "蝦子",
+      "蝦仁",
       "雞蛋",
-      "蔥"
+      "蔥",
+      "白飯"
     ],
     "ingredients_en": [
       "shrimp",
@@ -855,14 +898,15 @@
       "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
     ],
     "source": "Expanded_Home_Recipes_v2",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0039"
   },
   {
     "id": "zh_0040",
     "title_zh": "蒜香奶油蘑菇",
     "title_en": "Garlic Butter Mushrooms",
     "ingredients_zh": [
-      "香菇",
+      "蘑菇",
       "奶油",
       "蒜頭"
     ],
@@ -876,7 +920,8 @@
       "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
     ],
     "source": "Expanded_Home_Recipes_v2",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0040"
   },
   {
     "id": "zh_0041",
@@ -899,7 +944,8 @@
       "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
     ],
     "source": "Expanded_Home_Recipes_v2",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0041"
   },
   {
     "id": "zh_0042",
@@ -920,7 +966,8 @@
       "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
     ],
     "source": "Expanded_Home_Recipes_v2",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0042"
   },
   {
     "id": "zh_0043",
@@ -941,7 +988,8 @@
       "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
     ],
     "source": "Expanded_Home_Recipes_v2",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0043"
   },
   {
     "id": "zh_0044",
@@ -957,12 +1005,10 @@
       "green onion",
       "garlic"
     ],
-    "steps_zh": [
-      "備齊食材並切妥。",
-      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
-    ],
+    "steps_zh": "嫩豆腐切塊與蔥花備妥；淋上醬油、香油與少許蒜末即可上桌，無須加熱。",
     "source": "Expanded_Home_Recipes_v2",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0044"
   },
   {
     "id": "zh_0045",
@@ -970,7 +1016,7 @@
     "title_en": "Cabbage with Bacon",
     "ingredients_zh": [
       "高麗菜",
-      "豬肉",
+      "培根",
       "蒜頭"
     ],
     "ingredients_en": [
@@ -983,7 +1029,8 @@
       "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
     ],
     "source": "Expanded_Home_Recipes_v2",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0045"
   },
   {
     "id": "zh_0046",
@@ -1006,7 +1053,8 @@
       "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
     ],
     "source": "Expanded_Home_Recipes_v2",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0046"
   },
   {
     "id": "zh_0047",
@@ -1022,12 +1070,10 @@
       "carrot",
       "egg"
     ],
-    "steps_zh": [
-      "備齊食材並切妥。",
-      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
-    ],
+    "steps_zh": "馬鈴薯蒸熟壓泥放涼，拌入蛋丁、蔬菜丁與美乃滋調味後冷藏定型即可。",
     "source": "Expanded_Home_Recipes_v2",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0047"
   },
   {
     "id": "zh_0048",
@@ -1043,12 +1089,10 @@
       "cheese",
       "onion"
     ],
-    "steps_zh": [
-      "備齊食材並切妥。",
-      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
-    ],
+    "steps_zh": "蛋液打勻加入起司與配料，倒入平底鍋或烤皿以中小火煎烤至凝固金黃即可。",
     "source": "Expanded_Home_Recipes_v2",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0048"
   },
   {
     "id": "zh_0049",
@@ -1069,7 +1113,8 @@
       "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
     ],
     "source": "Expanded_Home_Recipes_v2",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0049"
   },
   {
     "id": "zh_0050",
@@ -1078,19 +1123,22 @@
     "ingredients_zh": [
       "雞蛋",
       "蔥",
-      "薑"
+      "薑",
+      "紫菜"
     ],
     "ingredients_en": [
       "egg",
       "green onion",
-      "ginger"
+      "ginger",
+      "seaweed"
     ],
     "steps_zh": [
       "備齊食材並切妥。",
       "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
     ],
     "source": "Expanded_Home_Recipes_v2",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0050"
   },
   {
     "id": "zh_0051",
@@ -1111,7 +1159,8 @@
       "爆香蒜末與蔥段，倒回牛肉拌炒均勻即可。"
     ],
     "source": "Manual_Append",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0051"
   },
   {
     "id": "zh_0052",
@@ -1132,7 +1181,8 @@
       "加入青椒、洋蔥與黑胡椒醬拌勻。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0052"
   },
   {
     "id": "zh_0053",
@@ -1153,10 +1203,32 @@
       "淋上新鮮檸檬汁與蒜香醬汁拌勻。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0053"
   },
   {
     "id": "zh_0054",
+    "title_zh": "醬燒茄子",
+    "ingredients_zh": [
+      "茄子",
+      "蒜頭",
+      "蔥",
+      "九層塔"
+    ],
+    "ingredients_en": [
+      "eggplant",
+      "garlic",
+      "green onion",
+      "thai basil"
+    ],
+    "legacy_id": "zh_053",
+    "title_en": "Soy-Braised Eggplant",
+    "steps_zh": "將茄子、蒜頭、蔥、九層塔洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
+  },
+  {
+    "id": "zh_0055",
     "title_zh": "香菇滑雞",
     "title_en": "Chicken with Shiitake",
     "ingredients_zh": [
@@ -1174,10 +1246,11 @@
       "加入薑絲蒸熟或燜煮至入味。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0054"
   },
   {
-    "id": "zh_0055",
+    "id": "zh_0056",
     "title_zh": "糖醋排骨",
     "title_en": "Sweet and Sour Ribs",
     "ingredients_zh": [
@@ -1195,10 +1268,11 @@
       "以糖醋醬汁裹勻排骨與洋蔥青椒。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0055"
   },
   {
-    "id": "zh_0056",
+    "id": "zh_0057",
     "title_zh": "梅菜扣肉",
     "title_en": "Braised Pork with Preserved Mustard",
     "ingredients_zh": [
@@ -1216,10 +1290,11 @@
       "蒸煮至軟爛後倒扣上桌。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0056"
   },
   {
-    "id": "zh_0057",
+    "id": "zh_0058",
     "title_zh": "蔥燒排骨",
     "title_en": "Braised Ribs with Scallion",
     "ingredients_zh": [
@@ -1237,10 +1312,32 @@
       "加水與醬油燉煮至收汁。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0057"
   },
   {
-    "id": "zh_0058",
+    "id": "zh_0059",
+    "title_zh": "番茄燉牛腩",
+    "ingredients_zh": [
+      "牛肉",
+      "番茄",
+      "洋蔥",
+      "紅蘿蔔"
+    ],
+    "ingredients_en": [
+      "beef",
+      "tomato",
+      "onion",
+      "carrot"
+    ],
+    "legacy_id": "zh_057",
+    "title_en": "Tomato Braised Beef Brisket",
+    "steps_zh": "將牛肉、番茄、洋蔥、紅蘿蔔洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
+  },
+  {
+    "id": "zh_0060",
     "title_zh": "榨菜肉絲炒飯",
     "title_en": "Fried Rice with Preserved Vegetable",
     "ingredients_zh": [
@@ -1260,10 +1357,11 @@
       "倒入隔夜飯大火炒鬆即可。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0058"
   },
   {
-    "id": "zh_0059",
+    "id": "zh_0061",
     "title_zh": "番茄炒蛋蓋飯",
     "title_en": "Tomato Egg Rice Bowl",
     "ingredients_zh": [
@@ -1283,10 +1381,11 @@
       "鋪在白飯上即可。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0059"
   },
   {
-    "id": "zh_0060",
+    "id": "zh_0062",
     "title_zh": "滑蛋蝦仁",
     "title_en": "Scrambled Eggs with Shrimp",
     "ingredients_zh": [
@@ -1304,10 +1403,11 @@
       "推炒至半熟滑嫩起鍋。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0060"
   },
   {
-    "id": "zh_0061",
+    "id": "zh_0063",
     "title_zh": "蛤蜊絲瓜",
     "title_en": "Loofah with Clams",
     "ingredients_zh": [
@@ -1325,10 +1425,30 @@
       "加入蛤蜊蓋鍋燜至開殼。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0061"
   },
   {
-    "id": "zh_0062",
+    "id": "zh_0064",
+    "title_zh": "高麗菜炒蛋",
+    "ingredients_zh": [
+      "高麗菜",
+      "雞蛋",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "cabbage",
+      "egg",
+      "garlic"
+    ],
+    "legacy_id": "zh_061",
+    "title_en": "Cabbage Stir-Fried Egg",
+    "steps_zh": "將高麗菜、雞蛋、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
+  },
+  {
+    "id": "zh_0065",
     "title_zh": "薑絲大腸",
     "title_en": "Pork Intestine with Ginger",
     "ingredients_zh": [
@@ -1346,10 +1466,32 @@
       "加醋與酸菜提味拌勻。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0062"
   },
   {
-    "id": "zh_0063",
+    "id": "zh_0066",
+    "title_zh": "櫻花蝦炒高麗菜",
+    "ingredients_zh": [
+      "高麗菜",
+      "蒜頭",
+      "辣椒",
+      "櫻花蝦"
+    ],
+    "ingredients_en": [
+      "cabbage",
+      "garlic",
+      "chili",
+      "sakura shrimp"
+    ],
+    "title_en": "Stir-Fried Cabbage with Sakura Shrimp",
+    "legacy_id": "zh_062",
+    "steps_zh": "將高麗菜、蒜頭、辣椒、櫻花蝦洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
+  },
+  {
+    "id": "zh_0067",
     "title_zh": "鳳梨蝦球",
     "title_en": "Pineapple Shrimp",
     "ingredients_zh": [
@@ -1367,10 +1509,11 @@
       "與鳳梨塊拌入美乃滋即可。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0063"
   },
   {
-    "id": "zh_0064",
+    "id": "zh_0068",
     "title_zh": "清蒸鱸魚",
     "title_en": "Steamed Sea Bass",
     "ingredients_zh": [
@@ -1388,10 +1531,30 @@
       "淋上醬油與熱油蔥絲。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0064"
   },
   {
-    "id": "zh_0065",
+    "id": "zh_0069",
+    "title_zh": "小黃瓜炒肉片",
+    "ingredients_zh": [
+      "豬肉",
+      "小黃瓜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "pork",
+      "pickled cucumber",
+      "garlic"
+    ],
+    "legacy_id": "zh_064",
+    "title_en": "Pork Slices (Stir-Fried)",
+    "steps_zh": "將豬肉、小黃瓜、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
+  },
+  {
+    "id": "zh_0070",
     "title_zh": "豆豉鮮蚵",
     "title_en": "Oysters with Fermented Black Beans",
     "ingredients_zh": [
@@ -1411,10 +1574,30 @@
       "輕推拌炒至熟透起鍋。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0065"
   },
   {
-    "id": "zh_0066",
+    "id": "zh_0071",
+    "title_zh": "玉米濃湯蛋花",
+    "ingredients_zh": [
+      "玉米",
+      "雞蛋",
+      "洋蔥"
+    ],
+    "ingredients_en": [
+      "corn",
+      "egg",
+      "onion"
+    ],
+    "legacy_id": "zh_065",
+    "title_en": "Cream Soup Egg",
+    "steps_zh": "將玉米、雞蛋、洋蔥洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
+  },
+  {
+    "id": "zh_0072",
     "title_zh": "炒青花菜",
     "title_en": "Stir-Fried Broccoli",
     "ingredients_zh": [
@@ -1432,10 +1615,30 @@
       "蒜末爆香後快速拌炒入味。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0066"
   },
   {
-    "id": "zh_0067",
+    "id": "zh_0073",
+    "title_zh": "玉米炒蛋",
+    "ingredients_zh": [
+      "玉米",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "corn",
+      "egg",
+      "green onion"
+    ],
+    "legacy_id": "zh_066",
+    "title_en": "Stir-Fried Egg",
+    "steps_zh": "將玉米、雞蛋、蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
+  },
+  {
+    "id": "zh_0074",
     "title_zh": "乾煸四季豆",
     "title_en": "Dry-Fried Green Beans",
     "ingredients_zh": [
@@ -1453,29 +1656,33 @@
       "加入絞肉與蒜末炒香收乾。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0067"
   },
   {
-    "id": "zh_0068",
+    "id": "zh_0075",
     "title_zh": "蠔油芥藍",
     "title_en": "Chinese Broccoli with Oyster Sauce",
     "ingredients_zh": [
       "芥藍",
-      "蒜頭"
+      "蒜頭",
+      "蠔油"
     ],
     "ingredients_en": [
       "chinese broccoli",
-      "garlic"
+      "garlic",
+      "oyster sauce"
     ],
     "steps_zh": [
       "芥藍汆燙後撈起排盤。",
       "淋上蒜香蠔油醬汁。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0068"
   },
   {
-    "id": "zh_0069",
+    "id": "zh_0076",
     "title_zh": "蒜炒地瓜葉",
     "title_en": "Stir-Fried Sweet Potato Leaves",
     "ingredients_zh": [
@@ -1491,31 +1698,54 @@
       "加鹽調味至葉片轉綠即可。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0069"
   },
   {
-    "id": "zh_0070",
+    "id": "zh_0077",
+    "title_zh": "香菇炒青江菜",
+    "ingredients_zh": [
+      "香菇",
+      "青江菜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "shiitake mushroom",
+      "bok choy",
+      "garlic"
+    ],
+    "legacy_id": "zh_069",
+    "title_en": "Shiitake Stir-Fried Bok Choy",
+    "steps_zh": "將香菇、青江菜、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
+  },
+  {
+    "id": "zh_0078",
     "title_zh": "味噌豆腐湯",
     "title_en": "Miso Tofu Soup",
     "ingredients_zh": [
       "豆腐",
       "海帶芽",
-      "青蔥"
+      "青蔥",
+      "味噌"
     ],
     "ingredients_en": [
       "tofu",
       "seaweed",
-      "green onion"
+      "green onion",
+      "miso"
     ],
     "steps_zh": [
       "高湯煮滾後下豆腐與海帶芽。",
       "關火溶入味噌並撒蔥花。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0070"
   },
   {
-    "id": "zh_0071",
+    "id": "zh_0079",
     "title_zh": "酸辣湯",
     "title_en": "Hot and Sour Soup",
     "ingredients_zh": [
@@ -1535,10 +1765,30 @@
       "加醋與白胡椒調味後淋蛋花。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0071"
   },
   {
-    "id": "zh_0072",
+    "id": "zh_0080",
+    "title_zh": "薑絲炒肉片",
+    "ingredients_zh": [
+      "豬肉",
+      "薑",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "pork",
+      "ginger",
+      "green onion"
+    ],
+    "legacy_id": "zh_071",
+    "title_en": "Ginger Stir-Fried",
+    "steps_zh": "將豬肉、薑、蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
+  },
+  {
+    "id": "zh_0081",
     "title_zh": "蘿蔔排骨湯",
     "title_en": "Radish Pork Rib Soup",
     "ingredients_zh": [
@@ -1556,10 +1806,30 @@
       "加入白蘿蔔煮至透軟。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0072"
   },
   {
-    "id": "zh_0073",
+    "id": "zh_0082",
+    "title_zh": "蒜香四季豆",
+    "ingredients_zh": [
+      "四季豆",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "green bean",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_072",
+    "title_en": "Garlic Green Beans",
+    "steps_zh": "將四季豆、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
+  },
+  {
+    "id": "zh_0083",
     "title_zh": "苦瓜排骨湯",
     "title_en": "Bitter Melon Rib Soup",
     "ingredients_zh": [
@@ -1577,10 +1847,30 @@
       "調味至湯頭回甘即可。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0073"
   },
   {
-    "id": "zh_0074",
+    "id": "zh_0084",
+    "title_zh": "乾煸四季豆肉末",
+    "ingredients_zh": [
+      "四季豆",
+      "豬絞肉",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "green bean",
+      "ground pork",
+      "garlic"
+    ],
+    "legacy_id": "zh_073",
+    "title_en": "Green Beans",
+    "steps_zh": "將四季豆、豬絞肉、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
+  },
+  {
+    "id": "zh_0085",
     "title_zh": "絲瓜蛤蜊湯",
     "title_en": "Loofah Clam Soup",
     "ingredients_zh": [
@@ -1598,10 +1888,11 @@
       "開殼後加鹽與香油。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0074"
   },
   {
-    "id": "zh_0075",
+    "id": "zh_0086",
     "title_zh": "白菜滷",
     "title_en": "Braised Napa Cabbage",
     "ingredients_zh": [
@@ -1621,10 +1912,30 @@
       "加粉絲收汁入味。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0075"
   },
   {
-    "id": "zh_0076",
+    "id": "zh_0087",
+    "title_zh": "金針菇炒蛋",
+    "ingredients_zh": [
+      "金針菇",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "enoki mushroom",
+      "egg",
+      "green onion"
+    ],
+    "legacy_id": "zh_075",
+    "title_en": "Enoki Stir-Fried Egg",
+    "steps_zh": "將金針菇、雞蛋、蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
+  },
+  {
+    "id": "zh_0088",
     "title_zh": "魚香茄子",
     "title_en": "Yu Xiang Eggplant",
     "ingredients_zh": [
@@ -1644,10 +1955,30 @@
       "加醬汁翻炒收汁。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0076"
   },
   {
-    "id": "zh_0077",
+    "id": "zh_0089",
+    "title_zh": "金針菇肉捲",
+    "ingredients_zh": [
+      "金針菇",
+      "豬肉",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "enoki mushroom",
+      "pork",
+      "green onion"
+    ],
+    "legacy_id": "zh_076",
+    "title_en": "Pork Rolls (Enoki)",
+    "steps_zh": "將金針菇、豬肉、蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
+  },
+  {
+    "id": "zh_0090",
     "title_zh": "炒豆芽菜",
     "title_en": "Stir-Fried Bean Sprouts",
     "ingredients_zh": [
@@ -1665,10 +1996,11 @@
       "最後放韭菜略炒起鍋。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0077"
   },
   {
-    "id": "zh_0078",
+    "id": "zh_0091",
     "title_zh": "蒜炒洋蔥蛋",
     "title_en": "Onion Omelet",
     "ingredients_zh": [
@@ -1686,33 +2018,37 @@
       "煎至凝固切塊上桌。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0078"
   },
   {
-    "id": "zh_0079",
+    "id": "zh_0092",
     "title_zh": "咖哩雞飯",
     "title_en": "Chicken Curry Rice",
     "ingredients_zh": [
       "雞肉",
       "馬鈴薯",
       "紅蘿蔔",
-      "洋蔥"
+      "洋蔥",
+      "白飯"
     ],
     "ingredients_en": [
       "chicken",
       "potato",
       "carrot",
-      "onion"
+      "onion",
+      "rice"
     ],
     "steps_zh": [
       "蔬菜與雞肉炒香後加水煮軟。",
       "放入咖哩塊煮濃稠配飯。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0079"
   },
   {
-    "id": "zh_0080",
+    "id": "zh_0093",
     "title_zh": "滷肉飯肉燥",
     "title_en": "Braised Pork Topping",
     "ingredients_zh": [
@@ -1730,10 +2066,11 @@
       "加醬油與香料滷至入味。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0080"
   },
   {
-    "id": "zh_0081",
+    "id": "zh_0094",
     "title_zh": "蔥油拌麵",
     "title_en": "Scallion Oil Noodles",
     "ingredients_zh": [
@@ -1751,10 +2088,30 @@
       "淋醬汁即可食用。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0081"
   },
   {
-    "id": "zh_0082",
+    "id": "zh_0095",
+    "title_zh": "滷肉燥",
+    "ingredients_zh": [
+      "豬絞肉",
+      "蒜頭",
+      "紅蔥頭"
+    ],
+    "ingredients_en": [
+      "ground pork",
+      "garlic",
+      "shallot"
+    ],
+    "title_en": "Taiwanese Braised Pork Sauce",
+    "legacy_id": "zh_081",
+    "steps_zh": "將豬絞肉、蒜頭、紅蔥頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
+  },
+  {
+    "id": "zh_0096",
     "title_zh": "醬燒豆腐",
     "title_en": "Soy Braised Tofu",
     "ingredients_zh": [
@@ -1772,31 +2129,54 @@
       "收汁後撒蔥花。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0082"
   },
   {
-    "id": "zh_0083",
+    "id": "zh_0097",
     "title_zh": "椒鹽杏鮑菇",
     "title_en": "Salt and Pepper King Oyster Mushroom",
     "ingredients_zh": [
       "杏鮑菇",
       "蒜頭",
-      "辣椒"
+      "辣椒",
+      "白飯"
     ],
     "ingredients_en": [
       "king oyster mushroom",
       "garlic",
-      "chili"
+      "chili",
+      "rice"
     ],
     "steps_zh": [
       "杏鮑菇撕條炸酥或乾煎。",
       "撒椒鹽與蒜末拌勻。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0083"
   },
   {
-    "id": "zh_0084",
+    "id": "zh_0098",
+    "title_zh": "醬油煎蛋蓋飯",
+    "ingredients_zh": [
+      "雞蛋",
+      "蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "egg",
+      "green onion",
+      "garlic"
+    ],
+    "legacy_id": "zh_083",
+    "title_en": "Pan-Seared Egg Rice Bowl",
+    "steps_zh": "將雞蛋、蔥、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
+  },
+  {
+    "id": "zh_0099",
     "title_zh": "塔香炒蛤蜊",
     "title_en": "Stir-Fried Clams with Basil",
     "ingredients_zh": [
@@ -1816,10 +2196,11 @@
       "丟入九層塔翻炒起鍋。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0084"
   },
   {
-    "id": "zh_0085",
+    "id": "zh_0100",
     "title_zh": "金沙南瓜",
     "title_en": "Salted Egg Pumpkin",
     "ingredients_zh": [
@@ -1837,224 +2218,11 @@
       "撒蔥花拌勻即可。"
     ],
     "source": "Curated_Expansion_v3",
-    "tier": "expanded"
+    "tier": "expanded",
+    "legacy_id": "zh_0085"
   },
   {
-    "id": "zh_053",
-    "title_zh": "醬燒茄子",
-    "ingredients_zh": [
-      "茄子",
-      "蒜頭",
-      "蔥",
-      "九層塔"
-    ],
-    "ingredients_en": [
-      "Eggplant",
-      "Garlic",
-      "Scallion",
-      "九層塔"
-    ]
-  },
-  {
-    "id": "zh_057",
-    "title_zh": "番茄燉牛腩",
-    "ingredients_zh": [
-      "牛肉",
-      "番茄",
-      "洋蔥",
-      "紅蘿蔔"
-    ],
-    "ingredients_en": [
-      "Beef",
-      "Tomato",
-      "Onion",
-      "Carrot"
-    ]
-  },
-  {
-    "id": "zh_061",
-    "title_zh": "高麗菜炒蛋",
-    "ingredients_zh": [
-      "高麗菜",
-      "雞蛋",
-      "蒜頭"
-    ],
-    "ingredients_en": [
-      "Cabbage",
-      "Egg",
-      "Garlic"
-    ]
-  },
-  {
-    "id": "zh_062",
-    "title_zh": "櫻花蝦炒高麗菜",
-    "ingredients_zh": [
-      "高麗菜",
-      "蒜頭",
-      "辣椒"
-    ],
-    "ingredients_en": [
-      "Cabbage",
-      "Garlic",
-      "Chili"
-    ]
-  },
-  {
-    "id": "zh_064",
-    "title_zh": "小黃瓜炒肉片",
-    "ingredients_zh": [
-      "豬肉",
-      "小黃瓜",
-      "蒜頭"
-    ],
-    "ingredients_en": [
-      "Pork",
-      "Cucumber",
-      "Garlic"
-    ]
-  },
-  {
-    "id": "zh_065",
-    "title_zh": "玉米濃湯蛋花",
-    "ingredients_zh": [
-      "玉米",
-      "雞蛋",
-      "洋蔥"
-    ],
-    "ingredients_en": [
-      "Corn",
-      "Egg",
-      "Onion"
-    ]
-  },
-  {
-    "id": "zh_066",
-    "title_zh": "玉米炒蛋",
-    "ingredients_zh": [
-      "玉米",
-      "雞蛋",
-      "蔥"
-    ],
-    "ingredients_en": [
-      "Corn",
-      "Egg",
-      "Scallion"
-    ]
-  },
-  {
-    "id": "zh_069",
-    "title_zh": "香菇炒青江菜",
-    "ingredients_zh": [
-      "香菇",
-      "青江菜",
-      "蒜頭"
-    ],
-    "ingredients_en": [
-      "香菇",
-      "Bok Choy",
-      "Garlic"
-    ]
-  },
-  {
-    "id": "zh_071",
-    "title_zh": "薑絲炒肉片",
-    "ingredients_zh": [
-      "豬肉",
-      "薑",
-      "蔥"
-    ],
-    "ingredients_en": [
-      "Pork",
-      "Ginger",
-      "Scallion"
-    ]
-  },
-  {
-    "id": "zh_072",
-    "title_zh": "蒜香四季豆",
-    "ingredients_zh": [
-      "四季豆",
-      "蒜頭",
-      "辣椒"
-    ],
-    "ingredients_en": [
-      "四季豆",
-      "Garlic",
-      "Chili"
-    ]
-  },
-  {
-    "id": "zh_073",
-    "title_zh": "乾煸四季豆肉末",
-    "ingredients_zh": [
-      "四季豆",
-      "豬絞肉",
-      "蒜頭"
-    ],
-    "ingredients_en": [
-      "四季豆",
-      "豬絞肉",
-      "Garlic"
-    ]
-  },
-  {
-    "id": "zh_075",
-    "title_zh": "金針菇炒蛋",
-    "ingredients_zh": [
-      "金針菇",
-      "雞蛋",
-      "蔥"
-    ],
-    "ingredients_en": [
-      "金針菇",
-      "Egg",
-      "Scallion"
-    ]
-  },
-  {
-    "id": "zh_076",
-    "title_zh": "金針菇肉捲",
-    "ingredients_zh": [
-      "金針菇",
-      "豬肉",
-      "蔥"
-    ],
-    "ingredients_en": [
-      "金針菇",
-      "Pork",
-      "Scallion"
-    ]
-  },
-  {
-    "id": "zh_081",
-    "title_zh": "滷肉燥",
-    "ingredients_zh": [
-      "豬絞肉",
-      "蒜頭",
-      "紅蔥頭"
-    ],
-    "ingredients_en": [
-      "豬絞肉",
-      "Garlic",
-      "Scallion"
-    ]
-  },
-  {
-    "id": "zh_083",
-    "title_zh": "醬油煎蛋蓋飯",
-    "ingredients_zh": [
-      "雞蛋",
-      "蔥",
-      "蒜頭"
-    ],
-    "ingredients_en": [
-      "Egg",
-      "Scallion",
-      "Garlic"
-    ]
-  },
-  {
-    "id": "zh_086",
+    "id": "zh_0101",
     "title_zh": "醬燒鮭魚",
     "ingredients_zh": [
       "鮭魚",
@@ -2062,13 +2230,18 @@
       "蒜頭"
     ],
     "ingredients_en": [
-      "Fish",
-      "Onion",
-      "Garlic"
-    ]
+      "salmon",
+      "onion",
+      "garlic"
+    ],
+    "legacy_id": "zh_086",
+    "title_en": "Soy-Braised (Salmon)",
+    "steps_zh": "將鮭魚、洋蔥、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_087",
+    "id": "zh_0102",
     "title_zh": "味噌鮭魚湯",
     "ingredients_zh": [
       "鮭魚",
@@ -2076,13 +2249,18 @@
       "蔥"
     ],
     "ingredients_en": [
-      "Fish",
-      "Tofu",
-      "Scallion"
-    ]
+      "salmon",
+      "tofu",
+      "green onion"
+    ],
+    "legacy_id": "zh_087",
+    "title_en": "Miso Salmon Soup",
+    "steps_zh": "將鮭魚、豆腐、蔥洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_089",
+    "id": "zh_0103",
     "title_zh": "泡菜炒豬肉",
     "ingredients_zh": [
       "泡菜",
@@ -2091,14 +2269,19 @@
       "蔥"
     ],
     "ingredients_en": [
-      "泡菜",
-      "Pork",
-      "Garlic",
-      "Scallion"
-    ]
+      "kimchi",
+      "pork",
+      "garlic",
+      "green onion"
+    ],
+    "title_en": "Stir-Fried Pork with Kimchi",
+    "legacy_id": "zh_089",
+    "steps_zh": "將泡菜、豬肉、蒜頭、蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_090",
+    "id": "zh_0104",
     "title_zh": "泡菜豆腐鍋",
     "ingredients_zh": [
       "泡菜",
@@ -2107,14 +2290,19 @@
       "雞蛋"
     ],
     "ingredients_en": [
-      "泡菜",
-      "Tofu",
-      "Pork",
-      "Egg"
-    ]
+      "kimchi",
+      "tofu",
+      "pork",
+      "egg"
+    ],
+    "legacy_id": "zh_090",
+    "title_en": "Kimchi Tofu Hot Pot",
+    "steps_zh": "將泡菜、豆腐、豬肉、雞蛋洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_091",
+    "id": "zh_0105",
     "title_zh": "空心菜炒牛肉",
     "ingredients_zh": [
       "空心菜",
@@ -2123,38 +2311,55 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "Spinach",
-      "Beef",
-      "Garlic",
-      "Chili"
-    ]
+      "water spinach",
+      "beef",
+      "garlic",
+      "chili"
+    ],
+    "title_en": "Beef and Water Spinach Stir-Fry",
+    "legacy_id": "zh_091",
+    "steps_zh": "將空心菜、牛肉、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_092",
+    "id": "zh_0106",
     "title_zh": "腐乳空心菜",
     "ingredients_zh": [
       "空心菜",
-      "蒜頭"
+      "蒜頭",
+      "豆腐乳"
     ],
     "ingredients_en": [
-      "Spinach",
-      "Garlic"
-    ]
+      "water spinach",
+      "garlic",
+      "fermented tofu"
+    ],
+    "legacy_id": "zh_092",
+    "title_en": "Water Spinach",
+    "steps_zh": "將空心菜、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_093",
+    "id": "zh_0107",
     "title_zh": "地瓜葉炒蒜",
     "ingredients_zh": [
       "地瓜葉",
       "蒜頭"
     ],
     "ingredients_en": [
-      "地瓜葉",
-      "Garlic"
-    ]
+      "sweet potato leaves",
+      "garlic"
+    ],
+    "legacy_id": "zh_093",
+    "title_en": "Sweet Potato Leaves Stir-Fried Garlic",
+    "steps_zh": "將地瓜葉、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_094",
+    "id": "zh_0108",
     "title_zh": "花椰菜炒培根",
     "ingredients_zh": [
       "花椰菜",
@@ -2162,13 +2367,18 @@
       "蒜頭"
     ],
     "ingredients_en": [
-      "花椰菜",
-      "培根",
-      "Garlic"
-    ]
+      "broccoli",
+      "bacon",
+      "garlic"
+    ],
+    "legacy_id": "zh_094",
+    "title_en": "Broccoli Stir-Fried Bacon",
+    "steps_zh": "將花椰菜、培根、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_096",
+    "id": "zh_0109",
     "title_zh": "馬鈴薯烘蛋",
     "ingredients_zh": [
       "馬鈴薯",
@@ -2176,13 +2386,18 @@
       "洋蔥"
     ],
     "ingredients_en": [
-      "Potato",
-      "Egg",
-      "Onion"
-    ]
+      "potato",
+      "egg",
+      "onion"
+    ],
+    "legacy_id": "zh_096",
+    "title_en": "Potato Frittata",
+    "steps_zh": "將馬鈴薯、雞蛋、洋蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_097",
+    "id": "zh_0110",
     "title_zh": "鮪魚玉米蛋餅",
     "ingredients_zh": [
       "鮪魚",
@@ -2191,30 +2406,42 @@
       "蔥"
     ],
     "ingredients_en": [
-      "Fish",
-      "Corn",
-      "Egg",
-      "Scallion"
-    ]
+      "tuna",
+      "corn",
+      "egg",
+      "green onion"
+    ],
+    "legacy_id": "zh_097",
+    "title_en": "Tuna Egg",
+    "steps_zh": "將鮪魚、玉米、雞蛋、蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_098",
+    "id": "zh_0111",
     "title_zh": "洋蔥鮪魚炒飯",
     "ingredients_zh": [
       "鮪魚",
       "洋蔥",
       "雞蛋",
-      "蔥"
+      "蔥",
+      "白飯"
     ],
     "ingredients_en": [
-      "Fish",
-      "Onion",
-      "Egg",
-      "Scallion"
-    ]
+      "tuna",
+      "onion",
+      "egg",
+      "green onion",
+      "rice"
+    ],
+    "legacy_id": "zh_098",
+    "title_en": "Onion Tuna Fried Rice",
+    "steps_zh": "將鮪魚、洋蔥、雞蛋、蔥、白飯洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_101",
+    "id": "zh_0112",
     "title_zh": "蒜香奶油蝦",
     "ingredients_zh": [
       "蝦子",
@@ -2222,13 +2449,18 @@
       "奶油"
     ],
     "ingredients_en": [
-      "Shrimp",
-      "Garlic",
-      "Butter"
-    ]
+      "shrimp",
+      "garlic",
+      "butter"
+    ],
+    "legacy_id": "zh_101",
+    "title_en": "Garlic Butter Shrimp",
+    "steps_zh": "將蝦子、蒜頭、奶油洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_103",
+    "id": "zh_0113",
     "title_zh": "豆豉蒸排骨",
     "ingredients_zh": [
       "豬肉",
@@ -2236,13 +2468,18 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "Pork",
-      "Garlic",
-      "Chili"
-    ]
+      "pork",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_103",
+    "title_en": "Fermented Black Bean Steamed Pork Ribs",
+    "steps_zh": "將豬肉、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_105",
+    "id": "zh_0114",
     "title_zh": "梅干扣肉",
     "ingredients_zh": [
       "豬肉",
@@ -2250,13 +2487,18 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "Pork",
-      "Garlic",
-      "Chili"
-    ]
+      "pork",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_105",
+    "title_en": "Preserved Mustard",
+    "steps_zh": "將豬肉、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_106",
+    "id": "zh_0115",
     "title_zh": "紅燒獅子頭",
     "ingredients_zh": [
       "豬絞肉",
@@ -2265,42 +2507,61 @@
       "薑"
     ],
     "ingredients_en": [
-      "豬絞肉",
-      "白菜",
-      "Scallion",
-      "Ginger"
-    ]
+      "ground pork",
+      "napa cabbage",
+      "green onion",
+      "ginger"
+    ],
+    "legacy_id": "zh_106",
+    "title_en": "Braised Lion's Head Meatballs",
+    "steps_zh": "將豬絞肉、白菜、蔥、薑洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_108",
+    "id": "zh_0116",
     "title_zh": "開陽白菜",
     "ingredients_zh": [
       "白菜",
       "蒜頭",
-      "蔥"
+      "蔥",
+      "蝦米"
     ],
     "ingredients_en": [
-      "白菜",
-      "Garlic",
-      "Scallion"
-    ]
+      "napa cabbage",
+      "garlic",
+      "green onion",
+      "dried shrimp"
+    ],
+    "legacy_id": "zh_108",
+    "title_en": "Napa Cabbage",
+    "steps_zh": "將白菜、蒜頭、蔥、蝦米洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_109",
+    "id": "zh_0117",
     "title_zh": "干貝白菜湯",
     "ingredients_zh": [
-      "白菜",
+      "大白菜",
       "薑",
-      "蔥"
+      "蔥",
+      "干貝"
     ],
     "ingredients_en": [
-      "白菜",
-      "Ginger",
-      "Scallion"
-    ]
+      "napa cabbage",
+      "ginger",
+      "green onion",
+      "scallop"
+    ],
+    "title_en": "Napa Cabbage and Scallop Soup",
+    "legacy_id": "zh_109",
+    "steps_zh": "將大白菜、薑、蔥、干貝洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_110",
+    "id": "zh_0118",
     "title_zh": "番茄牛肉麵湯底",
     "ingredients_zh": [
       "牛肉",
@@ -2309,28 +2570,40 @@
       "薑"
     ],
     "ingredients_en": [
-      "Beef",
-      "Tomato",
-      "Scallion",
-      "Ginger"
-    ]
+      "beef",
+      "tomato",
+      "green onion",
+      "ginger"
+    ],
+    "legacy_id": "zh_110",
+    "title_en": "Tomato Beef Soup",
+    "steps_zh": "將牛肉、番茄、蔥、薑洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_112",
+    "id": "zh_0119",
     "title_zh": "沙茶牛肉",
     "ingredients_zh": [
       "牛肉",
       "空心菜",
-      "蒜頭"
+      "蒜頭",
+      "沙茶醬"
     ],
     "ingredients_en": [
-      "Beef",
-      "Spinach",
-      "Garlic"
-    ]
+      "beef",
+      "water spinach",
+      "garlic",
+      "shacha sauce"
+    ],
+    "legacy_id": "zh_112",
+    "title_en": "Shacha Beef",
+    "steps_zh": "將牛肉、空心菜、蒜頭、沙茶醬洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_113",
+    "id": "zh_0120",
     "title_zh": "孜然炒牛肉",
     "ingredients_zh": [
       "牛肉",
@@ -2339,14 +2612,19 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "Beef",
-      "Onion",
-      "Garlic",
-      "Chili"
-    ]
+      "beef",
+      "onion",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_113",
+    "title_en": "Stir-Fried Beef",
+    "steps_zh": "將牛肉、洋蔥、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_115",
+    "id": "zh_0121",
     "title_zh": "蔥油雞",
     "ingredients_zh": [
       "雞肉",
@@ -2354,13 +2632,18 @@
       "薑"
     ],
     "ingredients_en": [
-      "Chicken",
-      "Scallion",
-      "Ginger"
-    ]
+      "chicken",
+      "green onion",
+      "ginger"
+    ],
+    "legacy_id": "zh_115",
+    "title_en": "Scallion Oil (Scallion)",
+    "steps_zh": "將雞肉、蔥、薑洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_116",
+    "id": "zh_0122",
     "title_zh": "蒜香烤雞腿",
     "ingredients_zh": [
       "雞肉",
@@ -2368,59 +2651,85 @@
       "洋蔥"
     ],
     "ingredients_en": [
-      "Chicken",
-      "Garlic",
-      "Onion"
-    ]
+      "chicken",
+      "garlic",
+      "onion"
+    ],
+    "legacy_id": "zh_116",
+    "title_en": "Garlic Roasted Chicken Thigh",
+    "steps_zh": "將雞肉、蒜頭、洋蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_118",
+    "id": "zh_0123",
     "title_zh": "照燒雞腿丼",
     "ingredients_zh": [
       "雞肉",
       "洋蔥",
-      "蔥"
+      "蔥",
+      "白飯"
     ],
     "ingredients_en": [
-      "Chicken",
-      "Onion",
-      "Scallion"
-    ]
+      "chicken",
+      "onion",
+      "green onion",
+      "rice"
+    ],
+    "legacy_id": "zh_118",
+    "title_en": "Teriyaki Chicken Thigh Donburi",
+    "steps_zh": "將雞肉、洋蔥、蔥、白飯洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_119",
+    "id": "zh_0124",
     "title_zh": "親子丼",
     "ingredients_zh": [
       "雞肉",
       "雞蛋",
       "洋蔥",
-      "蔥"
+      "蔥",
+      "白飯"
     ],
     "ingredients_en": [
-      "Chicken",
-      "Egg",
-      "Onion",
-      "Scallion"
-    ]
+      "chicken",
+      "egg",
+      "onion",
+      "green onion",
+      "rice"
+    ],
+    "title_en": "Oyakodon (Chicken and Egg Rice Bowl)",
+    "legacy_id": "zh_119",
+    "steps_zh": "將雞肉、雞蛋、洋蔥、蔥、白飯洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_120",
+    "id": "zh_0125",
     "title_zh": "豬肉丼",
     "ingredients_zh": [
       "豬肉",
       "洋蔥",
       "雞蛋",
-      "蔥"
+      "蔥",
+      "白飯"
     ],
     "ingredients_en": [
-      "Pork",
-      "Onion",
-      "Egg",
-      "Scallion"
-    ]
+      "pork",
+      "onion",
+      "egg",
+      "green onion",
+      "rice"
+    ],
+    "legacy_id": "zh_120",
+    "title_en": "Pork Donburi",
+    "steps_zh": "將豬肉、洋蔥、雞蛋、蔥、白飯洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_121",
+    "id": "zh_0126",
     "title_zh": "韓式辣炒豬肉",
     "ingredients_zh": [
       "豬肉",
@@ -2429,14 +2738,19 @@
       "蒜頭"
     ],
     "ingredients_en": [
-      "Pork",
-      "Onion",
-      "泡菜",
-      "Garlic"
-    ]
+      "pork",
+      "onion",
+      "kimchi",
+      "garlic"
+    ],
+    "legacy_id": "zh_121",
+    "title_en": "Stir-Fried Pork",
+    "steps_zh": "將豬肉、洋蔥、泡菜、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_122",
+    "id": "zh_0127",
     "title_zh": "回鍋肉",
     "ingredients_zh": [
       "豬肉",
@@ -2445,14 +2759,19 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "Pork",
-      "Cabbage",
-      "Garlic",
-      "Chili"
-    ]
+      "pork",
+      "cabbage",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_122",
+    "title_en": "Hot Pot",
+    "steps_zh": "將豬肉、高麗菜、蒜頭、辣椒洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_123",
+    "id": "zh_0128",
     "title_zh": "京醬肉絲",
     "ingredients_zh": [
       "豬肉",
@@ -2460,13 +2779,18 @@
       "蒜頭"
     ],
     "ingredients_en": [
-      "Pork",
-      "Scallion",
-      "Garlic"
-    ]
+      "pork",
+      "green onion",
+      "garlic"
+    ],
+    "legacy_id": "zh_123",
+    "title_en": "Beijing Shredded Pork in Sweet Bean Sauce",
+    "steps_zh": "將豬肉、蔥、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_124",
+    "id": "zh_0129",
     "title_zh": "魚香肉絲",
     "ingredients_zh": [
       "豬肉",
@@ -2475,14 +2799,19 @@
       "蔥"
     ],
     "ingredients_en": [
-      "Pork",
-      "Carrot",
-      "Garlic",
-      "Scallion"
-    ]
+      "pork",
+      "carrot",
+      "garlic",
+      "green onion"
+    ],
+    "legacy_id": "zh_124",
+    "title_en": "Yu-Xiang Shredded Pork",
+    "steps_zh": "將豬肉、紅蘿蔔、蒜頭、蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_125",
+    "id": "zh_0130",
     "title_zh": "豆芽菜炒肉絲",
     "ingredients_zh": [
       "豆芽菜",
@@ -2491,26 +2820,36 @@
       "蔥"
     ],
     "ingredients_en": [
-      "豆芽菜",
-      "Pork",
-      "Garlic",
-      "Scallion"
-    ]
+      "bean sprouts",
+      "pork",
+      "garlic",
+      "green onion"
+    ],
+    "legacy_id": "zh_125",
+    "title_en": "Bean Sprouts Stir-Fried",
+    "steps_zh": "將豆芽菜、豬肉、蒜頭、蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_126",
+    "id": "zh_0131",
     "title_zh": "韭菜炒蛋",
     "ingredients_zh": [
       "韭菜",
       "雞蛋"
     ],
     "ingredients_en": [
-      "韭菜",
-      "Egg"
-    ]
+      "garlic chives",
+      "egg"
+    ],
+    "legacy_id": "zh_126",
+    "title_en": "Garlic Chives Stir-Fried Egg",
+    "steps_zh": "將韭菜、雞蛋洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_127",
+    "id": "zh_0132",
     "title_zh": "韭菜炒豬肉",
     "ingredients_zh": [
       "韭菜",
@@ -2518,25 +2857,35 @@
       "蒜頭"
     ],
     "ingredients_en": [
-      "韭菜",
-      "Pork",
-      "Garlic"
-    ]
+      "garlic chives",
+      "pork",
+      "garlic"
+    ],
+    "legacy_id": "zh_127",
+    "title_en": "Garlic Chives Stir-Fried Pork",
+    "steps_zh": "將韭菜、豬肉、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_128",
+    "id": "zh_0133",
     "title_zh": "韭黃炒蛋",
     "ingredients_zh": [
       "韭黃",
       "雞蛋"
     ],
     "ingredients_en": [
-      "韭黃",
-      "Egg"
-    ]
+      "yellow chives",
+      "egg"
+    ],
+    "legacy_id": "zh_128",
+    "title_en": "Yellow Chives Stir-Fried Egg",
+    "steps_zh": "將韭黃、雞蛋洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_130",
+    "id": "zh_0134",
     "title_zh": "芹菜炒花枝",
     "ingredients_zh": [
       "花枝",
@@ -2545,14 +2894,19 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "花枝",
-      "芹菜",
-      "Garlic",
-      "Chili"
-    ]
+      "cuttlefish",
+      "celery",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_130",
+    "title_en": "Celery Stir-Fried Squid",
+    "steps_zh": "將花枝、芹菜、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_131",
+    "id": "zh_0135",
     "title_zh": "三杯花枝",
     "ingredients_zh": [
       "花枝",
@@ -2561,26 +2915,36 @@
       "薑"
     ],
     "ingredients_en": [
-      "花枝",
-      "九層塔",
-      "Garlic",
-      "Ginger"
-    ]
+      "cuttlefish",
+      "thai basil",
+      "garlic",
+      "ginger"
+    ],
+    "legacy_id": "zh_131",
+    "title_en": "Three-Cup Squid",
+    "steps_zh": "將花枝、九層塔、蒜頭、薑洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_132",
+    "id": "zh_0136",
     "title_zh": "蒜炒油菜",
     "ingredients_zh": [
       "油菜",
       "蒜頭"
     ],
     "ingredients_en": [
-      "油菜",
-      "Garlic"
-    ]
+      "rapeseed greens",
+      "garlic"
+    ],
+    "legacy_id": "zh_132",
+    "title_en": "Garlic Stir-Fried Rapeseed Greens",
+    "steps_zh": "將油菜、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_133",
+    "id": "zh_0137",
     "title_zh": "蒜香龍鬚菜",
     "ingredients_zh": [
       "龍鬚菜",
@@ -2588,27 +2952,39 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "龍鬚菜",
-      "Garlic",
-      "Chili"
-    ]
+      "chayote shoots",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_133",
+    "title_en": "Garlic Chayote Shoots",
+    "steps_zh": "將龍鬚菜、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_134",
+    "id": "zh_0138",
     "title_zh": "破布子炒龍鬚菜",
     "ingredients_zh": [
       "龍鬚菜",
       "蒜頭",
-      "辣椒"
+      "辣椒",
+      "破布子"
     ],
     "ingredients_en": [
-      "龍鬚菜",
-      "Garlic",
-      "Chili"
-    ]
+      "chayote shoots",
+      "garlic",
+      "chili",
+      "pickled cordia"
+    ],
+    "legacy_id": "zh_134",
+    "title_en": "Pickled Cordia Stir-Fried Chayote Shoots",
+    "steps_zh": "將龍鬚菜、蒜頭、辣椒、破布子洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_135",
+    "id": "zh_0139",
     "title_zh": "炒山蘇",
     "ingredients_zh": [
       "山蘇",
@@ -2616,13 +2992,18 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "山蘇",
-      "Garlic",
-      "Chili"
-    ]
+      "bird's-nest fern",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_135",
+    "title_en": "Stir-Fried Bird's-Nest Fern",
+    "steps_zh": "將山蘇、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_136",
+    "id": "zh_0140",
     "title_zh": "紅燒茄子肉末",
     "ingredients_zh": [
       "茄子",
@@ -2631,14 +3012,19 @@
       "蔥"
     ],
     "ingredients_en": [
-      "Eggplant",
-      "豬絞肉",
-      "Garlic",
-      "Scallion"
-    ]
+      "eggplant",
+      "ground pork",
+      "garlic",
+      "green onion"
+    ],
+    "legacy_id": "zh_136",
+    "title_en": "Braised Eggplant with Minced Pork",
+    "steps_zh": "將茄子、豬絞肉、蒜頭、蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_137",
+    "id": "zh_0141",
     "title_zh": "番茄炒蝦仁",
     "ingredients_zh": [
       "番茄",
@@ -2647,28 +3033,40 @@
       "蒜頭"
     ],
     "ingredients_en": [
-      "Tomato",
-      "Shrimp",
-      "Scallion",
-      "Garlic"
-    ]
+      "tomato",
+      "shrimp",
+      "green onion",
+      "garlic"
+    ],
+    "legacy_id": "zh_137",
+    "title_en": "Tomato Stir-Fried Shrimp",
+    "steps_zh": "將番茄、蝦仁、蔥、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_138",
+    "id": "zh_0142",
     "title_zh": "番茄滑蛋蓋飯",
     "ingredients_zh": [
       "番茄",
       "雞蛋",
-      "蔥"
+      "蔥",
+      "白飯"
     ],
     "ingredients_en": [
-      "Tomato",
-      "Egg",
-      "Scallion"
-    ]
+      "tomato",
+      "egg",
+      "green onion",
+      "rice"
+    ],
+    "legacy_id": "zh_138",
+    "title_en": "Tomato Egg Rice Bowl",
+    "steps_zh": "將番茄、雞蛋、蔥、白飯洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_139",
+    "id": "zh_0143",
     "title_zh": "番茄馬鈴薯湯",
     "ingredients_zh": [
       "番茄",
@@ -2676,13 +3074,18 @@
       "洋蔥"
     ],
     "ingredients_en": [
-      "Tomato",
-      "Potato",
-      "Onion"
-    ]
+      "tomato",
+      "potato",
+      "onion"
+    ],
+    "legacy_id": "zh_139",
+    "title_en": "Tomato Soup",
+    "steps_zh": "將番茄、馬鈴薯、洋蔥洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_140",
+    "id": "zh_0144",
     "title_zh": "南瓜炒蛋",
     "ingredients_zh": [
       "南瓜",
@@ -2690,13 +3093,18 @@
       "蒜頭"
     ],
     "ingredients_en": [
-      "南瓜",
-      "Egg",
-      "Garlic"
-    ]
+      "pumpkin",
+      "egg",
+      "garlic"
+    ],
+    "legacy_id": "zh_140",
+    "title_en": "Pumpkin Stir-Fried Egg",
+    "steps_zh": "將南瓜、雞蛋、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_141",
+    "id": "zh_0145",
     "title_zh": "南瓜濃湯",
     "ingredients_zh": [
       "南瓜",
@@ -2704,13 +3112,18 @@
       "蒜頭"
     ],
     "ingredients_en": [
-      "南瓜",
-      "Onion",
-      "Garlic"
-    ]
+      "pumpkin",
+      "onion",
+      "garlic"
+    ],
+    "legacy_id": "zh_141",
+    "title_en": "Pumpkin Cream Soup",
+    "steps_zh": "將南瓜、洋蔥、蒜頭洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_142",
+    "id": "zh_0146",
     "title_zh": "櫛瓜炒蛋",
     "ingredients_zh": [
       "櫛瓜",
@@ -2718,25 +3131,35 @@
       "蒜頭"
     ],
     "ingredients_en": [
-      "櫛瓜",
-      "Egg",
-      "Garlic"
-    ]
+      "zucchini",
+      "egg",
+      "garlic"
+    ],
+    "legacy_id": "zh_142",
+    "title_en": "Zucchini Stir-Fried Egg",
+    "steps_zh": "將櫛瓜、雞蛋、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_143",
+    "id": "zh_0147",
     "title_zh": "蒜香烤櫛瓜",
     "ingredients_zh": [
       "櫛瓜",
       "蒜頭"
     ],
     "ingredients_en": [
-      "櫛瓜",
-      "Garlic"
-    ]
+      "zucchini",
+      "garlic"
+    ],
+    "legacy_id": "zh_143",
+    "title_en": "Garlic Roasted Zucchini",
+    "steps_zh": "將櫛瓜、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_144",
+    "id": "zh_0148",
     "title_zh": "杏鮑菇炒牛肉",
     "ingredients_zh": [
       "杏鮑菇",
@@ -2745,14 +3168,19 @@
       "蔥"
     ],
     "ingredients_en": [
-      "杏鮑菇",
-      "Beef",
-      "Garlic",
-      "Scallion"
-    ]
+      "king oyster mushroom",
+      "beef",
+      "garlic",
+      "green onion"
+    ],
+    "legacy_id": "zh_144",
+    "title_en": "King Oyster Mushroom Stir-Fried Beef",
+    "steps_zh": "將杏鮑菇、牛肉、蒜頭、蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_145",
+    "id": "zh_0149",
     "title_zh": "三杯杏鮑菇",
     "ingredients_zh": [
       "杏鮑菇",
@@ -2761,14 +3189,19 @@
       "薑"
     ],
     "ingredients_en": [
-      "杏鮑菇",
-      "九層塔",
-      "Garlic",
-      "Ginger"
-    ]
+      "king oyster mushroom",
+      "thai basil",
+      "garlic",
+      "ginger"
+    ],
+    "legacy_id": "zh_145",
+    "title_en": "King Oyster Mushroom",
+    "steps_zh": "將杏鮑菇、九層塔、蒜頭、薑洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_146",
+    "id": "zh_0150",
     "title_zh": "奶油蒜香杏鮑菇",
     "ingredients_zh": [
       "杏鮑菇",
@@ -2776,57 +3209,83 @@
       "奶油"
     ],
     "ingredients_en": [
-      "杏鮑菇",
-      "Garlic",
-      "Butter"
-    ]
+      "king oyster mushroom",
+      "garlic",
+      "butter"
+    ],
+    "legacy_id": "zh_146",
+    "title_en": "Butter Garlic King Oyster Mushroom",
+    "steps_zh": "將杏鮑菇、蒜頭、奶油洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_147",
+    "id": "zh_0151",
     "title_zh": "雪菜肉絲",
     "ingredients_zh": [
-      "豬肉",
+      "豬肉絲",
       "蒜頭",
-      "辣椒"
+      "辣椒",
+      "雪菜"
     ],
     "ingredients_en": [
-      "Pork",
-      "Garlic",
-      "Chili"
-    ]
+      "pork",
+      "garlic",
+      "chili",
+      "pickled mustard greens"
+    ],
+    "legacy_id": "zh_147",
+    "title_en": "Pickled Greens",
+    "steps_zh": "將豬肉絲、蒜頭、辣椒、雪菜洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_148",
+    "id": "zh_0152",
     "title_zh": "榨菜肉絲湯",
     "ingredients_zh": [
-      "豬肉",
+      "豬肉絲",
       "蔥",
-      "薑"
+      "薑",
+      "榨菜"
     ],
     "ingredients_en": [
-      "Pork",
-      "Scallion",
-      "Ginger"
-    ]
+      "pork",
+      "green onion",
+      "ginger",
+      "pickled mustard tuber"
+    ],
+    "legacy_id": "zh_148",
+    "title_en": "Pickled Mustard Soup",
+    "steps_zh": "將豬肉絲、蔥、薑、榨菜洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_150",
+    "id": "zh_0153",
     "title_zh": "鮭魚炒飯",
     "ingredients_zh": [
       "鮭魚",
       "雞蛋",
       "蔥",
-      "洋蔥"
+      "洋蔥",
+      "白飯"
     ],
     "ingredients_en": [
-      "Fish",
-      "Egg",
-      "Scallion",
-      "Onion"
-    ]
+      "salmon",
+      "egg",
+      "green onion",
+      "onion",
+      "rice"
+    ],
+    "legacy_id": "zh_150",
+    "title_en": "Salmon Fried Rice",
+    "steps_zh": "將鮭魚、雞蛋、蔥、洋蔥、白飯洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_155",
+    "id": "zh_0154",
     "title_zh": "蒜香四季豆炒豬肉",
     "ingredients_zh": [
       "四季豆",
@@ -2835,14 +3294,19 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "四季豆",
-      "Pork",
-      "Garlic",
-      "Chili"
-    ]
+      "green bean",
+      "pork",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_155",
+    "title_en": "Garlic Green Beans Stir-Fried Pork",
+    "steps_zh": "將四季豆、豬肉、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_157",
+    "id": "zh_0155",
     "title_zh": "蠔油芥蘭牛肉",
     "ingredients_zh": [
       "芥蘭",
@@ -2851,30 +3315,42 @@
       "薑"
     ],
     "ingredients_en": [
-      "芥蘭",
-      "Beef",
-      "Garlic",
-      "Ginger"
-    ]
+      "chinese broccoli",
+      "beef",
+      "garlic",
+      "ginger"
+    ],
+    "legacy_id": "zh_157",
+    "title_en": "Chinese Broccoli Beef",
+    "steps_zh": "將芥蘭、牛肉、蒜頭、薑洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_158",
+    "id": "zh_0156",
     "title_zh": "沙茶牛肉炒空心菜",
     "ingredients_zh": [
       "空心菜",
       "牛肉",
       "蒜頭",
-      "辣椒"
+      "辣椒",
+      "沙茶醬"
     ],
     "ingredients_en": [
-      "Spinach",
-      "Beef",
-      "Garlic",
-      "Chili"
-    ]
+      "water spinach",
+      "beef",
+      "garlic",
+      "chili",
+      "shacha sauce"
+    ],
+    "legacy_id": "zh_158",
+    "title_en": "Shacha Beef Stir-Fried Water Spinach",
+    "steps_zh": "將空心菜、牛肉、蒜頭、辣椒、沙茶醬洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_159",
+    "id": "zh_0157",
     "title_zh": "蔥爆豬肉片",
     "ingredients_zh": [
       "豬肉",
@@ -2883,14 +3359,19 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "Pork",
-      "Scallion",
-      "Garlic",
-      "Chili"
-    ]
+      "pork",
+      "green onion",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_159",
+    "title_en": "Scallion Pork",
+    "steps_zh": "將豬肉、蔥、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_160",
+    "id": "zh_0158",
     "title_zh": "麻婆豆腐蓋飯",
     "ingredients_zh": [
       "豆腐",
@@ -2901,16 +3382,21 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "Tofu",
-      "豬絞肉",
-      "Rice",
-      "Scallion",
-      "Garlic",
-      "Chili"
-    ]
+      "tofu",
+      "ground pork",
+      "rice",
+      "green onion",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_160",
+    "title_en": "Tofu Rice Bowl",
+    "steps_zh": "將豆腐、豬絞肉、白飯、蔥、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_161",
+    "id": "zh_0159",
     "title_zh": "紅燒豆腐煲",
     "ingredients_zh": [
       "豆腐",
@@ -2920,15 +3406,20 @@
       "薑"
     ],
     "ingredients_en": [
-      "Tofu",
-      "香菇",
-      "Bok Choy",
-      "Garlic",
-      "Ginger"
-    ]
+      "tofu",
+      "shiitake mushroom",
+      "bok choy",
+      "garlic",
+      "ginger"
+    ],
+    "legacy_id": "zh_161",
+    "title_en": "Braised Tofu Claypot",
+    "steps_zh": "將豆腐、香菇、青江菜、蒜頭、薑洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_162",
+    "id": "zh_0160",
     "title_zh": "鴻喜菇炒蛋",
     "ingredients_zh": [
       "鴻喜菇",
@@ -2937,14 +3428,19 @@
       "蒜頭"
     ],
     "ingredients_en": [
-      "鴻喜菇",
-      "Egg",
-      "Scallion",
-      "Garlic"
-    ]
+      "shimeji mushroom",
+      "egg",
+      "green onion",
+      "garlic"
+    ],
+    "legacy_id": "zh_162",
+    "title_en": "Shimeji Stir-Fried Egg",
+    "steps_zh": "將鴻喜菇、雞蛋、蔥、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_164",
+    "id": "zh_0161",
     "title_zh": "香菇滑蛋蓋飯",
     "ingredients_zh": [
       "香菇",
@@ -2953,14 +3449,19 @@
       "蔥"
     ],
     "ingredients_en": [
-      "香菇",
-      "Egg",
-      "Rice",
-      "Scallion"
-    ]
+      "shiitake mushroom",
+      "egg",
+      "rice",
+      "green onion"
+    ],
+    "legacy_id": "zh_164",
+    "title_en": "Shiitake Egg Rice Bowl",
+    "steps_zh": "將香菇、雞蛋、白飯、蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_168",
+    "id": "zh_0162",
     "title_zh": "苦瓜鹹蛋",
     "ingredients_zh": [
       "苦瓜",
@@ -2969,14 +3470,19 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "苦瓜",
-      "Egg",
-      "Garlic",
-      "Chili"
-    ]
+      "bitter melon",
+      "salted egg",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_168",
+    "title_en": "Bitter Melon Salted Egg",
+    "steps_zh": "將苦瓜、鹹蛋、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_174",
+    "id": "zh_0163",
     "title_zh": "咖哩雞肉馬鈴薯",
     "ingredients_zh": [
       "雞肉",
@@ -2985,14 +3491,19 @@
       "洋蔥"
     ],
     "ingredients_en": [
-      "Chicken",
-      "Potato",
-      "Carrot",
-      "Onion"
-    ]
+      "chicken",
+      "potato",
+      "carrot",
+      "onion"
+    ],
+    "legacy_id": "zh_174",
+    "title_en": "Curry Chicken",
+    "steps_zh": "將雞肉、馬鈴薯、紅蘿蔔、洋蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_176",
+    "id": "zh_0164",
     "title_zh": "番茄牛肉燉湯",
     "ingredients_zh": [
       "番茄",
@@ -3002,15 +3513,20 @@
       "馬鈴薯"
     ],
     "ingredients_en": [
-      "Tomato",
-      "Beef",
-      "Onion",
-      "Carrot",
-      "Potato"
-    ]
+      "tomato",
+      "beef",
+      "onion",
+      "carrot",
+      "potato"
+    ],
+    "legacy_id": "zh_176",
+    "title_en": "Tomato Beef Braised Soup",
+    "steps_zh": "將番茄、牛肉、洋蔥、紅蘿蔔、馬鈴薯洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_178",
+    "id": "zh_0165",
     "title_zh": "玉米排骨湯",
     "ingredients_zh": [
       "玉米",
@@ -3019,14 +3535,19 @@
       "薑"
     ],
     "ingredients_en": [
-      "Corn",
-      "排骨",
-      "Carrot",
-      "Ginger"
-    ]
+      "corn",
+      "pork ribs",
+      "carrot",
+      "ginger"
+    ],
+    "legacy_id": "zh_178",
+    "title_en": "Pork Ribs Soup",
+    "steps_zh": "將玉米、排骨、紅蘿蔔、薑洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_179",
+    "id": "zh_0166",
     "title_zh": "蛤蜊絲瓜湯",
     "ingredients_zh": [
       "蛤蜊",
@@ -3034,13 +3555,18 @@
       "薑"
     ],
     "ingredients_en": [
-      "蛤蜊",
-      "絲瓜",
-      "Ginger"
-    ]
+      "clam",
+      "loofah",
+      "ginger"
+    ],
+    "legacy_id": "zh_179",
+    "title_en": "Clams Loofah Soup",
+    "steps_zh": "將蛤蜊、絲瓜、薑洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_186",
+    "id": "zh_0167",
     "title_zh": "培根炒高麗菜",
     "ingredients_zh": [
       "培根",
@@ -3048,13 +3574,18 @@
       "蒜頭"
     ],
     "ingredients_en": [
-      "培根",
-      "Cabbage",
-      "Garlic"
-    ]
+      "bacon",
+      "cabbage",
+      "garlic"
+    ],
+    "legacy_id": "zh_186",
+    "title_en": "Bacon Stir-Fried Cabbage",
+    "steps_zh": "將培根、高麗菜、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_189",
+    "id": "zh_0168",
     "title_zh": "塔香茄子",
     "ingredients_zh": [
       "茄子",
@@ -3063,14 +3594,19 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "Eggplant",
-      "九層塔",
-      "Garlic",
-      "Chili"
-    ]
+      "eggplant",
+      "thai basil",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_189",
+    "title_en": "Thai Basil",
+    "steps_zh": "將茄子、九層塔、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_190",
+    "id": "zh_0169",
     "title_zh": "醬燒杏鮑菇",
     "ingredients_zh": [
       "杏鮑菇",
@@ -3079,30 +3615,40 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "杏鮑菇",
-      "九層塔",
-      "Garlic",
-      "Chili"
-    ]
+      "king oyster mushroom",
+      "thai basil",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_190",
+    "title_en": "King Oyster Mushroom",
+    "steps_zh": "將杏鮑菇、九層塔、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_191",
+    "id": "zh_0170",
     "title_zh": "奶油蘑菇炒菠菜",
     "ingredients_zh": [
       "菠菜",
-      "香菇",
+      "蘑菇",
       "奶油",
       "蒜頭"
     ],
     "ingredients_en": [
-      "Spinach",
-      "香菇",
-      "Butter",
-      "Garlic"
-    ]
+      "spinach",
+      "shiitake mushroom",
+      "butter",
+      "garlic"
+    ],
+    "legacy_id": "zh_191",
+    "title_en": "Butter Mushroom Stir-Fried Spinach",
+    "steps_zh": "將菠菜、蘑菇、奶油、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_192",
+    "id": "zh_0171",
     "title_zh": "蒜香蝦仁炒青江菜",
     "ingredients_zh": [
       "青江菜",
@@ -3110,13 +3656,18 @@
       "蒜頭"
     ],
     "ingredients_en": [
-      "Bok Choy",
-      "Shrimp",
-      "Garlic"
-    ]
+      "bok choy",
+      "shrimp",
+      "garlic"
+    ],
+    "legacy_id": "zh_192",
+    "title_en": "Garlic Shrimp Stir-Fried Bok Choy",
+    "steps_zh": "將青江菜、蝦仁、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_193",
+    "id": "zh_0172",
     "title_zh": "香煎鮭魚佐蘆筍",
     "ingredients_zh": [
       "鮭魚",
@@ -3125,28 +3676,40 @@
       "檸檬"
     ],
     "ingredients_en": [
-      "Fish",
-      "蘆筍",
-      "Garlic",
-      "檸檬"
-    ]
+      "salmon",
+      "asparagus",
+      "garlic",
+      "lemon"
+    ],
+    "legacy_id": "zh_193",
+    "title_en": "Pan-Seared Salmon Asparagus",
+    "steps_zh": "將鮭魚、蘆筍、蒜頭、檸檬洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_194",
+    "id": "zh_0173",
     "title_zh": "醬燒虱目魚肚",
     "ingredients_zh": [
       "薑",
       "蒜頭",
-      "蔥"
+      "蔥",
+      "虱目魚肚"
     ],
     "ingredients_en": [
-      "Ginger",
-      "Garlic",
-      "Scallion"
-    ]
+      "ginger",
+      "garlic",
+      "green onion",
+      "milkfish belly"
+    ],
+    "title_en": "Soy-Braised Milkfish Belly",
+    "legacy_id": "zh_194",
+    "steps_zh": "將薑、蒜頭、蔥、虱目魚肚洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_195",
+    "id": "zh_0174",
     "title_zh": "花枝炒芹菜",
     "ingredients_zh": [
       "花枝",
@@ -3155,46 +3718,65 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "花枝",
-      "芹菜",
-      "Garlic",
-      "Chili"
-    ]
+      "cuttlefish",
+      "celery",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_195",
+    "title_en": "Squid Stir-Fried Celery",
+    "steps_zh": "將花枝、芹菜、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_197",
+    "id": "zh_0175",
     "title_zh": "番茄鮪魚義大利麵",
     "ingredients_zh": [
       "番茄",
       "鮪魚",
       "洋蔥",
-      "蒜頭"
+      "蒜頭",
+      "義大利麵"
     ],
     "ingredients_en": [
-      "Tomato",
-      "Fish",
-      "Onion",
-      "Garlic"
-    ]
+      "tomato",
+      "tuna",
+      "onion",
+      "garlic",
+      "pasta"
+    ],
+    "legacy_id": "zh_197",
+    "title_en": "Tomato Tuna Pasta",
+    "steps_zh": "將番茄、鮪魚、洋蔥、蒜頭、義大利麵洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_198",
+    "id": "zh_0176",
     "title_zh": "培根蛋奶義大利麵",
     "ingredients_zh": [
       "培根",
       "雞蛋",
       "蒜頭",
-      "奶油"
+      "奶油",
+      "義大利麵"
     ],
     "ingredients_en": [
-      "培根",
-      "Egg",
-      "Garlic",
-      "Butter"
-    ]
+      "bacon",
+      "egg",
+      "garlic",
+      "butter",
+      "pasta"
+    ],
+    "legacy_id": "zh_198",
+    "title_en": "Bacon Egg Pasta",
+    "steps_zh": "將培根、雞蛋、蒜頭、奶油、義大利麵洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_199",
+    "id": "zh_0177",
     "title_zh": "日式牛肉丼飯",
     "ingredients_zh": [
       "牛肉",
@@ -3203,14 +3785,19 @@
       "蔥"
     ],
     "ingredients_en": [
-      "Beef",
-      "Onion",
-      "Rice",
-      "Scallion"
-    ]
+      "beef",
+      "onion",
+      "rice",
+      "green onion"
+    ],
+    "legacy_id": "zh_199",
+    "title_en": "Beef Donburi",
+    "steps_zh": "將牛肉、洋蔥、白飯、蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_201",
+    "id": "zh_0178",
     "title_zh": "蒜蓉粉絲蒸蝦",
     "ingredients_zh": [
       "蝦子",
@@ -3220,15 +3807,20 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "Shrimp",
-      "粉絲",
-      "Garlic",
-      "Scallion",
-      "Chili"
-    ]
+      "shrimp",
+      "glass noodles",
+      "garlic",
+      "green onion",
+      "chili"
+    ],
+    "legacy_id": "zh_201",
+    "title_en": "Garlic Glass Noodles Steamed Shrimp",
+    "steps_zh": "將蝦子、粉絲、蒜頭、蔥、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_203",
+    "id": "zh_0179",
     "title_zh": "麻油雞湯",
     "ingredients_zh": [
       "雞肉",
@@ -3237,14 +3829,19 @@
       "米酒"
     ],
     "ingredients_en": [
-      "Chicken",
-      "Ginger",
-      "麻油",
-      "米酒"
-    ]
+      "chicken",
+      "ginger",
+      "sesame oil",
+      "rice wine"
+    ],
+    "title_en": "Sesame Oil Chicken Soup",
+    "legacy_id": "zh_203",
+    "steps_zh": "將雞肉、薑、麻油、米酒洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_205",
+    "id": "zh_0180",
     "title_zh": "剝皮辣椒雞湯",
     "ingredients_zh": [
       "雞肉",
@@ -3253,14 +3850,19 @@
       "蒜頭"
     ],
     "ingredients_en": [
-      "Chicken",
-      "Chili",
-      "Ginger",
-      "Garlic"
-    ]
+      "chicken",
+      "peeled chili pepper",
+      "ginger",
+      "garlic"
+    ],
+    "legacy_id": "zh_205",
+    "title_en": "Peeled Chili Soup",
+    "steps_zh": "將雞肉、剝皮辣椒、薑、蒜頭洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_206",
+    "id": "zh_0181",
     "title_zh": "皮蛋瘦肉粥",
     "ingredients_zh": [
       "皮蛋",
@@ -3270,15 +3872,20 @@
       "蔥"
     ],
     "ingredients_en": [
-      "Egg",
-      "Pork",
-      "白米",
-      "Ginger",
-      "Scallion"
-    ]
+      "century egg",
+      "pork",
+      "rice",
+      "ginger",
+      "green onion"
+    ],
+    "title_en": "Century Egg and Pork Congee",
+    "legacy_id": "zh_206",
+    "steps_zh": "將皮蛋、豬肉、白米、薑、蔥洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_207",
+    "id": "zh_0182",
     "title_zh": "虱目魚粥",
     "ingredients_zh": [
       "虱目魚",
@@ -3287,14 +3894,19 @@
       "蔥"
     ],
     "ingredients_en": [
-      "Fish",
-      "白米",
-      "Ginger",
-      "Scallion"
-    ]
+      "milkfish",
+      "rice",
+      "ginger",
+      "green onion"
+    ],
+    "legacy_id": "zh_207",
+    "title_en": "Milkfish Congee",
+    "steps_zh": "將虱目魚、白米、薑、蔥洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_208",
+    "id": "zh_0183",
     "title_zh": "蔥抓餅蛋餅",
     "ingredients_zh": [
       "蔥抓餅",
@@ -3302,13 +3914,18 @@
       "九層塔"
     ],
     "ingredients_en": [
-      "Scallion",
-      "Egg",
-      "九層塔"
-    ]
+      "scallion pancake",
+      "egg",
+      "thai basil"
+    ],
+    "legacy_id": "zh_208",
+    "title_en": "Scallion Egg",
+    "steps_zh": "將蔥抓餅、雞蛋、九層塔洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_209",
+    "id": "zh_0184",
     "title_zh": "起司火腿蛋吐司",
     "ingredients_zh": [
       "吐司",
@@ -3317,14 +3934,19 @@
       "起司"
     ],
     "ingredients_en": [
-      "吐司",
-      "Egg",
-      "火腿",
-      "Cheese"
-    ]
+      "bread",
+      "egg",
+      "ham",
+      "cheese"
+    ],
+    "legacy_id": "zh_209",
+    "title_en": "Cheese Ham Egg Toast",
+    "steps_zh": "將吐司、雞蛋、火腿、起司洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_210",
+    "id": "zh_0185",
     "title_zh": "鮪魚沙拉三明治",
     "ingredients_zh": [
       "吐司",
@@ -3333,14 +3955,19 @@
       "玉米"
     ],
     "ingredients_en": [
-      "吐司",
-      "Fish",
-      "Cucumber",
-      "Corn"
-    ]
+      "bread",
+      "tuna",
+      "pickled cucumber",
+      "corn"
+    ],
+    "legacy_id": "zh_210",
+    "title_en": "Tuna Salad Sandwich",
+    "steps_zh": "將吐司、鮪魚、小黃瓜、玉米洗淨處理並瀝乾；拌入醬料與辛香料拌勻即可上桌。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_212",
+    "id": "zh_0186",
     "title_zh": "照燒雞腿排",
     "ingredients_zh": [
       "雞腿排",
@@ -3349,14 +3976,19 @@
       "蔥"
     ],
     "ingredients_en": [
-      "雞腿排",
-      "Garlic",
-      "Ginger",
-      "Scallion"
-    ]
+      "chicken thigh",
+      "garlic",
+      "ginger",
+      "green onion"
+    ],
+    "legacy_id": "zh_212",
+    "title_en": "Teriyaki Chicken Thigh",
+    "steps_zh": "將雞腿排、蒜頭、薑、蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_213",
+    "id": "zh_0187",
     "title_zh": "醬燒豬肋排",
     "ingredients_zh": [
       "豬肋排",
@@ -3365,14 +3997,19 @@
       "蔥"
     ],
     "ingredients_en": [
-      "豬肋排",
-      "Garlic",
-      "Ginger",
-      "Scallion"
-    ]
+      "pork ribs",
+      "garlic",
+      "ginger",
+      "green onion"
+    ],
+    "legacy_id": "zh_213",
+    "title_en": "Pork Ribs",
+    "steps_zh": "將豬肋排、蒜頭、薑、蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_214",
+    "id": "zh_0188",
     "title_zh": "泰式打拋豬蓋飯",
     "ingredients_zh": [
       "豬絞肉",
@@ -3383,16 +4020,21 @@
       "白飯"
     ],
     "ingredients_en": [
-      "豬絞肉",
-      "九層塔",
-      "Tomato",
-      "Garlic",
-      "Chili",
-      "Rice"
-    ]
+      "ground pork",
+      "thai basil",
+      "tomato",
+      "garlic",
+      "chili",
+      "rice"
+    ],
+    "title_en": "Thai Basil Pork Rice Bowl",
+    "legacy_id": "zh_214",
+    "steps_zh": "將豬絞肉、九層塔、番茄、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_215",
+    "id": "zh_0189",
     "title_zh": "韓式部隊鍋",
     "ingredients_zh": [
       "泡菜",
@@ -3403,16 +4045,21 @@
       "雞蛋"
     ],
     "ingredients_en": [
-      "泡菜",
-      "火腿",
-      "Tofu",
-      "金針菇",
-      "Cheese",
-      "Egg"
-    ]
+      "kimchi",
+      "ham",
+      "tofu",
+      "enoki mushroom",
+      "cheese",
+      "egg"
+    ],
+    "legacy_id": "zh_215",
+    "title_en": "Hot Pot",
+    "steps_zh": "將泡菜、火腿、豆腐、金針菇、起司洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_216",
+    "id": "zh_0190",
     "title_zh": "壽喜燒牛肉鍋",
     "ingredients_zh": [
       "牛肉",
@@ -3423,16 +4070,21 @@
       "金針菇"
     ],
     "ingredients_en": [
-      "Beef",
-      "Onion",
-      "Tofu",
-      "香菇",
-      "大白菜",
-      "金針菇"
-    ]
+      "beef",
+      "onion",
+      "tofu",
+      "shiitake mushroom",
+      "napa cabbage",
+      "enoki mushroom"
+    ],
+    "legacy_id": "zh_216",
+    "title_en": "Beef Hot Pot",
+    "steps_zh": "將牛肉、洋蔥、豆腐、香菇、大白菜洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_217",
+    "id": "zh_0191",
     "title_zh": "地瓜葉炒蒜頭",
     "ingredients_zh": [
       "地瓜葉",
@@ -3440,13 +4092,18 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "地瓜葉",
-      "Garlic",
-      "Chili"
-    ]
+      "sweet potato leaves",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_217",
+    "title_en": "Sweet Potato Leaves Stir-Fried Garlic",
+    "steps_zh": "將地瓜葉、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_218",
+    "id": "zh_0192",
     "title_zh": "水蓮炒肉絲",
     "ingredients_zh": [
       "水蓮",
@@ -3456,15 +4113,20 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "水蓮",
-      "Pork",
-      "Garlic",
-      "Ginger",
-      "Chili"
-    ]
+      "water snowflake",
+      "pork",
+      "garlic",
+      "ginger",
+      "chili"
+    ],
+    "legacy_id": "zh_218",
+    "title_en": "Water Snowflake Stir-Fried",
+    "steps_zh": "將水蓮、豬肉、蒜頭、薑、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_219",
+    "id": "zh_0193",
     "title_zh": "龍鬚菜炒蛋",
     "ingredients_zh": [
       "龍鬚菜",
@@ -3473,14 +4135,19 @@
       "辣椒"
     ],
     "ingredients_en": [
-      "龍鬚菜",
-      "Egg",
-      "Garlic",
-      "Chili"
-    ]
+      "chayote shoots",
+      "egg",
+      "garlic",
+      "chili"
+    ],
+    "legacy_id": "zh_219",
+    "title_en": "Chayote Shoots Stir-Fried Egg",
+    "steps_zh": "將龍鬚菜、雞蛋、蒜頭、辣椒洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_221",
+    "id": "zh_0194",
     "title_zh": "醬燒茄子蓋飯",
     "ingredients_zh": [
       "茄子",
@@ -3489,14 +4156,19 @@
       "白飯"
     ],
     "ingredients_en": [
-      "Eggplant",
-      "九層塔",
-      "Garlic",
-      "Rice"
-    ]
+      "eggplant",
+      "thai basil",
+      "garlic",
+      "rice"
+    ],
+    "legacy_id": "zh_221",
+    "title_en": "Rice Bowl",
+    "steps_zh": "將茄子、九層塔、蒜頭、白飯洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_222",
+    "id": "zh_0195",
     "title_zh": "奶油玉米濃湯",
     "ingredients_zh": [
       "玉米",
@@ -3506,15 +4178,20 @@
       "牛奶"
     ],
     "ingredients_en": [
-      "Corn",
-      "Onion",
-      "Potato",
-      "Butter",
-      "Milk"
-    ]
+      "corn",
+      "onion",
+      "potato",
+      "butter",
+      "milk"
+    ],
+    "legacy_id": "zh_222",
+    "title_en": "Butter Cream Soup",
+    "steps_zh": "將玉米、洋蔥、馬鈴薯、奶油、牛奶洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_223",
+    "id": "zh_0196",
     "title_zh": "番茄蛋花湯",
     "ingredients_zh": [
       "番茄",
@@ -3522,13 +4199,18 @@
       "蔥"
     ],
     "ingredients_en": [
-      "Tomato",
-      "Egg",
-      "Scallion"
-    ]
+      "tomato",
+      "egg",
+      "green onion"
+    ],
+    "legacy_id": "zh_223",
+    "title_en": "Tomato Egg Soup",
+    "steps_zh": "將番茄、雞蛋、蔥洗淨切妥；加水或高湯煮滾後放入食材燉煮至熟透，依口味調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_225",
+    "id": "zh_0197",
     "title_zh": "醬燒雞丁蓋飯",
     "ingredients_zh": [
       "雞肉",
@@ -3538,15 +4220,20 @@
       "白飯"
     ],
     "ingredients_en": [
-      "Chicken",
-      "Onion",
-      "青椒",
-      "Garlic",
-      "Rice"
-    ]
+      "chicken",
+      "onion",
+      "green bell pepper",
+      "garlic",
+      "rice"
+    ],
+    "legacy_id": "zh_225",
+    "title_en": "Rice Bowl",
+    "steps_zh": "將雞肉、洋蔥、青椒、蒜頭、白飯洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_226",
+    "id": "zh_0198",
     "title_zh": "番茄滑蛋麵",
     "ingredients_zh": [
       "番茄",
@@ -3556,15 +4243,20 @@
       "蒜頭"
     ],
     "ingredients_en": [
-      "Tomato",
-      "Egg",
-      "Noodles",
-      "Scallion",
-      "Garlic"
-    ]
+      "tomato",
+      "egg",
+      "noodles",
+      "green onion",
+      "garlic"
+    ],
+    "legacy_id": "zh_226",
+    "title_en": "Tomato Egg",
+    "steps_zh": "將番茄、雞蛋、麵條、蔥、蒜頭洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_227",
+    "id": "zh_0199",
     "title_zh": "韓式起司辣炒年糕",
     "ingredients_zh": [
       "年糕",
@@ -3574,15 +4266,20 @@
       "雞蛋"
     ],
     "ingredients_en": [
-      "年糕",
-      "Cheese",
-      "Cabbage",
-      "Onion",
-      "Egg"
-    ]
+      "rice cake",
+      "cheese",
+      "cabbage",
+      "onion",
+      "egg"
+    ],
+    "legacy_id": "zh_227",
+    "title_en": "Cheese Stir-Fried Rice Cake",
+    "steps_zh": "將年糕、起司、高麗菜、洋蔥、雞蛋洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   },
   {
-    "id": "zh_228",
+    "id": "zh_0200",
     "title_zh": "蒜香奶油煎蝦仁",
     "ingredients_zh": [
       "蝦仁",
@@ -3591,10 +4288,15 @@
       "蔥"
     ],
     "ingredients_en": [
-      "Shrimp",
-      "Butter",
-      "Garlic",
-      "Scallion"
-    ]
+      "shrimp",
+      "butter",
+      "garlic",
+      "green onion"
+    ],
+    "legacy_id": "zh_228",
+    "title_en": "Garlic Butter Pan-Seared Shrimp",
+    "steps_zh": "將蝦仁、奶油、蒜頭、蔥洗淨切妥；熱鍋下油爆香辛香料後加入主食材拌炒至熟，調味後起鍋。",
+    "source": "freshfridge_audit_p2",
+    "tier": "core_v3"
   }
 ]

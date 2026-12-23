@@ -1,0 +1,473 @@
+[
+  {
+    "id": "en_0001",
+    "title_zh": "奶油蘑菇義大利麵",
+    "title_en": "Creamy Mushroom Pasta",
+    "ingredients_zh": [
+      "義大利麵",
+      "蘑菇",
+      "蒜頭",
+      "洋蔥",
+      "奶油"
+    ],
+    "ingredients_en": [
+      "pasta",
+      "mushroom",
+      "garlic",
+      "onion",
+      "butter"
+    ]
+  },
+  {
+    "id": "en_0002",
+    "title_zh": "番茄肉醬義大利麵",
+    "title_en": "Spaghetti Bolognese",
+    "ingredients_zh": [
+      "義大利麵",
+      "番茄",
+      "牛肉",
+      "洋蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "pasta",
+      "tomato",
+      "beef",
+      "onion",
+      "garlic"
+    ]
+  },
+  {
+    "id": "en_0003",
+    "title_zh": "蒜香橄欖油辣椒麵",
+    "title_en": "Aglio e Olio",
+    "ingredients_zh": [
+      "義大利麵",
+      "蒜頭",
+      "辣椒",
+      "巴西里",
+      "橄欖油"
+    ],
+    "ingredients_en": [
+      "pasta",
+      "garlic",
+      "chili",
+      "parsley",
+      "olive oil"
+    ]
+  },
+  {
+    "id": "en_0004",
+    "title_zh": "培根蛋奶義大利麵",
+    "title_en": "Carbonara",
+    "ingredients_zh": [
+      "義大利麵",
+      "培根",
+      "雞蛋",
+      "起司",
+      "黑胡椒"
+    ],
+    "ingredients_en": [
+      "pasta",
+      "bacon",
+      "egg",
+      "cheese",
+      "black pepper"
+    ]
+  },
+  {
+    "id": "en_0005",
+    "title_zh": "青醬雞肉義大利麵",
+    "title_en": "Pesto Chicken Pasta",
+    "ingredients_zh": [
+      "義大利麵",
+      "雞胸肉",
+      "羅勒",
+      "蒜頭",
+      "起司"
+    ],
+    "ingredients_en": [
+      "pasta",
+      "chicken breast",
+      "basil",
+      "garlic",
+      "cheese"
+    ]
+  },
+  {
+    "id": "en_0006",
+    "title_zh": "烤火雞胸佐香草",
+    "title_en": "Herb Roasted Turkey Breast",
+    "ingredients_zh": [
+      "火雞肉",
+      "奶油",
+      "蒜頭",
+      "迷迭香",
+      "檸檬"
+    ],
+    "ingredients_en": [
+      "turkey",
+      "butter",
+      "garlic",
+      "rosemary",
+      "lemon"
+    ]
+  },
+  {
+    "id": "en_0007",
+    "title_zh": "香煎雞胸排",
+    "title_en": "Pan-Seared Chicken Breast",
+    "ingredients_zh": [
+      "雞胸肉",
+      "橄欖油",
+      "蒜頭",
+      "迷迭香",
+      "檸檬"
+    ],
+    "ingredients_en": [
+      "chicken breast",
+      "olive oil",
+      "garlic",
+      "rosemary",
+      "lemon"
+    ]
+  },
+  {
+    "id": "en_0008",
+    "title_zh": "香煎鮭魚佐檸檬奶油",
+    "title_en": "Pan-Seared Salmon",
+    "ingredients_zh": [
+      "鮭魚",
+      "奶油",
+      "檸檬",
+      "蒜頭",
+      "蘆筍"
+    ],
+    "ingredients_en": [
+      "salmon",
+      "butter",
+      "lemon",
+      "garlic",
+      "asparagus"
+    ]
+  },
+  {
+    "id": "en_0009",
+    "title_zh": "蒜香奶油蝦仁",
+    "title_en": "Garlic Butter Shrimp",
+    "ingredients_zh": [
+      "蝦仁",
+      "奶油",
+      "蒜頭",
+      "檸檬",
+      "巴西里"
+    ],
+    "ingredients_en": [
+      "shrimp",
+      "butter",
+      "garlic",
+      "lemon",
+      "parsley"
+    ]
+  },
+  {
+    "id": "en_0010",
+    "title_zh": "香煎牛排佐蒜香奶油",
+    "title_en": "Steak with Garlic Butter",
+    "ingredients_zh": [
+      "牛肉",
+      "奶油",
+      "蒜頭",
+      "迷迭香",
+      "黑胡椒"
+    ],
+    "ingredients_en": [
+      "beef",
+      "butter",
+      "garlic",
+      "rosemary",
+      "black pepper"
+    ]
+  },
+  {
+    "id": "en_0011",
+    "title_zh": "法式炒蛋",
+    "title_en": "French Scrambled Eggs",
+    "ingredients_zh": [
+      "雞蛋",
+      "奶油",
+      "牛奶",
+      "蝦夷蔥"
+    ],
+    "ingredients_en": [
+      "egg",
+      "butter",
+      "milk",
+      "chives"
+    ]
+  },
+  {
+    "id": "en_0012",
+    "title_zh": "起司蘑菇歐姆蛋",
+    "title_en": "Cheese Mushroom Omelette",
+    "ingredients_zh": [
+      "雞蛋",
+      "起司",
+      "蘑菇",
+      "奶油"
+    ],
+    "ingredients_en": [
+      "egg",
+      "cheese",
+      "mushroom",
+      "butter"
+    ]
+  },
+  {
+    "id": "en_0013",
+    "title_zh": "班尼迪克蛋吐司",
+    "title_en": "Eggs Benedict Toast",
+    "ingredients_zh": [
+      "吐司",
+      "雞蛋",
+      "火腿",
+      "奶油",
+      "檸檬"
+    ],
+    "ingredients_en": [
+      "bread",
+      "egg",
+      "ham",
+      "butter",
+      "lemon"
+    ]
+  },
+  {
+    "id": "en_0014",
+    "title_zh": "酪梨蛋吐司",
+    "title_en": "Avocado Egg Toast",
+    "ingredients_zh": [
+      "吐司",
+      "酪梨",
+      "雞蛋",
+      "檸檬",
+      "黑胡椒"
+    ],
+    "ingredients_en": [
+      "bread",
+      "avocado",
+      "egg",
+      "lemon",
+      "black pepper"
+    ]
+  },
+  {
+    "id": "en_0015",
+    "title_zh": "鮪魚起司帕尼尼",
+    "title_en": "Tuna Cheese Panini",
+    "ingredients_zh": [
+      "吐司",
+      "鮪魚",
+      "起司",
+      "番茄",
+      "洋蔥"
+    ],
+    "ingredients_en": [
+      "bread",
+      "tuna",
+      "cheese",
+      "tomato",
+      "onion"
+    ]
+  },
+  {
+    "id": "en_0016",
+    "title_zh": "火腿起司三明治",
+    "title_en": "Ham and Cheese Sandwich",
+    "ingredients_zh": [
+      "吐司",
+      "火腿",
+      "起司",
+      "生菜",
+      "番茄"
+    ],
+    "ingredients_en": [
+      "bread",
+      "ham",
+      "cheese",
+      "lettuce",
+      "tomato"
+    ]
+  },
+  {
+    "id": "en_0017",
+    "title_zh": "凱撒雞肉沙拉",
+    "title_en": "Chicken Caesar Salad",
+    "ingredients_zh": [
+      "蘿蔓生菜",
+      "雞胸肉",
+      "起司",
+      "吐司",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "romaine lettuce",
+      "chicken breast",
+      "cheese",
+      "bread",
+      "garlic"
+    ]
+  },
+  {
+    "id": "en_0018",
+    "title_zh": "希臘番茄小黃瓜沙拉",
+    "title_en": "Greek Salad",
+    "ingredients_zh": [
+      "番茄",
+      "小黃瓜",
+      "洋蔥",
+      "起司",
+      "橄欖油"
+    ],
+    "ingredients_en": [
+      "tomato",
+      "cucumber",
+      "onion",
+      "cheese",
+      "olive oil"
+    ]
+  },
+  {
+    "id": "en_0019",
+    "title_zh": "馬鈴薯沙拉",
+    "title_en": "Potato Salad",
+    "ingredients_zh": [
+      "馬鈴薯",
+      "雞蛋",
+      "小黃瓜",
+      "洋蔥",
+      "美乃滋"
+    ],
+    "ingredients_en": [
+      "potato",
+      "egg",
+      "cucumber",
+      "onion",
+      "mayonnaise"
+    ]
+  },
+  {
+    "id": "en_0020",
+    "title_zh": "烤蔬菜拼盤",
+    "title_en": "Roasted Vegetables",
+    "ingredients_zh": [
+      "花椰菜",
+      "紅蘿蔔",
+      "櫛瓜",
+      "馬鈴薯",
+      "橄欖油"
+    ],
+    "ingredients_en": [
+      "broccoli",
+      "carrot",
+      "zucchini",
+      "potato",
+      "olive oil"
+    ]
+  },
+  {
+    "id": "en_0021",
+    "title_zh": "奶油南瓜濃湯",
+    "title_en": "Creamy Pumpkin Soup",
+    "ingredients_zh": [
+      "南瓜",
+      "洋蔥",
+      "奶油",
+      "牛奶",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "pumpkin",
+      "onion",
+      "butter",
+      "milk",
+      "garlic"
+    ]
+  },
+  {
+    "id": "en_0022",
+    "title_zh": "番茄蔬菜湯",
+    "title_en": "Tomato Vegetable Soup",
+    "ingredients_zh": [
+      "番茄",
+      "西洋芹",
+      "紅蘿蔔",
+      "洋蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "tomato",
+      "celery",
+      "carrot",
+      "onion",
+      "garlic"
+    ]
+  },
+  {
+    "id": "en_0023",
+    "title_zh": "蘑菇燉飯",
+    "title_en": "Mushroom Risotto",
+    "ingredients_zh": [
+      "白米",
+      "蘑菇",
+      "洋蔥",
+      "奶油",
+      "起司"
+    ],
+    "ingredients_en": [
+      "rice",
+      "mushroom",
+      "onion",
+      "butter",
+      "cheese"
+    ]
+  },
+  {
+    "id": "en_0024",
+    "title_zh": "西班牙海鮮燉飯",
+    "title_en": "Seafood Paella",
+    "ingredients_zh": [
+      "白米",
+      "蝦仁",
+      "番茄",
+      "甜椒",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "rice",
+      "shrimp",
+      "tomato",
+      "bell pepper",
+      "garlic"
+    ]
+  },
+  {
+    "id": "en_0025",
+    "title_zh": "起司培根烘蛋",
+    "title_en": "Bacon Cheese Frittata",
+    "ingredients_zh": [
+      "雞蛋",
+      "培根",
+      "起司",
+      "馬鈴薯",
+      "菠菜"
+    ],
+    "ingredients_en": [
+      "egg",
+      "bacon",
+      "cheese",
+      "potato",
+      "spinach"
+    ]
+  }
+]
