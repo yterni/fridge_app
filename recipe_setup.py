@@ -29,6 +29,9 @@ ZH_TO_YOLO = {
     "白飯": "Rice -Chamal-", "白米": "Rice -Chamal-", "麵條": "noodle",
     "吐司": "Bread", "泡菜": "kimchi", "海帶芽": "seaweed", "紫菜": "seaweed",
     "美乃滋": "mayonnaise", "橄欖油": "Olive Oil",
+    "米飯": "Rice -Chamal-", "蘋果": "Apple", "柳橙": "Orange",
+    "白花椰菜": "Cauliflower", "雞翅": "Chicken", "香腸": "Sausage",
+    "核桃": "Wallnut", "辣椒粉": "Chili Powder", "肉桂粉": "Cinnamon",
 }
 
 # 相近的 YOLO 類別視為同一種（左邊要小寫）
