@@ -1,0 +1,45 @@
+{
+  "model": "EfficientNet-B0",
+  "classes": [
+    "Fresh",
+    "Intermediate",
+    "Spoiled"
+  ],
+  "class_to_idx": {
+    "Fresh": 0,
+    "Intermediate": 1,
+    "Spoiled": 2
+  },
+  "image_size": 224,
+  "preprocess": "Resize((256, 256)) -> CenterCrop(224)",
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "test_accuracy": 0.8108395324123273,
+  "test_macro_f1": 0.7979901899595836,
+  "split": "AgriFreshNET original photos, grouped by 30-minute capture session",
+  "produce": [
+    "banana",
+    "bittermelon",
+    "cucumber",
+    "eggplant",
+    "orange",
+    "papaya",
+    "pineapple",
+    "tomato"
+  ],
+  "train_images": {
+    "agrifreshnet": 3345,
+    "fruq_db": 5647
+  },
+  "training_epochs": 15
+}
