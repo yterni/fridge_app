@@ -4,6 +4,7 @@ import cv2
 from PIL import Image
 from flask import Flask, render_template, jsonify, request
 from detect import detect
+from labels_zh import to_zh
 from fake_models import classify, recommend   # 暫時用假資料
 
 app = Flask(__name__) # 讓Flask知道app.py在哪個資料夾裡
@@ -84,7 +85,7 @@ def analyze():
             label = r["label"]
             freshness = get_freshness(label, r["crop"])
             print(label, round(r["confidence"], 2), freshness)
-            items.append({"name": label, "freshness": freshness})
+            items.append({"name": to_zh(label), "freshness": freshness})
 
             # 新鮮度決定權重
             if freshness == "rotten":
@@ -97,6 +98,11 @@ def analyze():
     for label, weight in weights.items():
         ingredients.append({"label": label, "weight": weight})
     recipes = recommend(ingredients)
+        # 食譜裡的食材名稱也換成中文
+    for recipe_list in recipes.values():
+        for recipe in recipe_list:
+            recipe["have"] = [to_zh(name) for name in recipe["have"]]
+            recipe["missing"] = [to_zh(name) for name in recipe["missing"]]
 
     # 6. 回傳給前端
     return jsonify({"items": items, "recipes": recipes})
