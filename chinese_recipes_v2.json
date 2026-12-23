@@ -1,0 +1,3600 @@
+[
+  {
+    "id": "zh_0001",
+    "title_zh": "番茄炒蛋",
+    "title_en": "Tomato Egg Stir-Fry",
+    "ingredients_zh": [
+      "番茄",
+      "雞蛋",
+      "蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "tomato",
+      "egg",
+      "green onion",
+      "garlic"
+    ],
+    "steps_zh": [
+      "雞蛋打散加少許鹽，下鍋炒至半熟盛起。",
+      "爆香蒜末與蔥白，放入切塊番茄炒出茄汁。",
+      "倒回滑蛋拌炒均勻，撒上蔥綠即可出鍋。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0002",
+    "title_zh": "洋蔥炒蛋",
+    "title_en": "Onion Egg Stir-Fry",
+    "ingredients_zh": [
+      "洋蔥",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "onion",
+      "egg",
+      "green onion"
+    ],
+    "steps_zh": [
+      "洋蔥切絲，下鍋炒至透明軟化並帶微焦香。",
+      "倒入蛋液與蔥花，中小火煎炒至蛋液凝固即可。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0003",
+    "title_zh": "九層塔煎蛋",
+    "title_en": "Thai Basil Omelette",
+    "ingredients_zh": [
+      "雞蛋",
+      "九層塔",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "egg",
+      "basil",
+      "garlic"
+    ],
+    "steps_zh": [
+      "九層塔洗淨切碎，與蛋液、少許鹽攪拌均勻。",
+      "熱油鍋爆香蒜末，倒入蛋液兩面煎至金黃。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0004",
+    "title_zh": "菜脯蛋",
+    "title_en": "Preserved Radish Omelette",
+    "ingredients_zh": [
+      "雞蛋",
+      "白蘿蔔",
+      "蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "egg",
+      "radish",
+      "green onion",
+      "garlic"
+    ],
+    "steps_zh": [
+      "蘿蔔乾切碎泡水去鹹後瀝乾，下鍋炒香。",
+      "倒入混入蔥花的蛋液，中小火煎至兩面金黃蓬鬆。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0005",
+    "title_zh": "蒸蛋",
+    "title_en": "Steamed Egg Custard",
+    "ingredients_zh": [
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "egg",
+      "green onion"
+    ],
+    "steps_zh": [
+      "雞蛋與溫水以 1:1.5 比例打勻過篩，封上保鮮膜戳小洞。",
+      "中火蒸約 10 分鐘至凝固，出鍋淋少許醬油與蔥花。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0006",
+    "title_zh": "蒜炒高麗菜",
+    "title_en": "Garlic Stir-Fried Cabbage",
+    "ingredients_zh": [
+      "高麗菜",
+      "蒜頭",
+      "紅蘿蔔"
+    ],
+    "ingredients_en": [
+      "cabbage",
+      "garlic",
+      "carrot"
+    ],
+    "steps_zh": [
+      "高麗菜手撕成片，紅蘿蔔切薄片。",
+      "熱油爆香蒜片，下紅蘿蔔與高麗菜大火快炒至脆嫩調味。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0007",
+    "title_zh": "蒜炒青江菜",
+    "title_en": "Garlic Bok Choy",
+    "ingredients_zh": [
+      "青江菜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "bok choy",
+      "garlic"
+    ],
+    "steps_zh": [
+      "青江菜洗淨對切，菜梗與菜葉分開。",
+      "爆香蒜末後先炒菜梗，再下菜葉大火快炒調味。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0008",
+    "title_zh": "蒜炒空心菜",
+    "title_en": "Garlic Water Spinach",
+    "ingredients_zh": [
+      "空心菜",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "water spinach",
+      "garlic",
+      "chili"
+    ],
+    "steps_zh": [
+      "空心菜洗淨切段，蒜頭拍碎。",
+      "大火熱油爆香蒜末與辣椒，下空心菜快速翻炒 30 秒起鍋。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0009",
+    "title_zh": "蒜炒花椰菜",
+    "title_en": "Garlic Broccoli",
+    "ingredients_zh": [
+      "花椰菜",
+      "蒜頭",
+      "紅蘿蔔"
+    ],
+    "ingredients_en": [
+      "broccoli",
+      "garlic",
+      "carrot"
+    ],
+    "steps_zh": [
+      "花椰菜切小朵汆燙 1 分鐘撈起。",
+      "爆香蒜末與紅蘿蔔片，加入花椰菜拌炒調味。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0010",
+    "title_zh": "炒菠菜",
+    "title_en": "Stir-Fried Spinach",
+    "ingredients_zh": [
+      "菠菜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "spinach",
+      "garlic"
+    ],
+    "steps_zh": [
+      "菠菜洗淨切段。",
+      "熱鍋爆香蒜末，放入菠菜大火快炒至軟化加鹽調味。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0011",
+    "title_zh": "紅燒茄子",
+    "title_en": "Braised Eggplant",
+    "ingredients_zh": [
+      "茄子",
+      "蒜頭",
+      "蔥",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "eggplant",
+      "garlic",
+      "green onion",
+      "chili"
+    ],
+    "steps_zh": [
+      "茄子切滾刀塊，煎炒至表面微軟。",
+      "加入蒜末、辣椒、醬油與少許水燜煮收汁，撒上蔥花。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0012",
+    "title_zh": "涼拌小黃瓜",
+    "title_en": "Smashed Cucumber Salad",
+    "ingredients_zh": [
+      "小黃瓜",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "cucumber",
+      "garlic",
+      "chili"
+    ],
+    "steps_zh": [
+      "小黃瓜拍裂切段，加少許鹽抓醃 10 分鐘去生水。",
+      "拌入蒜末、辣椒、香油與白醋冷藏入味。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0013",
+    "title_zh": "苦瓜炒鹹蛋",
+    "title_en": "Bitter Melon with Salted Egg",
+    "ingredients_zh": [
+      "苦瓜",
+      "雞蛋",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "bitter melon",
+      "egg",
+      "garlic",
+      "green onion"
+    ],
+    "steps_zh": [
+      "苦瓜去籽切片汆燙去苦味。",
+      "炒香蒜末與鹹蛋黃至起泡，加入苦瓜與蛋白拌炒均勻。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0014",
+    "title_zh": "絲瓜炒蛋",
+    "title_en": "Loofah Egg Stir-Fry",
+    "ingredients_zh": [
+      "絲瓜",
+      "雞蛋",
+      "薑"
+    ],
+    "ingredients_en": [
+      "loofah",
+      "egg",
+      "ginger"
+    ],
+    "steps_zh": [
+      "雞蛋炒散盛起備用。",
+      "薑絲爆香後下絲瓜炒軟出水，倒回炒蛋拌勻調味。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0015",
+    "title_zh": "酸辣土豆絲",
+    "title_en": "Hot and Sour Shredded Potatoes",
+    "ingredients_zh": [
+      "馬鈴薯",
+      "辣椒",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "potato",
+      "chili",
+      "garlic",
+      "green onion"
+    ],
+    "steps_zh": [
+      "馬鈴薯切細絲泡水洗去澱粉後瀝乾。",
+      "爆香蒜末與乾辣椒，下馬鈴薯絲大火快炒，起鍋前淋白醋。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0016",
+    "title_zh": "紅蘿蔔炒蛋",
+    "title_en": "Carrot Egg Stir-Fry",
+    "ingredients_zh": [
+      "紅蘿蔔",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "carrot",
+      "egg",
+      "green onion"
+    ],
+    "steps_zh": [
+      "紅蘿蔔刨絲下鍋炒軟釋出甜味。",
+      "倒入蛋液與蔥花一起翻炒至熟即可。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0017",
+    "title_zh": "洋蔥炒牛肉",
+    "title_en": "Beef and Onion Stir-Fry",
+    "ingredients_zh": [
+      "牛肉",
+      "洋蔥",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "beef",
+      "onion",
+      "garlic",
+      "green onion"
+    ],
+    "steps_zh": [
+      "牛肉片用醬油與太白粉抓醃，大火快炒至七分熟盛起。",
+      "炒香蒜末與洋蔥絲，倒回牛肉片與蔥段拌炒收汁。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0018",
+    "title_zh": "青椒炒肉絲",
+    "title_en": "Shredded Pork with Green Pepper",
+    "ingredients_zh": [
+      "豬肉",
+      "青椒",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "pork",
+      "bell pepper",
+      "garlic"
+    ],
+    "steps_zh": [
+      "豬肉絲抓醃炒熟盛出，青椒切絲大火快炒。",
+      "將肉絲與蒜末倒回鍋中與青椒一同調味拌炒。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0019",
+    "title_zh": "蒜泥白肉",
+    "title_en": "Boiled Pork Belly with Garlic Sauce",
+    "ingredients_zh": [
+      "豬肉",
+      "蒜頭",
+      "蔥",
+      "薑"
+    ],
+    "ingredients_en": [
+      "pork",
+      "garlic",
+      "green onion",
+      "ginger"
+    ],
+    "steps_zh": [
+      "五花肉加蔥段、薑片冷水下鍋煮熟放涼切薄片。",
+      "淋上蒜泥、醬油膏與少許香油調成的醬汁。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0020",
+    "title_zh": "瓜仔肉燥",
+    "title_en": "Minced Pork with Pickled Cucumber",
+    "ingredients_zh": [
+      "豬肉",
+      "小黃瓜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "pork",
+      "cucumber",
+      "garlic"
+    ],
+    "steps_zh": [
+      "豬絞肉炒至變白出油，加入蒜末炒香。",
+      "放入切碎醬瓜與醬汁小火燉煮 15 分鐘。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0021",
+    "title_zh": "三杯雞",
+    "title_en": "Three Cup Chicken",
+    "ingredients_zh": [
+      "雞肉",
+      "九層塔",
+      "蒜頭",
+      "薑",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "chicken",
+      "basil",
+      "garlic",
+      "ginger",
+      "chili"
+    ],
+    "steps_zh": [
+      "麻油煸香薑片與蒜粒，下雞腿塊煎至表面金黃。",
+      "加入醬油、米酒與糖燜煮收汁，起鍋前拌入九層塔與辣椒。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0022",
+    "title_zh": "宮保雞丁",
+    "title_en": "Kung Pao Chicken",
+    "ingredients_zh": [
+      "雞肉",
+      "辣椒",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "chicken",
+      "chili",
+      "garlic",
+      "green onion"
+    ],
+    "steps_zh": [
+      "雞胸肉切丁抓醃過油炒熟。",
+      "爆香乾辣椒、蒜末與蔥段，加入雞丁與糖醋醬汁快炒。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0023",
+    "title_zh": "馬鈴薯燉肉",
+    "title_en": "Braised Pork and Potatoes",
+    "ingredients_zh": [
+      "豬肉",
+      "馬鈴薯",
+      "紅蘿蔔",
+      "洋蔥"
+    ],
+    "ingredients_en": [
+      "pork",
+      "potato",
+      "carrot",
+      "onion"
+    ],
+    "steps_zh": [
+      "肉片與洋蔥炒香，加入馬鈴薯與紅蘿蔔塊拌炒。",
+      "倒入醬油與高湯蓋過食材，中小火燉煮 20 分鐘至軟爛。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0024",
+    "title_zh": "咖哩雞肉飯",
+    "title_en": "Chicken Curry",
+    "ingredients_zh": [
+      "雞肉",
+      "馬鈴薯",
+      "紅蘿蔔",
+      "洋蔥"
+    ],
+    "ingredients_en": [
+      "chicken",
+      "potato",
+      "carrot",
+      "onion"
+    ],
+    "steps_zh": [
+      "洋蔥炒至焦糖化，加入雞肉塊、馬鈴薯與紅蘿蔔翻炒。",
+      "加水煮滾後轉小火煮 15 分鐘，關火放入咖哩塊融化煮稠。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0025",
+    "title_zh": "麻婆豆腐",
+    "title_en": "Mapo Tofu",
+    "ingredients_zh": [
+      "豆腐",
+      "豬肉",
+      "蒜頭",
+      "蔥",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "tofu",
+      "pork",
+      "garlic",
+      "green onion",
+      "chili"
+    ],
+    "steps_zh": [
+      "豆腐切丁汆燙去豆腥味；豬絞肉炒香並加入豆瓣醬與蒜末。",
+      "加水與豆腐小火燒煮入味，勾薄芡並撒上蔥花。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0026",
+    "title_zh": "紅燒豆腐",
+    "title_en": "Braised Tofu",
+    "ingredients_zh": [
+      "豆腐",
+      "紅蘿蔔",
+      "蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "tofu",
+      "carrot",
+      "green onion",
+      "garlic"
+    ],
+    "steps_zh": [
+      "板豆腐切片煎至兩面金黃。",
+      "加入蒜末、紅蘿蔔片、醬油與水燒煮入味，撒蔥花起鍋。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0027",
+    "title_zh": "皮蛋豆腐",
+    "title_en": "Century Egg with Tofu",
+    "ingredients_zh": [
+      "豆腐",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "tofu",
+      "egg",
+      "green onion"
+    ],
+    "steps_zh": [
+      "嫩豆腐倒扣盤中，皮蛋切塊擺在周圍。",
+      "淋上醬油膏並撒上蔥花即可。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0028",
+    "title_zh": "清蒸檸檬魚",
+    "title_en": "Steamed Fish with Lemon",
+    "ingredients_zh": [
+      "魚",
+      "檸檬",
+      "蒜頭",
+      "辣椒",
+      "薑"
+    ],
+    "ingredients_en": [
+      "fish",
+      "lemon",
+      "garlic",
+      "chili",
+      "ginger"
+    ],
+    "steps_zh": [
+      "魚身劃刀鋪上薑片，大火蒸約 8～10 分鐘。",
+      "淋上檸檬汁、蒜末、辣椒與魚露調成的醬汁。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0029",
+    "title_zh": "蝦仁炒蛋",
+    "title_en": "Shrimp Egg Stir-Fry",
+    "ingredients_zh": [
+      "蝦子",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "shrimp",
+      "egg",
+      "green onion"
+    ],
+    "steps_zh": [
+      "蝦仁去腸泥炒至變色盛起。",
+      "將蝦仁與蔥花混入蛋液，中小火滑炒至蛋液嫩熟。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0030",
+    "title_zh": "蒜蓉蒸蝦",
+    "title_en": "Steamed Garlic Shrimp",
+    "ingredients_zh": [
+      "蝦子",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "shrimp",
+      "garlic",
+      "green onion"
+    ],
+    "steps_zh": [
+      "鮮蝦開背鋪在盤上，放上炒香的蒜蓉醬。",
+      "大火蒸 5 分鐘，出鍋撒上蔥花。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0031",
+    "title_zh": "玉米濃湯",
+    "title_en": "Corn Chowder",
+    "ingredients_zh": [
+      "玉米",
+      "雞蛋",
+      "牛奶",
+      "洋蔥"
+    ],
+    "ingredients_en": [
+      "corn",
+      "egg",
+      "milk",
+      "onion"
+    ],
+    "steps_zh": [
+      "洋蔥丁炒香後加入玉米粒與高湯煮滾。",
+      "倒入牛奶煮微滾，淋入蛋液形成蛋花並調味。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0032",
+    "title_zh": "白蘿蔔排骨湯",
+    "title_en": "Pork Rib Soup with Radish",
+    "ingredients_zh": [
+      "白蘿蔔",
+      "豬肉",
+      "薑",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "radish",
+      "pork",
+      "ginger",
+      "green onion"
+    ],
+    "steps_zh": [
+      "排骨汆燙去血水，白蘿蔔去皮切塊。",
+      "所有食材加水與薑片燉煮 35 分鐘，加鹽與蔥花調味。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0033",
+    "title_zh": "番茄豆腐蛋花湯",
+    "title_en": "Tomato Tofu Egg Drop Soup",
+    "ingredients_zh": [
+      "番茄",
+      "豆腐",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "tomato",
+      "tofu",
+      "egg",
+      "green onion"
+    ],
+    "steps_zh": [
+      "番茄炒軟後加水煮滾，放入豆腐丁煮 3 分鐘。",
+      "淋入蛋液形成蛋花，加鹽與蔥花即可。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0034",
+    "title_zh": "蛋炒飯",
+    "title_en": "Egg Fried Rice",
+    "ingredients_zh": [
+      "雞蛋",
+      "蔥",
+      "紅蘿蔔",
+      "洋蔥"
+    ],
+    "ingredients_en": [
+      "egg",
+      "green onion",
+      "carrot",
+      "onion"
+    ],
+    "steps_zh": [
+      "冷飯與蛋液拌勻或先炒散蛋液，加入洋蔥末與紅蘿蔔末炒香。",
+      "大火翻炒至米粒分明，起鍋前撒入大量蔥花與醬油嗆香。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0035",
+    "title_zh": "香蕉牛奶冰沙",
+    "title_en": "Banana Milk Smoothie",
+    "ingredients_zh": [
+      "香蕉",
+      "牛奶"
+    ],
+    "ingredients_en": [
+      "banana",
+      "milk"
+    ],
+    "steps_zh": [
+      "熟成香蕉去皮切段。",
+      "與冰牛奶一同放入果汁機打勻即可飲用。"
+    ],
+    "source": "Custom_Chinese_Recipes_W1",
+    "tier": "curated_baseline"
+  },
+  {
+    "id": "zh_0036",
+    "title_zh": "薑燒豬肉",
+    "title_en": "Ginger Pork",
+    "ingredients_zh": [
+      "豬肉",
+      "洋蔥",
+      "薑",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "pork",
+      "onion",
+      "ginger",
+      "garlic"
+    ],
+    "steps_zh": [
+      "備齊食材並切妥。",
+      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
+    ],
+    "source": "Expanded_Home_Recipes_v2",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0037",
+    "title_zh": "芹菜炒牛肉",
+    "title_en": "Beef with Celery",
+    "ingredients_zh": [
+      "牛肉",
+      "芹菜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "beef",
+      "celery",
+      "garlic"
+    ],
+    "steps_zh": [
+      "備齊食材並切妥。",
+      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
+    ],
+    "source": "Expanded_Home_Recipes_v2",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0038",
+    "title_zh": "醬燒雞翅",
+    "title_en": "Soy Braised Chicken Wings",
+    "ingredients_zh": [
+      "雞肉",
+      "薑",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "chicken",
+      "ginger",
+      "garlic",
+      "green onion"
+    ],
+    "steps_zh": [
+      "備齊食材並切妥。",
+      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
+    ],
+    "source": "Expanded_Home_Recipes_v2",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0039",
+    "title_zh": "滑蛋蝦仁蓋飯",
+    "title_en": "Shrimp Egg Rice Bowl",
+    "ingredients_zh": [
+      "蝦子",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "shrimp",
+      "egg",
+      "green onion"
+    ],
+    "steps_zh": [
+      "備齊食材並切妥。",
+      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
+    ],
+    "source": "Expanded_Home_Recipes_v2",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0040",
+    "title_zh": "蒜香奶油蘑菇",
+    "title_en": "Garlic Butter Mushrooms",
+    "ingredients_zh": [
+      "香菇",
+      "奶油",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "mushroom",
+      "butter",
+      "garlic"
+    ],
+    "steps_zh": [
+      "備齊食材並切妥。",
+      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
+    ],
+    "source": "Expanded_Home_Recipes_v2",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0041",
+    "title_zh": "番茄牛肉湯",
+    "title_en": "Tomato Beef Soup",
+    "ingredients_zh": [
+      "番茄",
+      "牛肉",
+      "洋蔥",
+      "紅蘿蔔"
+    ],
+    "ingredients_en": [
+      "tomato",
+      "beef",
+      "onion",
+      "carrot"
+    ],
+    "steps_zh": [
+      "備齊食材並切妥。",
+      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
+    ],
+    "source": "Expanded_Home_Recipes_v2",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0042",
+    "title_zh": "玉米蛋花湯",
+    "title_en": "Corn Egg Soup",
+    "ingredients_zh": [
+      "玉米",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "corn",
+      "egg",
+      "green onion"
+    ],
+    "steps_zh": [
+      "備齊食材並切妥。",
+      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
+    ],
+    "source": "Expanded_Home_Recipes_v2",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0043",
+    "title_zh": "香菇雞湯",
+    "title_en": "Mushroom Chicken Soup",
+    "ingredients_zh": [
+      "雞肉",
+      "香菇",
+      "薑"
+    ],
+    "ingredients_en": [
+      "chicken",
+      "mushroom",
+      "ginger"
+    ],
+    "steps_zh": [
+      "備齊食材並切妥。",
+      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
+    ],
+    "source": "Expanded_Home_Recipes_v2",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0044",
+    "title_zh": "涼拌豆腐",
+    "title_en": "Chilled Tofu",
+    "ingredients_zh": [
+      "豆腐",
+      "蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "tofu",
+      "green onion",
+      "garlic"
+    ],
+    "steps_zh": [
+      "備齊食材並切妥。",
+      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
+    ],
+    "source": "Expanded_Home_Recipes_v2",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0045",
+    "title_zh": "炒高麗菜培根",
+    "title_en": "Cabbage with Bacon",
+    "ingredients_zh": [
+      "高麗菜",
+      "豬肉",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "cabbage",
+      "pork",
+      "garlic"
+    ],
+    "steps_zh": [
+      "備齊食材並切妥。",
+      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
+    ],
+    "source": "Expanded_Home_Recipes_v2",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0046",
+    "title_zh": "椒鹽蝦",
+    "title_en": "Salt and Pepper Shrimp",
+    "ingredients_zh": [
+      "蝦子",
+      "辣椒",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "shrimp",
+      "chili",
+      "garlic",
+      "green onion"
+    ],
+    "steps_zh": [
+      "備齊食材並切妥。",
+      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
+    ],
+    "source": "Expanded_Home_Recipes_v2",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0047",
+    "title_zh": "馬鈴薯沙拉",
+    "title_en": "Potato Salad",
+    "ingredients_zh": [
+      "馬鈴薯",
+      "紅蘿蔔",
+      "雞蛋"
+    ],
+    "ingredients_en": [
+      "potato",
+      "carrot",
+      "egg"
+    ],
+    "steps_zh": [
+      "備齊食材並切妥。",
+      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
+    ],
+    "source": "Expanded_Home_Recipes_v2",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0048",
+    "title_zh": "起司烘蛋",
+    "title_en": "Cheese Baked Egg",
+    "ingredients_zh": [
+      "雞蛋",
+      "起司",
+      "洋蔥"
+    ],
+    "ingredients_en": [
+      "egg",
+      "cheese",
+      "onion"
+    ],
+    "steps_zh": [
+      "備齊食材並切妥。",
+      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
+    ],
+    "source": "Expanded_Home_Recipes_v2",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0049",
+    "title_zh": "檸檬蜜汁雞丁",
+    "title_en": "Honey Lemon Chicken",
+    "ingredients_zh": [
+      "雞肉",
+      "檸檬",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "chicken",
+      "lemon",
+      "garlic"
+    ],
+    "steps_zh": [
+      "備齊食材並切妥。",
+      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
+    ],
+    "source": "Expanded_Home_Recipes_v2",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0050",
+    "title_zh": "紫菜蛋花湯",
+    "title_en": "Seaweed Egg Soup",
+    "ingredients_zh": [
+      "雞蛋",
+      "蔥",
+      "薑"
+    ],
+    "ingredients_en": [
+      "egg",
+      "green onion",
+      "ginger"
+    ],
+    "steps_zh": [
+      "備齊食材並切妥。",
+      "依食材耐熟度下鍋拌炒或燉煮至熟，調味後起鍋。"
+    ],
+    "source": "Expanded_Home_Recipes_v2",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0051",
+    "title_zh": "蔥爆牛肉",
+    "title_en": "Scallion Beef Stir-Fry",
+    "ingredients_zh": [
+      "牛肉",
+      "蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "beef",
+      "green onion",
+      "garlic"
+    ],
+    "steps_zh": [
+      "牛肉醃製後大火快炒至七分熟盛起。",
+      "爆香蒜末與蔥段，倒回牛肉拌炒均勻即可。"
+    ],
+    "source": "Manual_Append",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0052",
+    "title_zh": "黑胡椒牛柳",
+    "title_en": "Black Pepper Beef",
+    "ingredients_zh": [
+      "牛肉",
+      "青椒",
+      "洋蔥"
+    ],
+    "ingredients_en": [
+      "beef",
+      "bell pepper",
+      "onion"
+    ],
+    "steps_zh": [
+      "牛肉切條抓醃後大火快炒。",
+      "加入青椒、洋蔥與黑胡椒醬拌勻。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0053",
+    "title_zh": "檸檬雞柳",
+    "title_en": "Lemon Chicken Strips",
+    "ingredients_zh": [
+      "雞胸肉",
+      "檸檬",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "chicken breast",
+      "lemon",
+      "garlic"
+    ],
+    "steps_zh": [
+      "雞胸肉裹粉煎炸至金黃。",
+      "淋上新鮮檸檬汁與蒜香醬汁拌勻。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0054",
+    "title_zh": "香菇滑雞",
+    "title_en": "Chicken with Shiitake",
+    "ingredients_zh": [
+      "雞肉",
+      "香菇",
+      "薑"
+    ],
+    "ingredients_en": [
+      "chicken",
+      "shiitake mushroom",
+      "ginger"
+    ],
+    "steps_zh": [
+      "香菇泡發切片與雞肉拌勻。",
+      "加入薑絲蒸熟或燜煮至入味。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0055",
+    "title_zh": "糖醋排骨",
+    "title_en": "Sweet and Sour Ribs",
+    "ingredients_zh": [
+      "豬肋排",
+      "洋蔥",
+      "青椒"
+    ],
+    "ingredients_en": [
+      "pork ribs",
+      "onion",
+      "bell pepper"
+    ],
+    "steps_zh": [
+      "排骨煎炸定型後備用。",
+      "以糖醋醬汁裹勻排骨與洋蔥青椒。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0056",
+    "title_zh": "梅菜扣肉",
+    "title_en": "Braised Pork with Preserved Mustard",
+    "ingredients_zh": [
+      "五花肉",
+      "梅乾菜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "pork belly",
+      "preserved mustard",
+      "garlic"
+    ],
+    "steps_zh": [
+      "五花肉煎皮後與梅乾菜分層擺盤。",
+      "蒸煮至軟爛後倒扣上桌。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0057",
+    "title_zh": "蔥燒排骨",
+    "title_en": "Braised Ribs with Scallion",
+    "ingredients_zh": [
+      "豬肋排",
+      "青蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "pork ribs",
+      "green onion",
+      "garlic"
+    ],
+    "steps_zh": [
+      "蔥段爆香後加入排骨煎炒。",
+      "加水與醬油燉煮至收汁。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0058",
+    "title_zh": "榨菜肉絲炒飯",
+    "title_en": "Fried Rice with Preserved Vegetable",
+    "ingredients_zh": [
+      "白飯",
+      "豬肉絲",
+      "榨菜",
+      "雞蛋"
+    ],
+    "ingredients_en": [
+      "rice",
+      "pork",
+      "preserved mustard",
+      "egg"
+    ],
+    "steps_zh": [
+      "蛋液炒散後下肉絲與榨菜拌炒。",
+      "倒入隔夜飯大火炒鬆即可。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0059",
+    "title_zh": "番茄炒蛋蓋飯",
+    "title_en": "Tomato Egg Rice Bowl",
+    "ingredients_zh": [
+      "番茄",
+      "雞蛋",
+      "白飯",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "tomato",
+      "egg",
+      "rice",
+      "garlic"
+    ],
+    "steps_zh": [
+      "番茄炒出茄汁後與炒蛋混合。",
+      "鋪在白飯上即可。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0060",
+    "title_zh": "滑蛋蝦仁",
+    "title_en": "Scrambled Eggs with Shrimp",
+    "ingredients_zh": [
+      "蝦仁",
+      "雞蛋",
+      "青蔥"
+    ],
+    "ingredients_en": [
+      "shrimp",
+      "egg",
+      "green onion"
+    ],
+    "steps_zh": [
+      "蝦仁滑炒至變色後倒入蛋液。",
+      "推炒至半熟滑嫩起鍋。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0061",
+    "title_zh": "蛤蜊絲瓜",
+    "title_en": "Loofah with Clams",
+    "ingredients_zh": [
+      "絲瓜",
+      "蛤蜊",
+      "薑"
+    ],
+    "ingredients_en": [
+      "loofah",
+      "clam",
+      "ginger"
+    ],
+    "steps_zh": [
+      "薑絲爆香後下絲瓜炒軟。",
+      "加入蛤蜊蓋鍋燜至開殼。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0062",
+    "title_zh": "薑絲大腸",
+    "title_en": "Pork Intestine with Ginger",
+    "ingredients_zh": [
+      "豬大腸",
+      "薑",
+      "酸菜"
+    ],
+    "ingredients_en": [
+      "pork intestine",
+      "ginger",
+      "pickled mustard"
+    ],
+    "steps_zh": [
+      "大腸切段與大量薑絲快炒。",
+      "加醋與酸菜提味拌勻。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0063",
+    "title_zh": "鳳梨蝦球",
+    "title_en": "Pineapple Shrimp",
+    "ingredients_zh": [
+      "蝦仁",
+      "鳳梨",
+      "美乃滋"
+    ],
+    "ingredients_en": [
+      "shrimp",
+      "pineapple",
+      "mayonnaise"
+    ],
+    "steps_zh": [
+      "蝦仁炸酥後瀝油。",
+      "與鳳梨塊拌入美乃滋即可。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0064",
+    "title_zh": "清蒸鱸魚",
+    "title_en": "Steamed Sea Bass",
+    "ingredients_zh": [
+      "鱸魚",
+      "薑",
+      "青蔥"
+    ],
+    "ingredients_en": [
+      "sea bass",
+      "ginger",
+      "green onion"
+    ],
+    "steps_zh": [
+      "魚身鋪薑絲大火蒸熟。",
+      "淋上醬油與熱油蔥絲。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0065",
+    "title_zh": "豆豉鮮蚵",
+    "title_en": "Oysters with Fermented Black Beans",
+    "ingredients_zh": [
+      "鮮蚵",
+      "豆豉",
+      "蒜頭",
+      "青蔥"
+    ],
+    "ingredients_en": [
+      "oyster",
+      "black bean",
+      "garlic",
+      "green onion"
+    ],
+    "steps_zh": [
+      "豆豉與蒜蔥炒香後下鮮蚵。",
+      "輕推拌炒至熟透起鍋。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0066",
+    "title_zh": "炒青花菜",
+    "title_en": "Stir-Fried Broccoli",
+    "ingredients_zh": [
+      "青花菜",
+      "蒜頭",
+      "紅蘿蔔"
+    ],
+    "ingredients_en": [
+      "broccoli",
+      "garlic",
+      "carrot"
+    ],
+    "steps_zh": [
+      "青花菜與紅蘿蔔片汆燙備用。",
+      "蒜末爆香後快速拌炒入味。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0067",
+    "title_zh": "乾煸四季豆",
+    "title_en": "Dry-Fried Green Beans",
+    "ingredients_zh": [
+      "四季豆",
+      "豬絞肉",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "green bean",
+      "ground pork",
+      "garlic"
+    ],
+    "steps_zh": [
+      "四季豆煸至表皮起皺。",
+      "加入絞肉與蒜末炒香收乾。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0068",
+    "title_zh": "蠔油芥藍",
+    "title_en": "Chinese Broccoli with Oyster Sauce",
+    "ingredients_zh": [
+      "芥藍",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "chinese broccoli",
+      "garlic"
+    ],
+    "steps_zh": [
+      "芥藍汆燙後撈起排盤。",
+      "淋上蒜香蠔油醬汁。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0069",
+    "title_zh": "蒜炒地瓜葉",
+    "title_en": "Stir-Fried Sweet Potato Leaves",
+    "ingredients_zh": [
+      "地瓜葉",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "sweet potato leaves",
+      "garlic"
+    ],
+    "steps_zh": [
+      "蒜頭爆香後下地瓜葉大火快炒。",
+      "加鹽調味至葉片轉綠即可。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0070",
+    "title_zh": "味噌豆腐湯",
+    "title_en": "Miso Tofu Soup",
+    "ingredients_zh": [
+      "豆腐",
+      "海帶芽",
+      "青蔥"
+    ],
+    "ingredients_en": [
+      "tofu",
+      "seaweed",
+      "green onion"
+    ],
+    "steps_zh": [
+      "高湯煮滾後下豆腐與海帶芽。",
+      "關火溶入味噌並撒蔥花。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0071",
+    "title_zh": "酸辣湯",
+    "title_en": "Hot and Sour Soup",
+    "ingredients_zh": [
+      "豆腐",
+      "木耳",
+      "紅蘿蔔",
+      "雞蛋"
+    ],
+    "ingredients_en": [
+      "tofu",
+      "wood ear mushroom",
+      "carrot",
+      "egg"
+    ],
+    "steps_zh": [
+      "食材切絲入鍋煮滾。",
+      "加醋與白胡椒調味後淋蛋花。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0072",
+    "title_zh": "蘿蔔排骨湯",
+    "title_en": "Radish Pork Rib Soup",
+    "ingredients_zh": [
+      "白蘿蔔",
+      "豬肋排",
+      "薑"
+    ],
+    "ingredients_en": [
+      "radish",
+      "pork ribs",
+      "ginger"
+    ],
+    "steps_zh": [
+      "排骨與薑片燉出湯底。",
+      "加入白蘿蔔煮至透軟。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0073",
+    "title_zh": "苦瓜排骨湯",
+    "title_en": "Bitter Melon Rib Soup",
+    "ingredients_zh": [
+      "苦瓜",
+      "豬肋排",
+      "薑"
+    ],
+    "ingredients_en": [
+      "bitter melon",
+      "pork ribs",
+      "ginger"
+    ],
+    "steps_zh": [
+      "苦瓜切塊與排骨加水燉煮。",
+      "調味至湯頭回甘即可。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0074",
+    "title_zh": "絲瓜蛤蜊湯",
+    "title_en": "Loofah Clam Soup",
+    "ingredients_zh": [
+      "絲瓜",
+      "蛤蜊",
+      "薑絲"
+    ],
+    "ingredients_en": [
+      "loofah",
+      "clam",
+      "ginger"
+    ],
+    "steps_zh": [
+      "絲瓜煮軟後放入蛤蜊。",
+      "開殼後加鹽與香油。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0075",
+    "title_zh": "白菜滷",
+    "title_en": "Braised Napa Cabbage",
+    "ingredients_zh": [
+      "大白菜",
+      "香菇",
+      "蝦米",
+      "粉絲"
+    ],
+    "ingredients_en": [
+      "napa cabbage",
+      "shiitake mushroom",
+      "dried shrimp",
+      "glass noodles"
+    ],
+    "steps_zh": [
+      "爆香蝦米香菇後下白菜燜煮。",
+      "加粉絲收汁入味。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0076",
+    "title_zh": "魚香茄子",
+    "title_en": "Yu Xiang Eggplant",
+    "ingredients_zh": [
+      "茄子",
+      "豬絞肉",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "eggplant",
+      "ground pork",
+      "garlic",
+      "green onion"
+    ],
+    "steps_zh": [
+      "絞肉與蒜蔥炒香後下茄子。",
+      "加醬汁翻炒收汁。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0077",
+    "title_zh": "炒豆芽菜",
+    "title_en": "Stir-Fried Bean Sprouts",
+    "ingredients_zh": [
+      "豆芽菜",
+      "韭菜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "bean sprouts",
+      "chives",
+      "garlic"
+    ],
+    "steps_zh": [
+      "蒜末爆香後下豆芽菜快炒。",
+      "最後放韭菜略炒起鍋。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0078",
+    "title_zh": "蒜炒洋蔥蛋",
+    "title_en": "Onion Omelet",
+    "ingredients_zh": [
+      "洋蔥",
+      "雞蛋",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "onion",
+      "egg",
+      "garlic"
+    ],
+    "steps_zh": [
+      "洋蔥炒軟後倒入蛋液。",
+      "煎至凝固切塊上桌。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0079",
+    "title_zh": "咖哩雞飯",
+    "title_en": "Chicken Curry Rice",
+    "ingredients_zh": [
+      "雞肉",
+      "馬鈴薯",
+      "紅蘿蔔",
+      "洋蔥"
+    ],
+    "ingredients_en": [
+      "chicken",
+      "potato",
+      "carrot",
+      "onion"
+    ],
+    "steps_zh": [
+      "蔬菜與雞肉炒香後加水煮軟。",
+      "放入咖哩塊煮濃稠配飯。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0080",
+    "title_zh": "滷肉飯肉燥",
+    "title_en": "Braised Pork Topping",
+    "ingredients_zh": [
+      "五花肉",
+      "紅蔥頭",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "pork belly",
+      "shallot",
+      "garlic"
+    ],
+    "steps_zh": [
+      "紅蔥頭與蒜末炸香後下絞肉／五花肉。",
+      "加醬油與香料滷至入味。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0081",
+    "title_zh": "蔥油拌麵",
+    "title_en": "Scallion Oil Noodles",
+    "ingredients_zh": [
+      "麵條",
+      "青蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "noodles",
+      "green onion",
+      "garlic"
+    ],
+    "steps_zh": [
+      "蔥油爆香後與煮熟麵條拌勻。",
+      "淋醬汁即可食用。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0082",
+    "title_zh": "醬燒豆腐",
+    "title_en": "Soy Braised Tofu",
+    "ingredients_zh": [
+      "豆腐",
+      "香菇",
+      "青蔥"
+    ],
+    "ingredients_en": [
+      "tofu",
+      "shiitake mushroom",
+      "green onion"
+    ],
+    "steps_zh": [
+      "豆腐煎上色後與香菇同煮。",
+      "收汁後撒蔥花。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0083",
+    "title_zh": "椒鹽杏鮑菇",
+    "title_en": "Salt and Pepper King Oyster Mushroom",
+    "ingredients_zh": [
+      "杏鮑菇",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "king oyster mushroom",
+      "garlic",
+      "chili"
+    ],
+    "steps_zh": [
+      "杏鮑菇撕條炸酥或乾煎。",
+      "撒椒鹽與蒜末拌勻。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0084",
+    "title_zh": "塔香炒蛤蜊",
+    "title_en": "Stir-Fried Clams with Basil",
+    "ingredients_zh": [
+      "蛤蜊",
+      "九層塔",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "clam",
+      "basil",
+      "garlic",
+      "chili"
+    ],
+    "steps_zh": [
+      "蒜與辣椒爆香後下蛤蜊炒開。",
+      "丟入九層塔翻炒起鍋。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_0085",
+    "title_zh": "金沙南瓜",
+    "title_en": "Salted Egg Pumpkin",
+    "ingredients_zh": [
+      "南瓜",
+      "鹹蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "pumpkin",
+      "salted egg",
+      "green onion"
+    ],
+    "steps_zh": [
+      "鹹蛋黃炒起泡後裹上蒸熟南瓜。",
+      "撒蔥花拌勻即可。"
+    ],
+    "source": "Curated_Expansion_v3",
+    "tier": "expanded"
+  },
+  {
+    "id": "zh_053",
+    "title_zh": "醬燒茄子",
+    "ingredients_zh": [
+      "茄子",
+      "蒜頭",
+      "蔥",
+      "九層塔"
+    ],
+    "ingredients_en": [
+      "Eggplant",
+      "Garlic",
+      "Scallion",
+      "九層塔"
+    ]
+  },
+  {
+    "id": "zh_057",
+    "title_zh": "番茄燉牛腩",
+    "ingredients_zh": [
+      "牛肉",
+      "番茄",
+      "洋蔥",
+      "紅蘿蔔"
+    ],
+    "ingredients_en": [
+      "Beef",
+      "Tomato",
+      "Onion",
+      "Carrot"
+    ]
+  },
+  {
+    "id": "zh_061",
+    "title_zh": "高麗菜炒蛋",
+    "ingredients_zh": [
+      "高麗菜",
+      "雞蛋",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "Cabbage",
+      "Egg",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_062",
+    "title_zh": "櫻花蝦炒高麗菜",
+    "ingredients_zh": [
+      "高麗菜",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "Cabbage",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_064",
+    "title_zh": "小黃瓜炒肉片",
+    "ingredients_zh": [
+      "豬肉",
+      "小黃瓜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "Pork",
+      "Cucumber",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_065",
+    "title_zh": "玉米濃湯蛋花",
+    "ingredients_zh": [
+      "玉米",
+      "雞蛋",
+      "洋蔥"
+    ],
+    "ingredients_en": [
+      "Corn",
+      "Egg",
+      "Onion"
+    ]
+  },
+  {
+    "id": "zh_066",
+    "title_zh": "玉米炒蛋",
+    "ingredients_zh": [
+      "玉米",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Corn",
+      "Egg",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_069",
+    "title_zh": "香菇炒青江菜",
+    "ingredients_zh": [
+      "香菇",
+      "青江菜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "香菇",
+      "Bok Choy",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_071",
+    "title_zh": "薑絲炒肉片",
+    "ingredients_zh": [
+      "豬肉",
+      "薑",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Pork",
+      "Ginger",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_072",
+    "title_zh": "蒜香四季豆",
+    "ingredients_zh": [
+      "四季豆",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "四季豆",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_073",
+    "title_zh": "乾煸四季豆肉末",
+    "ingredients_zh": [
+      "四季豆",
+      "豬絞肉",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "四季豆",
+      "豬絞肉",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_075",
+    "title_zh": "金針菇炒蛋",
+    "ingredients_zh": [
+      "金針菇",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "金針菇",
+      "Egg",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_076",
+    "title_zh": "金針菇肉捲",
+    "ingredients_zh": [
+      "金針菇",
+      "豬肉",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "金針菇",
+      "Pork",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_081",
+    "title_zh": "滷肉燥",
+    "ingredients_zh": [
+      "豬絞肉",
+      "蒜頭",
+      "紅蔥頭"
+    ],
+    "ingredients_en": [
+      "豬絞肉",
+      "Garlic",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_083",
+    "title_zh": "醬油煎蛋蓋飯",
+    "ingredients_zh": [
+      "雞蛋",
+      "蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "Egg",
+      "Scallion",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_086",
+    "title_zh": "醬燒鮭魚",
+    "ingredients_zh": [
+      "鮭魚",
+      "洋蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "Fish",
+      "Onion",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_087",
+    "title_zh": "味噌鮭魚湯",
+    "ingredients_zh": [
+      "鮭魚",
+      "豆腐",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Fish",
+      "Tofu",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_089",
+    "title_zh": "泡菜炒豬肉",
+    "ingredients_zh": [
+      "泡菜",
+      "豬肉",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "泡菜",
+      "Pork",
+      "Garlic",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_090",
+    "title_zh": "泡菜豆腐鍋",
+    "ingredients_zh": [
+      "泡菜",
+      "豆腐",
+      "豬肉",
+      "雞蛋"
+    ],
+    "ingredients_en": [
+      "泡菜",
+      "Tofu",
+      "Pork",
+      "Egg"
+    ]
+  },
+  {
+    "id": "zh_091",
+    "title_zh": "空心菜炒牛肉",
+    "ingredients_zh": [
+      "空心菜",
+      "牛肉",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "Spinach",
+      "Beef",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_092",
+    "title_zh": "腐乳空心菜",
+    "ingredients_zh": [
+      "空心菜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "Spinach",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_093",
+    "title_zh": "地瓜葉炒蒜",
+    "ingredients_zh": [
+      "地瓜葉",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "地瓜葉",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_094",
+    "title_zh": "花椰菜炒培根",
+    "ingredients_zh": [
+      "花椰菜",
+      "培根",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "花椰菜",
+      "培根",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_096",
+    "title_zh": "馬鈴薯烘蛋",
+    "ingredients_zh": [
+      "馬鈴薯",
+      "雞蛋",
+      "洋蔥"
+    ],
+    "ingredients_en": [
+      "Potato",
+      "Egg",
+      "Onion"
+    ]
+  },
+  {
+    "id": "zh_097",
+    "title_zh": "鮪魚玉米蛋餅",
+    "ingredients_zh": [
+      "鮪魚",
+      "玉米",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Fish",
+      "Corn",
+      "Egg",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_098",
+    "title_zh": "洋蔥鮪魚炒飯",
+    "ingredients_zh": [
+      "鮪魚",
+      "洋蔥",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Fish",
+      "Onion",
+      "Egg",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_101",
+    "title_zh": "蒜香奶油蝦",
+    "ingredients_zh": [
+      "蝦子",
+      "蒜頭",
+      "奶油"
+    ],
+    "ingredients_en": [
+      "Shrimp",
+      "Garlic",
+      "Butter"
+    ]
+  },
+  {
+    "id": "zh_103",
+    "title_zh": "豆豉蒸排骨",
+    "ingredients_zh": [
+      "豬肉",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "Pork",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_105",
+    "title_zh": "梅干扣肉",
+    "ingredients_zh": [
+      "豬肉",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "Pork",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_106",
+    "title_zh": "紅燒獅子頭",
+    "ingredients_zh": [
+      "豬絞肉",
+      "白菜",
+      "蔥",
+      "薑"
+    ],
+    "ingredients_en": [
+      "豬絞肉",
+      "白菜",
+      "Scallion",
+      "Ginger"
+    ]
+  },
+  {
+    "id": "zh_108",
+    "title_zh": "開陽白菜",
+    "ingredients_zh": [
+      "白菜",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "白菜",
+      "Garlic",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_109",
+    "title_zh": "干貝白菜湯",
+    "ingredients_zh": [
+      "白菜",
+      "薑",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "白菜",
+      "Ginger",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_110",
+    "title_zh": "番茄牛肉麵湯底",
+    "ingredients_zh": [
+      "牛肉",
+      "番茄",
+      "蔥",
+      "薑"
+    ],
+    "ingredients_en": [
+      "Beef",
+      "Tomato",
+      "Scallion",
+      "Ginger"
+    ]
+  },
+  {
+    "id": "zh_112",
+    "title_zh": "沙茶牛肉",
+    "ingredients_zh": [
+      "牛肉",
+      "空心菜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "Beef",
+      "Spinach",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_113",
+    "title_zh": "孜然炒牛肉",
+    "ingredients_zh": [
+      "牛肉",
+      "洋蔥",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "Beef",
+      "Onion",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_115",
+    "title_zh": "蔥油雞",
+    "ingredients_zh": [
+      "雞肉",
+      "蔥",
+      "薑"
+    ],
+    "ingredients_en": [
+      "Chicken",
+      "Scallion",
+      "Ginger"
+    ]
+  },
+  {
+    "id": "zh_116",
+    "title_zh": "蒜香烤雞腿",
+    "ingredients_zh": [
+      "雞肉",
+      "蒜頭",
+      "洋蔥"
+    ],
+    "ingredients_en": [
+      "Chicken",
+      "Garlic",
+      "Onion"
+    ]
+  },
+  {
+    "id": "zh_118",
+    "title_zh": "照燒雞腿丼",
+    "ingredients_zh": [
+      "雞肉",
+      "洋蔥",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Chicken",
+      "Onion",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_119",
+    "title_zh": "親子丼",
+    "ingredients_zh": [
+      "雞肉",
+      "雞蛋",
+      "洋蔥",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Chicken",
+      "Egg",
+      "Onion",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_120",
+    "title_zh": "豬肉丼",
+    "ingredients_zh": [
+      "豬肉",
+      "洋蔥",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Pork",
+      "Onion",
+      "Egg",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_121",
+    "title_zh": "韓式辣炒豬肉",
+    "ingredients_zh": [
+      "豬肉",
+      "洋蔥",
+      "泡菜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "Pork",
+      "Onion",
+      "泡菜",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_122",
+    "title_zh": "回鍋肉",
+    "ingredients_zh": [
+      "豬肉",
+      "高麗菜",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "Pork",
+      "Cabbage",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_123",
+    "title_zh": "京醬肉絲",
+    "ingredients_zh": [
+      "豬肉",
+      "蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "Pork",
+      "Scallion",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_124",
+    "title_zh": "魚香肉絲",
+    "ingredients_zh": [
+      "豬肉",
+      "紅蘿蔔",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Pork",
+      "Carrot",
+      "Garlic",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_125",
+    "title_zh": "豆芽菜炒肉絲",
+    "ingredients_zh": [
+      "豆芽菜",
+      "豬肉",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "豆芽菜",
+      "Pork",
+      "Garlic",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_126",
+    "title_zh": "韭菜炒蛋",
+    "ingredients_zh": [
+      "韭菜",
+      "雞蛋"
+    ],
+    "ingredients_en": [
+      "韭菜",
+      "Egg"
+    ]
+  },
+  {
+    "id": "zh_127",
+    "title_zh": "韭菜炒豬肉",
+    "ingredients_zh": [
+      "韭菜",
+      "豬肉",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "韭菜",
+      "Pork",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_128",
+    "title_zh": "韭黃炒蛋",
+    "ingredients_zh": [
+      "韭黃",
+      "雞蛋"
+    ],
+    "ingredients_en": [
+      "韭黃",
+      "Egg"
+    ]
+  },
+  {
+    "id": "zh_130",
+    "title_zh": "芹菜炒花枝",
+    "ingredients_zh": [
+      "花枝",
+      "芹菜",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "花枝",
+      "芹菜",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_131",
+    "title_zh": "三杯花枝",
+    "ingredients_zh": [
+      "花枝",
+      "九層塔",
+      "蒜頭",
+      "薑"
+    ],
+    "ingredients_en": [
+      "花枝",
+      "九層塔",
+      "Garlic",
+      "Ginger"
+    ]
+  },
+  {
+    "id": "zh_132",
+    "title_zh": "蒜炒油菜",
+    "ingredients_zh": [
+      "油菜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "油菜",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_133",
+    "title_zh": "蒜香龍鬚菜",
+    "ingredients_zh": [
+      "龍鬚菜",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "龍鬚菜",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_134",
+    "title_zh": "破布子炒龍鬚菜",
+    "ingredients_zh": [
+      "龍鬚菜",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "龍鬚菜",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_135",
+    "title_zh": "炒山蘇",
+    "ingredients_zh": [
+      "山蘇",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "山蘇",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_136",
+    "title_zh": "紅燒茄子肉末",
+    "ingredients_zh": [
+      "茄子",
+      "豬絞肉",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Eggplant",
+      "豬絞肉",
+      "Garlic",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_137",
+    "title_zh": "番茄炒蝦仁",
+    "ingredients_zh": [
+      "番茄",
+      "蝦仁",
+      "蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "Tomato",
+      "Shrimp",
+      "Scallion",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_138",
+    "title_zh": "番茄滑蛋蓋飯",
+    "ingredients_zh": [
+      "番茄",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Tomato",
+      "Egg",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_139",
+    "title_zh": "番茄馬鈴薯湯",
+    "ingredients_zh": [
+      "番茄",
+      "馬鈴薯",
+      "洋蔥"
+    ],
+    "ingredients_en": [
+      "Tomato",
+      "Potato",
+      "Onion"
+    ]
+  },
+  {
+    "id": "zh_140",
+    "title_zh": "南瓜炒蛋",
+    "ingredients_zh": [
+      "南瓜",
+      "雞蛋",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "南瓜",
+      "Egg",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_141",
+    "title_zh": "南瓜濃湯",
+    "ingredients_zh": [
+      "南瓜",
+      "洋蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "南瓜",
+      "Onion",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_142",
+    "title_zh": "櫛瓜炒蛋",
+    "ingredients_zh": [
+      "櫛瓜",
+      "雞蛋",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "櫛瓜",
+      "Egg",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_143",
+    "title_zh": "蒜香烤櫛瓜",
+    "ingredients_zh": [
+      "櫛瓜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "櫛瓜",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_144",
+    "title_zh": "杏鮑菇炒牛肉",
+    "ingredients_zh": [
+      "杏鮑菇",
+      "牛肉",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "杏鮑菇",
+      "Beef",
+      "Garlic",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_145",
+    "title_zh": "三杯杏鮑菇",
+    "ingredients_zh": [
+      "杏鮑菇",
+      "九層塔",
+      "蒜頭",
+      "薑"
+    ],
+    "ingredients_en": [
+      "杏鮑菇",
+      "九層塔",
+      "Garlic",
+      "Ginger"
+    ]
+  },
+  {
+    "id": "zh_146",
+    "title_zh": "奶油蒜香杏鮑菇",
+    "ingredients_zh": [
+      "杏鮑菇",
+      "蒜頭",
+      "奶油"
+    ],
+    "ingredients_en": [
+      "杏鮑菇",
+      "Garlic",
+      "Butter"
+    ]
+  },
+  {
+    "id": "zh_147",
+    "title_zh": "雪菜肉絲",
+    "ingredients_zh": [
+      "豬肉",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "Pork",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_148",
+    "title_zh": "榨菜肉絲湯",
+    "ingredients_zh": [
+      "豬肉",
+      "蔥",
+      "薑"
+    ],
+    "ingredients_en": [
+      "Pork",
+      "Scallion",
+      "Ginger"
+    ]
+  },
+  {
+    "id": "zh_150",
+    "title_zh": "鮭魚炒飯",
+    "ingredients_zh": [
+      "鮭魚",
+      "雞蛋",
+      "蔥",
+      "洋蔥"
+    ],
+    "ingredients_en": [
+      "Fish",
+      "Egg",
+      "Scallion",
+      "Onion"
+    ]
+  },
+  {
+    "id": "zh_155",
+    "title_zh": "蒜香四季豆炒豬肉",
+    "ingredients_zh": [
+      "四季豆",
+      "豬肉",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "四季豆",
+      "Pork",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_157",
+    "title_zh": "蠔油芥蘭牛肉",
+    "ingredients_zh": [
+      "芥蘭",
+      "牛肉",
+      "蒜頭",
+      "薑"
+    ],
+    "ingredients_en": [
+      "芥蘭",
+      "Beef",
+      "Garlic",
+      "Ginger"
+    ]
+  },
+  {
+    "id": "zh_158",
+    "title_zh": "沙茶牛肉炒空心菜",
+    "ingredients_zh": [
+      "空心菜",
+      "牛肉",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "Spinach",
+      "Beef",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_159",
+    "title_zh": "蔥爆豬肉片",
+    "ingredients_zh": [
+      "豬肉",
+      "蔥",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "Pork",
+      "Scallion",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_160",
+    "title_zh": "麻婆豆腐蓋飯",
+    "ingredients_zh": [
+      "豆腐",
+      "豬絞肉",
+      "白飯",
+      "蔥",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "Tofu",
+      "豬絞肉",
+      "Rice",
+      "Scallion",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_161",
+    "title_zh": "紅燒豆腐煲",
+    "ingredients_zh": [
+      "豆腐",
+      "香菇",
+      "青江菜",
+      "蒜頭",
+      "薑"
+    ],
+    "ingredients_en": [
+      "Tofu",
+      "香菇",
+      "Bok Choy",
+      "Garlic",
+      "Ginger"
+    ]
+  },
+  {
+    "id": "zh_162",
+    "title_zh": "鴻喜菇炒蛋",
+    "ingredients_zh": [
+      "鴻喜菇",
+      "雞蛋",
+      "蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "鴻喜菇",
+      "Egg",
+      "Scallion",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_164",
+    "title_zh": "香菇滑蛋蓋飯",
+    "ingredients_zh": [
+      "香菇",
+      "雞蛋",
+      "白飯",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "香菇",
+      "Egg",
+      "Rice",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_168",
+    "title_zh": "苦瓜鹹蛋",
+    "ingredients_zh": [
+      "苦瓜",
+      "鹹蛋",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "苦瓜",
+      "Egg",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_174",
+    "title_zh": "咖哩雞肉馬鈴薯",
+    "ingredients_zh": [
+      "雞肉",
+      "馬鈴薯",
+      "紅蘿蔔",
+      "洋蔥"
+    ],
+    "ingredients_en": [
+      "Chicken",
+      "Potato",
+      "Carrot",
+      "Onion"
+    ]
+  },
+  {
+    "id": "zh_176",
+    "title_zh": "番茄牛肉燉湯",
+    "ingredients_zh": [
+      "番茄",
+      "牛肉",
+      "洋蔥",
+      "紅蘿蔔",
+      "馬鈴薯"
+    ],
+    "ingredients_en": [
+      "Tomato",
+      "Beef",
+      "Onion",
+      "Carrot",
+      "Potato"
+    ]
+  },
+  {
+    "id": "zh_178",
+    "title_zh": "玉米排骨湯",
+    "ingredients_zh": [
+      "玉米",
+      "排骨",
+      "紅蘿蔔",
+      "薑"
+    ],
+    "ingredients_en": [
+      "Corn",
+      "排骨",
+      "Carrot",
+      "Ginger"
+    ]
+  },
+  {
+    "id": "zh_179",
+    "title_zh": "蛤蜊絲瓜湯",
+    "ingredients_zh": [
+      "蛤蜊",
+      "絲瓜",
+      "薑"
+    ],
+    "ingredients_en": [
+      "蛤蜊",
+      "絲瓜",
+      "Ginger"
+    ]
+  },
+  {
+    "id": "zh_186",
+    "title_zh": "培根炒高麗菜",
+    "ingredients_zh": [
+      "培根",
+      "高麗菜",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "培根",
+      "Cabbage",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_189",
+    "title_zh": "塔香茄子",
+    "ingredients_zh": [
+      "茄子",
+      "九層塔",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "Eggplant",
+      "九層塔",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_190",
+    "title_zh": "醬燒杏鮑菇",
+    "ingredients_zh": [
+      "杏鮑菇",
+      "九層塔",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "杏鮑菇",
+      "九層塔",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_191",
+    "title_zh": "奶油蘑菇炒菠菜",
+    "ingredients_zh": [
+      "菠菜",
+      "香菇",
+      "奶油",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "Spinach",
+      "香菇",
+      "Butter",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_192",
+    "title_zh": "蒜香蝦仁炒青江菜",
+    "ingredients_zh": [
+      "青江菜",
+      "蝦仁",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "Bok Choy",
+      "Shrimp",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_193",
+    "title_zh": "香煎鮭魚佐蘆筍",
+    "ingredients_zh": [
+      "鮭魚",
+      "蘆筍",
+      "蒜頭",
+      "檸檬"
+    ],
+    "ingredients_en": [
+      "Fish",
+      "蘆筍",
+      "Garlic",
+      "檸檬"
+    ]
+  },
+  {
+    "id": "zh_194",
+    "title_zh": "醬燒虱目魚肚",
+    "ingredients_zh": [
+      "薑",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Ginger",
+      "Garlic",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_195",
+    "title_zh": "花枝炒芹菜",
+    "ingredients_zh": [
+      "花枝",
+      "芹菜",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "花枝",
+      "芹菜",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_197",
+    "title_zh": "番茄鮪魚義大利麵",
+    "ingredients_zh": [
+      "番茄",
+      "鮪魚",
+      "洋蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "Tomato",
+      "Fish",
+      "Onion",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_198",
+    "title_zh": "培根蛋奶義大利麵",
+    "ingredients_zh": [
+      "培根",
+      "雞蛋",
+      "蒜頭",
+      "奶油"
+    ],
+    "ingredients_en": [
+      "培根",
+      "Egg",
+      "Garlic",
+      "Butter"
+    ]
+  },
+  {
+    "id": "zh_199",
+    "title_zh": "日式牛肉丼飯",
+    "ingredients_zh": [
+      "牛肉",
+      "洋蔥",
+      "白飯",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Beef",
+      "Onion",
+      "Rice",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_201",
+    "title_zh": "蒜蓉粉絲蒸蝦",
+    "ingredients_zh": [
+      "蝦子",
+      "粉絲",
+      "蒜頭",
+      "蔥",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "Shrimp",
+      "粉絲",
+      "Garlic",
+      "Scallion",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_203",
+    "title_zh": "麻油雞湯",
+    "ingredients_zh": [
+      "雞肉",
+      "薑",
+      "麻油",
+      "米酒"
+    ],
+    "ingredients_en": [
+      "Chicken",
+      "Ginger",
+      "麻油",
+      "米酒"
+    ]
+  },
+  {
+    "id": "zh_205",
+    "title_zh": "剝皮辣椒雞湯",
+    "ingredients_zh": [
+      "雞肉",
+      "剝皮辣椒",
+      "薑",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "Chicken",
+      "Chili",
+      "Ginger",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_206",
+    "title_zh": "皮蛋瘦肉粥",
+    "ingredients_zh": [
+      "皮蛋",
+      "豬肉",
+      "白米",
+      "薑",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Egg",
+      "Pork",
+      "白米",
+      "Ginger",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_207",
+    "title_zh": "虱目魚粥",
+    "ingredients_zh": [
+      "虱目魚",
+      "白米",
+      "薑",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Fish",
+      "白米",
+      "Ginger",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_208",
+    "title_zh": "蔥抓餅蛋餅",
+    "ingredients_zh": [
+      "蔥抓餅",
+      "雞蛋",
+      "九層塔"
+    ],
+    "ingredients_en": [
+      "Scallion",
+      "Egg",
+      "九層塔"
+    ]
+  },
+  {
+    "id": "zh_209",
+    "title_zh": "起司火腿蛋吐司",
+    "ingredients_zh": [
+      "吐司",
+      "雞蛋",
+      "火腿",
+      "起司"
+    ],
+    "ingredients_en": [
+      "吐司",
+      "Egg",
+      "火腿",
+      "Cheese"
+    ]
+  },
+  {
+    "id": "zh_210",
+    "title_zh": "鮪魚沙拉三明治",
+    "ingredients_zh": [
+      "吐司",
+      "鮪魚",
+      "小黃瓜",
+      "玉米"
+    ],
+    "ingredients_en": [
+      "吐司",
+      "Fish",
+      "Cucumber",
+      "Corn"
+    ]
+  },
+  {
+    "id": "zh_212",
+    "title_zh": "照燒雞腿排",
+    "ingredients_zh": [
+      "雞腿排",
+      "蒜頭",
+      "薑",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "雞腿排",
+      "Garlic",
+      "Ginger",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_213",
+    "title_zh": "醬燒豬肋排",
+    "ingredients_zh": [
+      "豬肋排",
+      "蒜頭",
+      "薑",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "豬肋排",
+      "Garlic",
+      "Ginger",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_214",
+    "title_zh": "泰式打拋豬蓋飯",
+    "ingredients_zh": [
+      "豬絞肉",
+      "九層塔",
+      "番茄",
+      "蒜頭",
+      "辣椒",
+      "白飯"
+    ],
+    "ingredients_en": [
+      "豬絞肉",
+      "九層塔",
+      "Tomato",
+      "Garlic",
+      "Chili",
+      "Rice"
+    ]
+  },
+  {
+    "id": "zh_215",
+    "title_zh": "韓式部隊鍋",
+    "ingredients_zh": [
+      "泡菜",
+      "火腿",
+      "豆腐",
+      "金針菇",
+      "起司",
+      "雞蛋"
+    ],
+    "ingredients_en": [
+      "泡菜",
+      "火腿",
+      "Tofu",
+      "金針菇",
+      "Cheese",
+      "Egg"
+    ]
+  },
+  {
+    "id": "zh_216",
+    "title_zh": "壽喜燒牛肉鍋",
+    "ingredients_zh": [
+      "牛肉",
+      "洋蔥",
+      "豆腐",
+      "香菇",
+      "大白菜",
+      "金針菇"
+    ],
+    "ingredients_en": [
+      "Beef",
+      "Onion",
+      "Tofu",
+      "香菇",
+      "大白菜",
+      "金針菇"
+    ]
+  },
+  {
+    "id": "zh_217",
+    "title_zh": "地瓜葉炒蒜頭",
+    "ingredients_zh": [
+      "地瓜葉",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "地瓜葉",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_218",
+    "title_zh": "水蓮炒肉絲",
+    "ingredients_zh": [
+      "水蓮",
+      "豬肉",
+      "蒜頭",
+      "薑",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "水蓮",
+      "Pork",
+      "Garlic",
+      "Ginger",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_219",
+    "title_zh": "龍鬚菜炒蛋",
+    "ingredients_zh": [
+      "龍鬚菜",
+      "雞蛋",
+      "蒜頭",
+      "辣椒"
+    ],
+    "ingredients_en": [
+      "龍鬚菜",
+      "Egg",
+      "Garlic",
+      "Chili"
+    ]
+  },
+  {
+    "id": "zh_221",
+    "title_zh": "醬燒茄子蓋飯",
+    "ingredients_zh": [
+      "茄子",
+      "九層塔",
+      "蒜頭",
+      "白飯"
+    ],
+    "ingredients_en": [
+      "Eggplant",
+      "九層塔",
+      "Garlic",
+      "Rice"
+    ]
+  },
+  {
+    "id": "zh_222",
+    "title_zh": "奶油玉米濃湯",
+    "ingredients_zh": [
+      "玉米",
+      "洋蔥",
+      "馬鈴薯",
+      "奶油",
+      "牛奶"
+    ],
+    "ingredients_en": [
+      "Corn",
+      "Onion",
+      "Potato",
+      "Butter",
+      "Milk"
+    ]
+  },
+  {
+    "id": "zh_223",
+    "title_zh": "番茄蛋花湯",
+    "ingredients_zh": [
+      "番茄",
+      "雞蛋",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Tomato",
+      "Egg",
+      "Scallion"
+    ]
+  },
+  {
+    "id": "zh_225",
+    "title_zh": "醬燒雞丁蓋飯",
+    "ingredients_zh": [
+      "雞肉",
+      "洋蔥",
+      "青椒",
+      "蒜頭",
+      "白飯"
+    ],
+    "ingredients_en": [
+      "Chicken",
+      "Onion",
+      "青椒",
+      "Garlic",
+      "Rice"
+    ]
+  },
+  {
+    "id": "zh_226",
+    "title_zh": "番茄滑蛋麵",
+    "ingredients_zh": [
+      "番茄",
+      "雞蛋",
+      "麵條",
+      "蔥",
+      "蒜頭"
+    ],
+    "ingredients_en": [
+      "Tomato",
+      "Egg",
+      "Noodles",
+      "Scallion",
+      "Garlic"
+    ]
+  },
+  {
+    "id": "zh_227",
+    "title_zh": "韓式起司辣炒年糕",
+    "ingredients_zh": [
+      "年糕",
+      "起司",
+      "高麗菜",
+      "洋蔥",
+      "雞蛋"
+    ],
+    "ingredients_en": [
+      "年糕",
+      "Cheese",
+      "Cabbage",
+      "Onion",
+      "Egg"
+    ]
+  },
+  {
+    "id": "zh_228",
+    "title_zh": "蒜香奶油煎蝦仁",
+    "ingredients_zh": [
+      "蝦仁",
+      "奶油",
+      "蒜頭",
+      "蔥"
+    ],
+    "ingredients_en": [
+      "Shrimp",
+      "Butter",
+      "Garlic",
+      "Scallion"
+    ]
+  }
+]

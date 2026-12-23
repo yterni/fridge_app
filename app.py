@@ -5,13 +5,16 @@ from PIL import Image
 from flask import Flask, render_template, jsonify, request
 from detect import detect
 from labels_zh import to_zh
-from fake_models import classify, recommend   # 暫時用假資料
+from recipe_setup import load_recommender
+from fake_models import classify  # 暫時用假資料
 
 app = Flask(__name__) # 讓Flask知道app.py在哪個資料夾裡
 # 和這行一樣，只是沒寫就用預設 app = Flask(__name__, template_folder="templates", static_folder="static")
 
 UPLOAD_DIR = "uploads"
 os.makedirs(UPLOAD_DIR, exist_ok=True)
+MATCH_THRESHOLD = 0.5
+recommender = load_recommender()
 
 # 不判斷新鮮度的食材（名稱要和 YOLO 類別完全一致）
 NON_PRODUCE = {
@@ -97,7 +100,7 @@ def analyze():
     ingredients = []
     for label, weight in weights.items():
         ingredients.append({"label": label, "weight": weight})
-    recipes = recommend(ingredients)
+    recipes = recommender.recommend(ingredients, threshold=MATCH_THRESHOLD)
         # 食譜裡的食材名稱也換成中文
     for recipe_list in recipes.values():
         for recipe in recipe_list:
