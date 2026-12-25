@@ -31,6 +31,13 @@ python app.py
 
 中間的框信心度為 0.38，低於網站的 0.5 門檻，網站上不會出現。
 
+## 新鮮度模型訓練
+
+- 程式：[train_freshness.ipynb](training/freshness/train_freshness.ipynb)（在 Google Colab 執行）
+- 模型：EfficientNet-B0，分成新鮮、快爛、爛掉三類
+- 資料集：AgriFreshNET（Mendeley Data，42m5tb7yv9）、FruQ-DB（Zenodo，7224690）
+- 測試結果：941 張，準確率 0.811，Macro F1 0.798
+
 ## 圖片來源
 
 | 照片 | 來源 |
