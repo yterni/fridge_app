@@ -8,24 +8,28 @@ from PIL import Image
 from classify import PREPROCESS, load_model
 from detect import detect
 
-DEMO_DIR = Path("demo")
-OUTPUT_DIR = Path("gradcam_output")
+BASE_DIR = Path(__file__).resolve().parent
+PHOTO_DIR = BASE_DIR / "demo" / "for_demo"
+OUTPUT_DIR = BASE_DIR / "gradcam_output"
 PHOTOS = ["banana_fresh.jpg", "banana_semi_fresh.jpg", "banana_rotten.jpg", "test_pepper.jpg"]
+
+CONF = 0.35          # 比網站的 0.5 低，才能框到 banana_rotten 中間的爛香蕉
+IMAGE_HEIGHT = 900   # 輸出圖片的高度
+BOX_COLOR = (200, 0, 200)   # 框的顏色（BGR，紫色）
 
 
 def compute_gradcam(crop):
-    """輸入 YOLO 裁切的小圖（BGR），回傳 模型看到的圖、熱圖、類別、機率"""
+    """輸入 YOLO 裁切的小圖（BGR），回傳 和小圖一樣大的熱圖（0~1）、類別、機率"""
     model, classes = load_model()
 
     # 1. 前處理，和 classify.py 完全一樣
     image = Image.fromarray(cv2.cvtColor(crop, cv2.COLOR_BGR2RGB))
     x = PREPROCESS(image).unsqueeze(0)
 
-    # 2. 前向傳播，留下最後一層卷積的特徵圖 A
+    # 2. 前向傳播，留下最後一層卷積的特徵圖
     features = model.features(x)
     features.retain_grad()
-    pooled = model.avgpool(features).flatten(1)
-    scores = model.classifier(pooled)
+    scores = model.classifier(model.avgpool(features).flatten(1))
 
     # 3. 對預測類別的分數做反向傳播，得到梯度
     index = scores.argmax(dim=1).item()
@@ -37,33 +41,65 @@ def compute_gradcam(crop):
     cam = torch.relu((weights * features).sum(dim=1))[0]
     cam = (cam / (cam.max() + 1e-8)).detach().numpy()
 
-    # 5. 還原模型實際看到的 224×224 圖
-    mean = np.array([0.485, 0.456, 0.406])
-    std = np.array([0.229, 0.224, 0.225])
-    rgb = x[0].permute(1, 2, 0).numpy() * std + mean
-    seen = cv2.cvtColor((rgb.clip(0, 1) * 255).astype(np.uint8), cv2.COLOR_RGB2BGR)
+    # 5. 放回小圖的位置：前處理先縮成 256 再取中間 224，所以四邊各有 16/256 模型沒看到
+    h, w = crop.shape[:2]
+    top, left = round(h * 16 / 256), round(w * 16 / 256)
+    full = np.zeros((h, w), dtype=np.float32)
+    full[top:h - top, left:w - left] = cv2.resize(cam, (w - 2 * left, h - 2 * top))
 
     prob = torch.softmax(scores, dim=1)[0, index].item()
-    return seen, cam, classes[index], prob
+    return full, classes[index], prob
 
 
-def draw(seen, cam):
-    """左邊原圖，右邊疊上熱圖"""
-    cam = cv2.resize(cam, (seen.shape[1], seen.shape[0]))
-    heatmap = cv2.applyColorMap((cam * 255).astype(np.uint8), cv2.COLORMAP_JET)
-    overlay = cv2.addWeighted(seen, 0.55, heatmap, 0.45, 0)
-    both = np.hstack([seen, overlay])
-    return cv2.resize(both, None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC)
+def add_heatmap(photo, heat):
+    """熱度越高顏色越明顯，熱度低的地方保留原圖"""
+    color = cv2.applyColorMap((heat * 255).astype(np.uint8), cv2.COLORMAP_JET)
+    alpha = (0.65 * heat)[..., None]
+    return (photo * (1 - alpha) + color * alpha).astype(np.uint8)
+
+
+def draw_box(image, box, text):
+    """畫出 YOLO 的框和判斷結果"""
+    x1, y1, x2, y2 = box
+    (tw, th), _ = cv2.getTextSize(text, cv2.FONT_HERSHEY_SIMPLEX, 0.7, 2)
+    tx = max(0, min(x1, image.shape[1] - tw - 10))
+    ty = max(0, y1 - th - 12)
+    cv2.rectangle(image, (x1, y1), (x2, y2), BOX_COLOR, 3)
+    cv2.rectangle(image, (tx, ty), (tx + tw + 10, ty + th + 12), BOX_COLOR, -1)
+    cv2.putText(image, text, (tx + 5, ty + th + 5), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (255, 255, 255), 2)
+
+
+def analyze(path):
+    """分析一張照片，回傳 左邊原圖、右邊熱圖 的完整圖片"""
+    photo = cv2.imread(str(path))
+    heat = np.zeros(photo.shape[:2], dtype=np.float32)
+    boxes = []
+
+    for r in detect(str(path), conf_threshold=CONF):
+        x1, y1, x2, y2 = r["bbox"]
+        cam, freshness, prob = compute_gradcam(r["crop"])
+        heat[y1:y2, x1:x2] = np.maximum(heat[y1:y2, x1:x2], cam)   # 框重疊時取較大的
+        boxes.append((r["bbox"], f"{freshness} {prob:.2f}"))
+        print(f"{path.name}：{r['label']} {r['confidence']:.2f} → {freshness} {prob:.2f}")
+
+    if not boxes:
+        print(f"{path.name}：沒偵測到食材")
+
+    # 縮放到同樣高度再畫框，字的大小才會一致
+    scale = IMAGE_HEIGHT / photo.shape[0]
+    size = (round(photo.shape[1] * scale), IMAGE_HEIGHT)
+    photo = cv2.resize(photo, size)
+    result = add_heatmap(photo, cv2.resize(heat, size))
+    for box, text in boxes:
+        draw_box(result, [round(v * scale) for v in box], text)
+    return np.hstack([photo, result])
 
 
 if __name__ == "__main__":
     OUTPUT_DIR.mkdir(exist_ok=True)
     for name in PHOTOS:
-        results = detect(str(DEMO_DIR / name))
-        if not results:
-            print(name, "沒偵測到食材")
-        for i, r in enumerate(results, start=1):
-            seen, cam, freshness, prob = compute_gradcam(r["crop"])
-            path = OUTPUT_DIR / f"{Path(name).stem}_{i}_{freshness}.jpg"
-            cv2.imwrite(str(path), draw(seen, cam))
-            print(f"{name}：{r['label']} → {freshness} {prob:.2f}，存到 {path}")
+        path = PHOTO_DIR / name
+        if not path.exists():
+            print(f"{name}：找不到照片，請放到 {PHOTO_DIR}")
+            continue
+        cv2.imwrite(str(OUTPUT_DIR / f"{path.stem}_gradcam.jpg"), analyze(path))
