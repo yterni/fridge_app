@@ -223,3 +223,12 @@ select {
     /* 一排剛好放兩張 */
   }
 }
+
+#discard_hint {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #fdecea;
+  color: #b3261e;
+  font-weight: bold;
+}

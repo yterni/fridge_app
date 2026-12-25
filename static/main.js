@@ -1,6 +1,6 @@
 console.log('JS 連上了');
 
-let fakeData = null;
+let resultData = null;
 
 // 元素放最上面
 const photoInput = document.querySelector("#photo");
@@ -67,6 +67,32 @@ function renderItems(items) {
   }
 }
 
+function renderDiscardHint(items) {
+  // 先移除上一次分析留下的提示
+  const oldHint = document.querySelector("#discard_hint");
+  if (oldHint) {
+    oldHint.remove();
+  }
+
+  // 收集爛掉的食材名稱，同名只留一個
+  const names = [];
+  for (const item of items) {
+    if (item.freshness === "rotten" && !names.includes(item.name)) {
+      names.push(item.name);
+    }
+  }
+
+  // 沒有爛掉的食材，就不顯示提示
+  if (names.length === 0) {
+    return;
+  }
+
+  const hint = document.createElement("p");
+  hint.id = "discard_hint";
+  hint.textContent = `請丟棄：${names.join("、")}（已爛掉，不列入食譜推薦）`;
+  itemList.after(hint);
+}
+
 function renderRecipes(list, container) {
   container.innerHTML = ""; //清空的是recipe-list，所以h2不會被清掉
 
@@ -120,9 +146,9 @@ function showRecipes(type) {
     other = "chinese";
   }
 
-  if (fakeData.recipes[type].length > 0) {
+  if (resultData.recipes[type].length > 0) {
     sections[type].hidden = false;          // 選的有食譜
-  } else if (fakeData.recipes[other].length > 0) {
+  } else if (resultData.recipes[other].length > 0) {
     hints[type].hidden = false;             // 選的沒有，另一種有
   } else {
     noRecipe.hidden = false;                // 兩種都沒有
@@ -158,14 +184,15 @@ btn.addEventListener("click", async function () {
       throw new Error("伺服器錯誤 " + res.status);
     }
 
-    fakeData = await res.json(); // JSON to js
+    resultData = await res.json(); // JSON to js
 
-    renderItems(fakeData.items); // 產生recipe-card
+    renderItems(resultData.items); // 產生recipe-card
+    renderDiscardHint(resultData.items); 
     result.hidden = false;
 
     // 都先產生好，顯示要的，這樣要換就更改hidden就好
-    renderRecipes(fakeData.recipes.chinese, chineseList);
-    renderRecipes(fakeData.recipes.western, westernList);
+    renderRecipes(resultData.recipes.chinese, chineseList);
+    renderRecipes(resultData.recipes.western, westernList);
     showRecipes(type);
 
   } catch (err) {
