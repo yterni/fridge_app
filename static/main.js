@@ -186,7 +186,7 @@ btn.addEventListener("click", async function () {
 
     resultData = await res.json(); // JSON to js
 
-    renderItems(resultData.items); // 產生recipe-card
+    renderItems(resultData.items); // 產生item-card
     renderDiscardHint(resultData.items); 
     result.hidden = false;
 
