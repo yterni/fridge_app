@@ -1,0 +1,743 @@
+{
+  "Tomato": {
+    "zh": "番茄",
+    "aliases": [
+      "tomato",
+      "tomatoes",
+      "cherry tomatoes",
+      "roma tomatoes"
+    ]
+  },
+  "Egg": {
+    "zh": "雞蛋",
+    "aliases": [
+      "egg",
+      "eggs"
+    ]
+  },
+  "Garlic": {
+    "zh": "蒜頭",
+    "aliases": [
+      "garlic"
+    ]
+  },
+  "Onion": {
+    "zh": "洋蔥",
+    "aliases": [
+      "onion",
+      "onions"
+    ]
+  },
+  "Potato": {
+    "zh": "馬鈴薯",
+    "aliases": [
+      "potato",
+      "potatoes"
+    ]
+  },
+  "Carrot": {
+    "zh": "紅蘿蔔",
+    "aliases": [
+      "carrot",
+      "carrots"
+    ]
+  },
+  "Broccoli": {
+    "zh": "青花菜",
+    "aliases": [
+      "broccoli"
+    ]
+  },
+  "Cucumber": {
+    "zh": "小黃瓜",
+    "aliases": [
+      "cucumber"
+    ]
+  },
+  "Chicken": {
+    "zh": "雞肉",
+    "aliases": [
+      "chicken",
+      "chicken breast"
+    ]
+  },
+  "Beef": {
+    "zh": "牛肉",
+    "aliases": [
+      "beef"
+    ]
+  },
+  "Pork": {
+    "zh": "豬肉",
+    "aliases": [
+      "pork"
+    ]
+  },
+  "Mushroom": {
+    "zh": "蘑菇",
+    "aliases": [
+      "mushroom",
+      "mushrooms"
+    ]
+  },
+  "Butter": {
+    "zh": "奶油",
+    "aliases": [
+      "butter"
+    ]
+  },
+  "Milk": {
+    "zh": "牛奶",
+    "aliases": [
+      "milk"
+    ]
+  },
+  "Cheese": {
+    "zh": "起司",
+    "aliases": [
+      "cheese"
+    ]
+  },
+  "Rice": {
+    "zh": "白飯",
+    "aliases": [
+      "rice"
+    ]
+  },
+  "Noodles": {
+    "zh": "麵條",
+    "aliases": [
+      "noodles"
+    ]
+  },
+  "Corn": {
+    "zh": "玉米",
+    "aliases": [
+      "corn"
+    ]
+  },
+  "Artichoke": {
+    "zh": "Artichoke",
+    "aliases": [
+      "artichoke"
+    ]
+  },
+  "Beaten Rice -chiura-": {
+    "zh": "Beaten Rice -chiura-",
+    "aliases": [
+      "beaten rice -chiura-"
+    ]
+  },
+  "Bethu Ko Saag": {
+    "zh": "Bethu Ko Saag",
+    "aliases": [
+      "bethu ko saag"
+    ]
+  },
+  "Cassava -ghar Tarul-": {
+    "zh": "Cassava -ghar Tarul-",
+    "aliases": [
+      "cassava -ghar tarul-"
+    ]
+  },
+  "Cauliflower": {
+    "zh": "Cauliflower",
+    "aliases": [
+      "cauliflower"
+    ]
+  },
+  "Chayote-Iskus-": {
+    "zh": "Chayote-Iskus-",
+    "aliases": [
+      "chayote-iskus-"
+    ]
+  },
+  "Chicken Gizzards": {
+    "zh": "Chicken Gizzards",
+    "aliases": [
+      "chicken gizzards"
+    ]
+  },
+  "Chickpeas": {
+    "zh": "Chickpeas",
+    "aliases": [
+      "chickpeas"
+    ]
+  },
+  "Chili Pepper -khursani-": {
+    "zh": "Chili Pepper -khursani-",
+    "aliases": [
+      "chili pepper -khursani-"
+    ]
+  },
+  "Chili Powder": {
+    "zh": "Chili Powder",
+    "aliases": [
+      "chili powder"
+    ]
+  },
+  "Chowmein Noodles": {
+    "zh": "Chowmein Noodles",
+    "aliases": [
+      "chowmein noodles"
+    ]
+  },
+  "Cinnamon": {
+    "zh": "Cinnamon",
+    "aliases": [
+      "cinnamon"
+    ]
+  },
+  "Coriander -dhaniya-": {
+    "zh": "Coriander -dhaniya-",
+    "aliases": [
+      "coriander -dhaniya-"
+    ]
+  },
+  "Cornflakec": {
+    "zh": "Cornflakec",
+    "aliases": [
+      "cornflakec"
+    ]
+  },
+  "Crab Meat": {
+    "zh": "Crab Meat",
+    "aliases": [
+      "crab meat"
+    ]
+  },
+  "Farsi Ko Munta": {
+    "zh": "Farsi Ko Munta",
+    "aliases": [
+      "farsi ko munta"
+    ]
+  },
+  "Fiddlehead Ferns -niguro-": {
+    "zh": "Fiddlehead Ferns -niguro-",
+    "aliases": [
+      "fiddlehead ferns -niguro-"
+    ]
+  },
+  "Fish": {
+    "zh": "Fish",
+    "aliases": [
+      "fish"
+    ]
+  },
+  "Garden Peas": {
+    "zh": "Garden Peas",
+    "aliases": [
+      "garden peas"
+    ]
+  },
+  "Garden Cress-chamsur Ko Saag-": {
+    "zh": "Garden Cress-chamsur Ko Saag-",
+    "aliases": [
+      "garden cress-chamsur ko saag-"
+    ]
+  },
+  "Ginger": {
+    "zh": "Ginger",
+    "aliases": [
+      "ginger"
+    ]
+  },
+  "Green Brinjal": {
+    "zh": "Green Brinjal",
+    "aliases": [
+      "green brinjal"
+    ]
+  },
+  "Green Lentils": {
+    "zh": "Green Lentils",
+    "aliases": [
+      "green lentils"
+    ]
+  },
+  "Green Mint -pudina-": {
+    "zh": "Green Mint -pudina-",
+    "aliases": [
+      "green mint -pudina-"
+    ]
+  },
+  "Green Peas": {
+    "zh": "Green Peas",
+    "aliases": [
+      "green peas"
+    ]
+  },
+  "Green Soyabean -hariyo Bhatmas-": {
+    "zh": "Green Soyabean -hariyo Bhatmas-",
+    "aliases": [
+      "green soyabean -hariyo bhatmas-"
+    ]
+  },
+  "Gundruk": {
+    "zh": "Gundruk",
+    "aliases": [
+      "gundruk"
+    ]
+  },
+  "Ham": {
+    "zh": "Ham",
+    "aliases": [
+      "ham"
+    ]
+  },
+  "Ice": {
+    "zh": "Ice",
+    "aliases": [
+      "ice"
+    ]
+  },
+  "Jack Fruit": {
+    "zh": "Jack Fruit",
+    "aliases": [
+      "jack fruit"
+    ]
+  },
+  "Ketchup": {
+    "zh": "Ketchup",
+    "aliases": [
+      "ketchup"
+    ]
+  },
+  "Lapsi -nepali Hog Plum-": {
+    "zh": "Lapsi -nepali Hog Plum-",
+    "aliases": [
+      "lapsi -nepali hog plum-"
+    ]
+  },
+  "Lemon -nimbu-": {
+    "zh": "Lemon -nimbu-",
+    "aliases": [
+      "lemon -nimbu-"
+    ]
+  },
+  "Lime -kagati-": {
+    "zh": "Lime -kagati-",
+    "aliases": [
+      "lime -kagati-"
+    ]
+  },
+  "Long Beans -bodi-": {
+    "zh": "Long Beans -bodi-",
+    "aliases": [
+      "long beans -bodi-"
+    ]
+  },
+  "Masyaura": {
+    "zh": "Masyaura",
+    "aliases": [
+      "masyaura"
+    ]
+  },
+  "Minced Meat": {
+    "zh": "Minced Meat",
+    "aliases": [
+      "minced meat"
+    ]
+  },
+  "Moringa Leaves -sajyun Ko Munta-": {
+    "zh": "Moringa Leaves -sajyun Ko Munta-",
+    "aliases": [
+      "moringa leaves -sajyun ko munta-"
+    ]
+  },
+  "Mutton": {
+    "zh": "Mutton",
+    "aliases": [
+      "mutton"
+    ]
+  },
+  "Nutrela -soya Chunks-": {
+    "zh": "Nutrela -soya Chunks-",
+    "aliases": [
+      "nutrela -soya chunks-"
+    ]
+  },
+  "Okra -bhindi-": {
+    "zh": "Okra -bhindi-",
+    "aliases": [
+      "okra -bhindi-"
+    ]
+  },
+  "Olive Oil": {
+    "zh": "Olive Oil",
+    "aliases": [
+      "olive oil"
+    ]
+  },
+  "Onion Leaves": {
+    "zh": "Onion Leaves",
+    "aliases": [
+      "onion leaves"
+    ]
+  },
+  "Orange": {
+    "zh": "Orange",
+    "aliases": [
+      "orange"
+    ]
+  },
+  "Palak -indian Spinach-": {
+    "zh": "Palak -indian Spinach-",
+    "aliases": [
+      "palak -indian spinach-"
+    ]
+  },
+  "Palungo -nepali Spinach-": {
+    "zh": "Palungo -nepali Spinach-",
+    "aliases": [
+      "palungo -nepali spinach-"
+    ]
+  },
+  "Paneer": {
+    "zh": "Paneer",
+    "aliases": [
+      "paneer"
+    ]
+  },
+  "Papaya": {
+    "zh": "Papaya",
+    "aliases": [
+      "papaya"
+    ]
+  },
+  "Pea": {
+    "zh": "Pea",
+    "aliases": [
+      "pea"
+    ]
+  },
+  "Pear": {
+    "zh": "Pear",
+    "aliases": [
+      "pear"
+    ]
+  },
+  "Pointed Gourd -chuche Karela-": {
+    "zh": "Pointed Gourd -chuche Karela-",
+    "aliases": [
+      "pointed gourd -chuche karela-"
+    ]
+  },
+  "Pumpkin -farsi-": {
+    "zh": "Pumpkin -farsi-",
+    "aliases": [
+      "pumpkin -farsi-"
+    ]
+  },
+  "Radish": {
+    "zh": "Radish",
+    "aliases": [
+      "radish"
+    ]
+  },
+  "Rahar Ko Daal": {
+    "zh": "Rahar Ko Daal",
+    "aliases": [
+      "rahar ko daal"
+    ]
+  },
+  "Rayo Ko Saag": {
+    "zh": "Rayo Ko Saag",
+    "aliases": [
+      "rayo ko saag"
+    ]
+  },
+  "Red Beans": {
+    "zh": "Red Beans",
+    "aliases": [
+      "red beans"
+    ]
+  },
+  "Red Lentils": {
+    "zh": "Red Lentils",
+    "aliases": [
+      "red lentils"
+    ]
+  },
+  "Rice -chamal-": {
+    "zh": "Rice -chamal-",
+    "aliases": [
+      "rice -chamal-"
+    ]
+  },
+  "Sajjyun -moringa Drumsticks-": {
+    "zh": "Sajjyun -moringa Drumsticks-",
+    "aliases": [
+      "sajjyun -moringa drumsticks-"
+    ]
+  },
+  "Salt": {
+    "zh": "Salt",
+    "aliases": [
+      "salt"
+    ]
+  },
+  "Sausage": {
+    "zh": "Sausage",
+    "aliases": [
+      "sausage"
+    ]
+  },
+  "Snake Gourd -chichindo-": {
+    "zh": "Snake Gourd -chichindo-",
+    "aliases": [
+      "snake gourd -chichindo-"
+    ]
+  },
+  "Soy Sauce": {
+    "zh": "Soy Sauce",
+    "aliases": [
+      "soy sauce"
+    ]
+  },
+  "Soyabean -bhatmas-": {
+    "zh": "Soyabean -bhatmas-",
+    "aliases": [
+      "soyabean -bhatmas-"
+    ]
+  },
+  "Sponge Gourd -ghiraula-": {
+    "zh": "Sponge Gourd -ghiraula-",
+    "aliases": [
+      "sponge gourd -ghiraula-"
+    ]
+  },
+  "Stinging Nettle -sisnu-": {
+    "zh": "Stinging Nettle -sisnu-",
+    "aliases": [
+      "stinging nettle -sisnu-"
+    ]
+  },
+  "Strawberry": {
+    "zh": "Strawberry",
+    "aliases": [
+      "strawberry"
+    ]
+  },
+  "Sugar": {
+    "zh": "Sugar",
+    "aliases": [
+      "sugar"
+    ]
+  },
+  "Sweet Potato -suthuni-": {
+    "zh": "Sweet Potato -suthuni-",
+    "aliases": [
+      "sweet potato -suthuni-"
+    ]
+  },
+  "Taro Leaves -karkalo-": {
+    "zh": "Taro Leaves -karkalo-",
+    "aliases": [
+      "taro leaves -karkalo-"
+    ]
+  },
+  "Taro Root-pidalu-": {
+    "zh": "Taro Root-pidalu-",
+    "aliases": [
+      "taro root-pidalu-"
+    ]
+  },
+  "Thukpa Noodles": {
+    "zh": "Thukpa Noodles",
+    "aliases": [
+      "thukpa noodles"
+    ]
+  },
+  "Tofu": {
+    "zh": "Tofu",
+    "aliases": [
+      "tofu"
+    ]
+  },
+  "Tori Ko Saag": {
+    "zh": "Tori Ko Saag",
+    "aliases": [
+      "tori ko saag"
+    ]
+  },
+  "Tree Tomato -rukh Tamatar-": {
+    "zh": "Tree Tomato -rukh Tamatar-",
+    "aliases": [
+      "tree tomato -rukh tamatar-"
+    ]
+  },
+  "Turnip": {
+    "zh": "Turnip",
+    "aliases": [
+      "turnip"
+    ]
+  },
+  "Wallnut": {
+    "zh": "Wallnut",
+    "aliases": [
+      "wallnut"
+    ]
+  },
+  "Water Melon": {
+    "zh": "Water Melon",
+    "aliases": [
+      "water melon"
+    ]
+  },
+  "Wheat": {
+    "zh": "Wheat",
+    "aliases": [
+      "wheat"
+    ]
+  },
+  "Yellow Lentils": {
+    "zh": "Yellow Lentils",
+    "aliases": [
+      "yellow lentils"
+    ]
+  },
+  "Apple": {
+    "zh": "Apple",
+    "aliases": [
+      "apple"
+    ]
+  },
+  "Avocado": {
+    "zh": "Avocado",
+    "aliases": [
+      "avocado"
+    ]
+  },
+  "Bacon": {
+    "zh": "Bacon",
+    "aliases": [
+      "bacon"
+    ]
+  },
+  "Banana": {
+    "zh": "Banana",
+    "aliases": [
+      "banana"
+    ]
+  },
+  "Basil": {
+    "zh": "Basil",
+    "aliases": [
+      "basil"
+    ]
+  },
+  "Beans": {
+    "zh": "Beans",
+    "aliases": [
+      "beans"
+    ]
+  },
+  "Bell Pepper": {
+    "zh": "Bell Pepper",
+    "aliases": [
+      "bell pepper"
+    ]
+  },
+  "Bitter Melon": {
+    "zh": "Bitter Melon",
+    "aliases": [
+      "bitter melon"
+    ]
+  },
+  "Black Beans": {
+    "zh": "Black Beans",
+    "aliases": [
+      "black beans"
+    ]
+  },
+  "Bok Choy": {
+    "zh": "Bok Choy",
+    "aliases": [
+      "bok choy"
+    ]
+  },
+  "Bread": {
+    "zh": "Bread",
+    "aliases": [
+      "bread"
+    ]
+  },
+  "Cabbage": {
+    "zh": "Cabbage",
+    "aliases": [
+      "cabbage"
+    ]
+  },
+  "Chili": {
+    "zh": "Chili",
+    "aliases": [
+      "chili"
+    ]
+  },
+  "Eggplant": {
+    "zh": "Eggplant",
+    "aliases": [
+      "eggplant"
+    ]
+  },
+  "Green Onion": {
+    "zh": "Green Onion",
+    "aliases": [
+      "green onion"
+    ]
+  },
+  "Kimchi": {
+    "zh": "Kimchi",
+    "aliases": [
+      "kimchi"
+    ]
+  },
+  "Lemon": {
+    "zh": "Lemon",
+    "aliases": [
+      "lemon"
+    ]
+  },
+  "Loofah": {
+    "zh": "Loofah",
+    "aliases": [
+      "loofah"
+    ]
+  },
+  "Mayonnaise": {
+    "zh": "Mayonnaise",
+    "aliases": [
+      "mayonnaise"
+    ]
+  },
+  "Noodle": {
+    "zh": "Noodle",
+    "aliases": [
+      "noodle"
+    ]
+  },
+  "Seaweed": {
+    "zh": "Seaweed",
+    "aliases": [
+      "seaweed"
+    ]
+  },
+  "Shrimp": {
+    "zh": "Shrimp",
+    "aliases": [
+      "shrimp"
+    ]
+  },
+  "Spinach": {
+    "zh": "Spinach",
+    "aliases": [
+      "spinach"
+    ]
+  },
+  "Water Spinach": {
+    "zh": "Water Spinach",
+    "aliases": [
+      "water spinach"
+    ]
+  }
+}
